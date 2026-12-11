@@ -455,6 +455,10 @@ static u32 s_actions;
 static int s_gpu_hw = -1, s_show_fps, s_fps, s_game_fps;
 static char s_last_disc[80];
 static const char *s_note = "";
+/* the panel speaks Spanish with the translation patch in place (lang.pat, see
+   disc.c) and English without it, like the game above it */
+#define ES (g_textrom != NULL)
+#define T(en, es) (ES ? (es) : (en))
 
 /* the discs */
 #define MAX_DISCS 60000
@@ -540,7 +544,24 @@ static void load_discs(void)
         }
         fclose(f);
     }
-    add_lines(ui_dxmon_txt, ui_dxmon_end);
+    if (ES) add_lines(ui_dxmon_txt, ui_dxmon_end);
+    else {
+        /* the list is written in Spanish: a copy with the artist in English */
+        static const char es[] = "Monstruo especial - ", en[] = "Special monster - ";
+        size_t n = (size_t)(ui_dxmon_end - ui_dxmon_txt), o = 0;
+        char *buf = malloc(n + 1);
+        if (!buf) add_lines(ui_dxmon_txt, ui_dxmon_end);
+        else {
+            for (size_t i = 0; i < n; ) {
+                if ((i == 0 || ui_dxmon_txt[i - 1] == '\n') && n - i >= sizeof es - 1 && !memcmp(ui_dxmon_txt + i, es, sizeof es - 1)) {
+                    memcpy(buf + o, en, sizeof en - 1);
+                    o += sizeof en - 1; i += sizeof es - 1;
+                } else buf[o++] = ui_dxmon_txt[i++];
+            }
+            buf[o] = '\n';
+            add_lines(buf, buf + o);
+        }
+    }
     add_lines(ui_discs_txt, ui_discs_end);
     rt_log("[ui] %d discs in the list\n", s_ndisc);
     filter();
@@ -707,10 +728,10 @@ static void use_disc(int m)
     s_screen = SCR_MAIN;
     s_dirty = 1;
     if (s_cd != CD_PROMPT) return;          /* only browsing */
-    if (special && !dx_lend(rec)) { s_note = "El Templo no puede hacerlo ahora."; return; }
+    if (special && !dx_lend(rec)) { s_note = T("The Shrine can't do that right now.", "El Templo no puede hacerlo ahora."); return; }
     cdrom_guest_disc(sig);
     s_cd = CD_GUEST;
-    s_note = "Leyendo el disco...";
+    s_note = T("Reading the disc...", "Leyendo el disco...");
     auto_press(0x4000, 2);                  /* cross: the disc is in */
 }
 
@@ -823,6 +844,10 @@ static void row(int id, int i, const char *name, const char *value, int on)
 
 static void draw_main(void)
 {
+    static const char *const e_ff[] = { "Fast-forward", "The game runs faster,", "music included.", "Also with SELECT + R." };
+    static const char *const e_speed[] = { "Speed", "How fast fast-forward runs.", "Tap to change it.", "Also with SELECT + L." };
+    static const char *const e_fps[] = { "Counter", "Shows frames per second at the", "top right of this panel.", NULL };
+    static const char *const e_wide[] = { "Screen", "Wide: the picture fills the whole", "top screen and 3D shows more at", "the sides. The game's menus and", "text come out wider." };
     static const char *const d_ff[] = { "Avance r\341pido", "El juego corre m\341s deprisa,", "con su m\372sica.", "Tambi\351n con SELECT + R." };
     static const char *const d_speed[] = { "Velocidad", "Cu\341nto corre el avance r\341pido.", "Toca para cambiarla.", "Tambi\351n con SELECT + L." };
     static const char *const d_fps[] = { "Contador", "Muestra arriba a la derecha de", "este panel las im\341genes por", "segundo." };
@@ -831,13 +856,13 @@ static void draw_main(void)
     if (!s_show_fps) t[0] = 0;
     else if (s_fps > 0) snprintf(t, sizeof t, "%d fps", s_fps);
     else snprintf(t, sizeof t, "- fps");
-    header("Opciones", "Ritmo", t);
+    header(T("Options", "Opciones"), T("Rate", "Ritmo"), t);
 
-    row(B_FF, 0, "Avance", g_fast_forward ? "activo" : "no", g_fast_forward);
+    row(B_FF, 0, T("Fast", "Avance"), g_fast_forward ? T("on", "activo") : T("off", "no"), g_fast_forward);
     snprintf(v, sizeof v, "x%d", g_ff_draw_every);
-    row(B_SPEED, 1, "Veloc.", v, 0);
-    row(B_FPS, 2, "Fps", s_show_fps ? "visible" : "oculto", s_show_fps);
-    row(B_WIDE, 3, "Pant.", g_wide ? "ancha" : "4:3", g_wide);
+    row(B_SPEED, 1, T("Speed", "Veloc."), v, 0);
+    row(B_FPS, 2, "Fps", s_show_fps ? T("shown", "visible") : T("hidden", "oculto"), s_show_fps);
+    row(B_WIDE, 3, T("Screen", "Pant."), g_wide ? T("wide", "ancha") : "4:3", g_wide);
 
     panel(192, 30, 122, 122);
     {
@@ -850,21 +875,21 @@ static void draw_main(void)
 
     panel(6, 158, 308, 76);
     switch (s_focus) {
-    case B_FF: lines(14, 164, 306, d_ff, 4); break;
-    case B_SPEED: lines(14, 164, 306, d_speed, 4); break;
-    case B_FPS: lines(14, 164, 306, d_fps, 4); break;
-    case B_WIDE: lines(14, 164, 306, d_wide, 5); break;
+    case B_FF: lines(14, 164, 306, ES ? d_ff : e_ff, 4); break;
+    case B_SPEED: lines(14, 164, 306, ES ? d_speed : e_speed, 4); break;
+    case B_FPS: lines(14, 164, 306, ES ? d_fps : e_fps, 4); break;
+    case B_WIDE: lines(14, 164, 306, ES ? d_wide : e_wide, 5); break;
     default:
         gtext(14, 164, 306, C_INK, NOCOL, 1, "Monster Rancher 2", -1);
         if (s_note[0]) gtext(14, 177, 306, C_INK, NOCOL, 1, s_note, -1);
         else if (s_last_disc[0]) {
-            gtext(14, 177, 306, C_DIMINK, NOCOL, 1, "\332ltimo disco del Templo:", -1);
+            gtext(14, 177, 306, C_DIMINK, NOCOL, 1, T("Last disc at the Shrine:", "\332ltimo disco del Templo:"), -1);
             gtext(14, 190, 306, C_INK, NOCOL, 1, s_last_disc, -1);
         } else {
-            gtext(14, 177, 306, C_INK, NOCOL, 1, "En el Templo, la lista de discos", -1);
-            gtext(14, 190, 306, C_INK, NOCOL, 1, "aparece aqu\355 sola.", -1);
+            gtext(14, 177, 306, C_INK, NOCOL, 1, T("At the Shrine, the list of discs", "En el Templo, la lista de discos"), -1);
+            gtext(14, 190, 306, C_INK, NOCOL, 1, T("shows up here by itself.", "aparece aqu\355 sola."), -1);
         }
-        gtext(14, 216, 306, C_DIMINK, NOCOL, 1, "Toca un icono para usarlo.", -1);
+        gtext(14, 216, 306, C_DIMINK, NOCOL, 1, T("Tap an icon to use it.", "Toca un icono para usarlo."), -1);
         break;
     }
 }
@@ -897,11 +922,13 @@ static void draw_rows(int x, int y0, int w, int rows, int base_id, int whole)
 
 static void draw_discs(void)
 {
+    static const char *const e_pick[] = { "Pick the disc you want to", "put in the Shrine. Each", "disc gives a different", "monster.", "Drag the list to scroll it." };
+    static const char *const e_look[] = { "These discs are used at the", "Shrine in town: the list", "shows up by itself when", "the game asks for a CD." };
     static const char *const d_pick[] = { "Elige el disco que quieres", "poner en el Templo. De", "cada disco nace un monstruo", "distinto.", "Arrastra la lista para verla." };
     static const char *const d_look[] = { "Estos discos se usan en el", "Templo del pueblo: all\355", "la lista aparece sola cuando", "el juego pide un CD." };
     char t[48];
     snprintf(t, sizeof t, "%d", s_nmatch);
-    header("Discos", "Lista", t);
+    header(T("Discs", "Discos"), T("List", "Lista"), t);
 
     /* the disc looked at: the chosen one, or the first on screen */
     int m = s_sel >= 0 && s_sel < s_nmatch ? s_sel : s_top;
@@ -911,7 +938,7 @@ static void draw_discs(void)
         int na, nart;
         disc_parts(p, &album, &na, &nart, &hex);
         field(6, 30, 118, 20, album, na);
-        gtext_mid(6, 60, 118, 11, C_DIMINK, NOCOL, 1, "( ARTISTA )", -1);
+        gtext_mid(6, 60, 118, 11, C_DIMINK, NOCOL, 1, T("( ARTIST )", "( ARTISTA )"), -1);
         if (gtext_w(p, nart, 1) <= 108) gtext_mid(6, 75, 118, 11, C_INK, NOCOL, 1, p, nart);
         else {
             /* two lines, cut at a space */
@@ -922,24 +949,24 @@ static void draw_discs(void)
         }
         if (hex && hex[0] == '!') {
             u8 rec[40];
-            gtext_mid(6, 108, 118, 11, C_DIMINK, NOCOL, 1, "( TEMPLO )", -1);
-            gtext_mid(6, 123, 118, 11, C_INK, NOCOL, 1, dx_parse(hex - 1, rec) > 0 ? "Disponible" : dx_parse(hex - 1, rec) == -2 ? "Falta dxmon.pat" : dx_parse(hex - 1, rec) ? "Falta Legend Cup" : "Sin vencer", -1);
+            gtext_mid(6, 108, 118, 11, C_DIMINK, NOCOL, 1, T("( SHRINE )", "( TEMPLO )"), -1);
+            gtext_mid(6, 123, 118, 11, C_INK, NOCOL, 1, dx_parse(hex - 1, rec) > 0 ? T("Available", "Disponible") : dx_parse(hex - 1, rec) == -2 ? T("Needs dxmon.pat", "Falta dxmon.pat") : dx_parse(hex - 1, rec) ? T("Needs Legend Cup", "Falta Legend Cup") : T("Not beaten yet", "Sin vencer"), -1);
         } else if (hex && hex[0] && hex[1] && hex[2] && hex[3]) {
-            gtext_mid(6, 108, 118, 11, C_DIMINK, NOCOL, 1, "( DURACI\323N )", -1);
+            gtext_mid(6, 108, 118, 11, C_DIMINK, NOCOL, 1, T("( LENGTH )", "( DURACI\323N )"), -1);
             snprintf(t, sizeof t, "%c%c:%c%c", hex[0], hex[1], hex[2], hex[3]);
             gtext_mid(6, 123, 118, 11, C_INK, NOCOL, 1, t, -1);
         }
     } else {
         field(6, 30, 118, 20, "-", -1);
-        gtext_mid(6, 90, 118, 11, C_DIMINK, NOCOL, 1, "Ning\372n disco", -1);
+        gtext_mid(6, 90, 118, 11, C_DIMINK, NOCOL, 1, T("No disc", "Ning\372n disco"), -1);
     }
 
     panel(130, 30, 184, 122);
     {
         int d = hit(B_SEARCH, 134, 33, 100, 22);
-        pill(136, 35, 96, 18, s_query[0] ? s_query : "Buscar...", d || s_query[0]);
+        pill(136, 35, 96, 18, s_query[0] ? s_query : T("Search...", "Buscar..."), d || s_query[0]);
         d = hit(B_RANDOM, 234, 33, 76, 22);
-        pill(236, 35, 72, 18, "Al azar", d);
+        pill(236, 35, 72, 18, T("Random", "Al azar"), d);
     }
     draw_rows(136, LIST_Y, 162, ROWS, B_ROW, 0);
     rect(302, LIST_Y, 6, ROWS * ROW_H - 1, C_EDGE);
@@ -970,7 +997,7 @@ static void draw_discs(void)
         told = 1;
     }
     if (s_cd == CD_PROMPT) {
-        if (!told) lines(14, 164, 198, d_pick, 5);
+        if (!told) lines(14, 164, 198, ES ? d_pick : e_pick, 5);
         int d = hit(B_USE, 208, 158, 108, 38);
         int shut = 0;
         if (s_sel >= 0 && s_sel < s_nmatch) {
@@ -978,16 +1005,16 @@ static void draw_discs(void)
             u8 rec[40];
             shut = t && t[1] == '!' ? 1 - dx_parse(t, rec) : 0;
         }
-        pill(210, 160, 104, 34, shut == 3 ? "Falta parche" : shut == 2 ? "Falta L. Cup" : shut ? "Sin vencer" : s_sel >= 0 ? "Usar disco" : "Toca un disco", (s_sel >= 0 && !shut) || d);
+        pill(210, 160, 104, 34, shut == 3 ? T("Patch missing", "Falta parche") : shut == 2 ? T("Needs L. Cup", "Falta L. Cup") : shut ? T("Not beaten", "Sin vencer") : s_sel >= 0 ? T("Use disc", "Usar disco") : T("Tap a disc", "Toca un disco"), (s_sel >= 0 && !shut) || d);
         d = hit(B_CANCEL, 208, 198, 80, 36);
-        pill(210, 200, 76, 30, "Cancelar", d);
+        pill(210, 200, 76, 30, T("Cancel", "Cancelar"), d);
         back_button(B_CANCEL);
     } else {
-        if (!told) lines(14, 164, 198, d_look, 4);
+        if (!told) lines(14, 164, 198, ES ? d_look : e_look, 4);
         int d = hit(B_CLEAR, 208, 158, 108, 38);
-        pill(210, 160, 104, 34, "Ver todos", d);
+        pill(210, 160, 104, 34, T("Show all", "Ver todos"), d);
         d = hit(B_BACK, 208, 198, 80, 36);
-        pill(210, 200, 76, 30, "Volver", d);
+        pill(210, 200, 76, 30, T("Back", "Volver"), d);
         back_button(B_BACK);
     }
 }
@@ -1076,15 +1103,16 @@ static void bar(int x, int y, int w, int v, int max, u16 col)
 static void draw_monster(void)
 {
     static const char *const range[4] = { "Cerca", "Corta", "Media", "Larga" };
+    static const char *const e_none[] = { "There is no monster at the", "ranch right now." };
     static const char *const d_none[] = { "No hay ning\372n monstruo en el", "rancho ahora mismo." };
     char t[48], name[16];
     int d;
-    d = hit(B_TAB0, 98, 3, 104, 24); pill(100, 5, 100, 20, "Estado", d || s_mon_tab == 0);
-    d = hit(B_TAB1, 202, 3, 114, 24); pill(204, 5, 110, 20, "T\351cnicas", d || s_mon_tab == 1);
+    d = hit(B_TAB0, 98, 3, 104, 24); pill(100, 5, 100, 20, T("Status", "Estado"), d || s_mon_tab == 0);
+    d = hit(B_TAB1, 202, 3, 114, 24); pill(204, 5, 110, 20, T("Techniques", "T\351cnicas"), d || s_mon_tab == 1);
     if (!mon_present()) {
         field(6, 5, 90, 20, "-", -1);
         panel(6, 30, 308, 204);
-        lines(14, 38, 306, d_none, 2);
+        lines(14, 38, 306, ES ? d_none : e_none, 2);
         back_button(B_BACK);
         return;
     }
@@ -1093,35 +1121,35 @@ static void draw_monster(void)
     if (s_mon_tab == 0) {
         int fat = g_ram[MON + 0x23], str = (s8)g_ram[MON + 0x27];
         int idx = fat + str * 2, lose = idx >= 280 ? 7 : idx > 70 ? (idx - 70 + 34) / 35 : 0;
-        pill(6, 34, 70, 24, "Estr\351s", 0);
+        pill(6, 34, 70, 24, T("Stress", "Estr\351s"), 0);
         snprintf(t, sizeof t, "%d", str); field(80, 35, 44, 22, t, -1);
         bar(130, 40, 184, str < 0 ? 0 : str, 100, str >= 35 ? RGB(214, 70, 50) : RGB(96, 160, 84));
-        pill(6, 64, 70, 24, "Fatiga", 0);
+        pill(6, 64, 70, 24, T("Fatigue", "Fatiga"), 0);
         snprintf(t, sizeof t, "%d", fat); field(80, 65, 44, 22, t, -1);
         bar(130, 70, 184, fat, 100, fat >= 70 ? RGB(214, 70, 50) : RGB(96, 160, 84));
-        pill(6, 94, 70, 24, "Vida", lose > 0);
-        if (lose) snprintf(t, sizeof t, "pierde %d sem. extra por semana", lose);
-        else snprintf(t, sizeof t, "sin desgaste extra");
+        pill(6, 94, 70, 24, T("Life", "Vida"), lose > 0);
+        if (lose) snprintf(t, sizeof t, T("loses %d extra weeks every week", "pierde %d sem. extra por semana"), lose);
+        else snprintf(t, sizeof t, T("no extra wear", "sin desgaste extra"));
         field(80, 95, 234, 22, t, -1);
         panel(6, 126, 282, 108);
-        gtext(14, 132, 282, C_INK, NOCOL, 1, "El desgaste sale de la fatiga m\341s", -1);
-        gtext(14, 145, 282, C_INK, NOCOL, 1, "dos veces el estr\351s.", -1);
-        snprintf(t, sizeof t, "Ahora: %d + 2 x %d = %d", fat, str, idx);
+        gtext(14, 132, 282, C_INK, NOCOL, 1, T("The wear comes from fatigue plus", "El desgaste sale de la fatiga m\341s"), -1);
+        gtext(14, 145, 282, C_INK, NOCOL, 1, T("twice the stress.", "dos veces el estr\351s."), -1);
+        snprintf(t, sizeof t, T("Now: %d + 2 x %d = %d", "Ahora: %d + 2 x %d = %d"), fat, str, idx);
         gtext(14, 162, 282, C_INK, NOCOL, 1, t, -1);
-        gtext(14, 179, 282, C_DIMINK, NOCOL, 1, "Por encima de 70, cada semana que", -1);
-        gtext(14, 192, 282, C_DIMINK, NOCOL, 1, "pasa le quita semanas de vida de", -1);
-        gtext(14, 205, 282, C_DIMINK, NOCOL, 1, "m\341s (hasta 7).", -1);
+        gtext(14, 179, 282, C_DIMINK, NOCOL, 1, T("Above 70, each week that goes by", "Por encima de 70, cada semana que"), -1);
+        gtext(14, 192, 282, C_DIMINK, NOCOL, 1, T("takes extra weeks off its life", "pasa le quita semanas de vida de"), -1);
+        gtext(14, 205, 282, C_DIMINK, NOCOL, 1, T("(up to 7).", "m\341s (hasta 7)."), -1);
     } else {
         int table = mon_table(), n = 0;
         panel(6, 30, 308, 180);
-        gtext(14, 35, 150, C_DIMINK, NOCOL, 1, "T\351cnica", -1);
-        gtext(128, 35, 160, C_DIMINK, NOCOL, 1, "Usos", -1);
+        gtext(14, 35, 150, C_DIMINK, NOCOL, 1, T("Technique", "T\351cnica"), -1);
+        gtext(128, 35, 160, C_DIMINK, NOCOL, 1, T("Uses", "Usos"), -1);
         for (int slot = 0; slot < 24; slot++) {
             if (!g_ram[MON_TECH + slot * 2]) continue;
             int col = n / 11, y = 49 + (n % 11) * 14, x = 12 + col * 150;
             if (col > 1) break;
             int e = table >= 0 ? mon_entry(table, slot) : -1;
-            if (e >= 0) mon_text(g_ram + e, 16, t); else snprintf(t, sizeof t, "Casilla %d", slot + 1);
+            if (e >= 0) mon_text(g_ram + e, 16, t); else snprintf(t, sizeof t, T("Slot %d", "Casilla %d"), slot + 1);
             if (n & 1) shade(x, y - 1, 146, 14, C_PAPER_D, 90);
             gtext(x + 2, y, x + 112, C_INK, NOCOL, 1, t, -1);
             snprintf(t, sizeof t, "%d", g_ram[MON_TECH + slot * 2 + 1]);
@@ -1130,7 +1158,7 @@ static void draw_monster(void)
             n++;
         }
         panel(6, 212, 282, 24);
-        gtext(14, 218, 282, C_DIMINK, NOCOL, 1, "Usos: veces que la us\363 en combate.", -1);
+        gtext(14, 218, 282, C_DIMINK, NOCOL, 1, T("Uses: times it was used in battle.", "Usos: veces que la us\363 en combate."), -1);
     }
     back_button(B_BACK);
 }
@@ -1140,7 +1168,7 @@ static const char *const KEY_ROWS[4] = { "1234567890", "qwertyuiop", "asdfghjkl\
 static void draw_keys(void)
 {
     char t[40];
-    pill(6, 5, 60, 20, "Buscar", 0);
+    pill(6, 5, 60, 20, T("Search", "Buscar"), 0);
     field(64, 5, 196, 20, NULL, 0);
     {
         int x = gtext(70, 10, 254, C_INK, NOCOL, 1, s_query, -1);
@@ -1159,9 +1187,9 @@ static void draw_keys(void)
             gtext_mid(x + 1, y + 1, 30, 28, C_INK, NOCOL, 0, lab, -1);
         }
     {
-        int d = hit(B_KEY_DEL, 0, 206, 84, 34); pill(4, 209, 78, 28, "Borrar", d);
-        d = hit(B_KEY_SPACE, 84, 206, 146, 34); pill(86, 209, 142, 28, "espacio", d);
-        d = hit(B_KEY_OK, 230, 206, 90, 34); pill(232, 209, 84, 28, "Listo", 1);
+        int d = hit(B_KEY_DEL, 0, 206, 84, 34); pill(4, 209, 78, 28, T("Delete", "Borrar"), d);
+        d = hit(B_KEY_SPACE, 84, 206, 146, 34); pill(86, 209, 142, 28, T("space", "espacio"), d);
+        d = hit(B_KEY_OK, 230, 206, 90, 34); pill(232, 209, 84, 28, T("Done", "Listo"), 1);
     }
 }
 

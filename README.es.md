@@ -94,6 +94,9 @@ La pantalla inferior muestra un panel que cambia según lo que pide el juego:
   Monster Rancher 2. "Cancelar" equivale a △. Si en lugar de elegir se pulsa
   ✕, el juego lee su propio disco, como en una PlayStation.
 
+El panel sale en español cuando está puesta la traducción (`lang.pat`) y en
+inglés cuando no.
+
 ### Discos
 
 El juego identifica un CD por seis bytes de su tabla de contenidos: minuto y

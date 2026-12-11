@@ -89,12 +89,13 @@ The bottom screen shows a panel that changes with what the game asks for:
   ones it knows with how many times it has used them.
 - **At the Shrine**, when the game asks for a CD: the disc list. Drag to scroll
   (or use the bar on the right), search by artist or album with the on-screen
-  keyboard, or ask for a random one. Touch a disc and then "Use this disc" and
+  keyboard, or ask for a random one. Touch a disc and then "Use disc" and
   the game reads it as if the CD had been swapped; the panel also answers the
   prompt to put the Monster Rancher 2 disc back. "Cancel" is △. If you press ✕
   instead of choosing, the game reads its own disc, as on a PlayStation.
 
-The panel's own text is in Spanish for now.
+The panel is in English, and in Spanish when the Spanish translation
+(`lang.pat`) is in place.
 
 ### Discs
 
