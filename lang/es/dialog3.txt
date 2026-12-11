@@ -1,0 +1,182 @@
+485	<1>¡Se ve genial<2>!
+486	<1>¡Es un monstruo lindo<2>!
+487	<1>¡Es enorme<2>!
+488	<1>Es un monstruo pequeño<2>.
+489	<1>¡Se ve algo curioso<2>!
+490	<1>¡Se ve poderoso<2>!
+491	<1>Da un poco de miedo, ¿no<2>?
+492	<1>Tienes que ponerle<2>|<3>un nombre<4>.^<1>¿Cuál será<2>?|<5>(Escribe un nombre)
+493	<1>Ahora su nombre <2>es|<1>[M]<2>.^<3>Entonces lo registro con este nombre<4>.
+494	<1>Tal como se ve, Gaboo nació del lodo<2>.^<1>A mucha gente no le gusta su textura babosa<2>, <1>pero es un monstruo serio y bueno<2>.^<1>¿Lo llevas<2>?<3>
+495	<1>El gran atractivo de Arrow Head es su resistencia<2>.^<1>¿Lo llevas<2>?<3>
+496	<1>Ya tienes un monstruo<2>.
+497	<1>Por favor, elige el monstruo que te guste<2>.
+498	<1>Cuando cambia la estación<2>,^<1>también cambia la selección de monstruos<2>.^<1>Por favor, elige el monstruo que te guste<2>.
+499	<1>Tiger es un monstruo serio. Es veloz, pero le falta fuerza<2>.^<1>¿Lo llevas<2>?<3>
+500	<1>Como puedes ver<2>, <1>Mocchi es un monstruo de aspecto raro<2>.^<1>Pero a algunos les parece lindo<2> <1>y es bastante popular<2>.^<1>¿Lo llevas<2>?<3>
+501	<1>Aunque Hare es pequeño, gira con mucha agilidad y<2> <1>da puñetazos fuertes<2>.^<1>¿Lo llevas<2>?<3>
+502	<1>Las habilidades de Zuum son altas en todo y es un monstruo fácil de criar<2>.^<1>¿Lo llevas<2>?<3>
+503	<1>Hopper es pequeño pero lleno de energía<2>.^<1>Aunque a veces es demasiado travieso<2>.^<1>¿Lo llevas<2>?<3>
+504	<1>Los golpes de Suezo son muy certeros<2>. <1>Pero es algo tramposo y difícil de criar<2>.^<1>¿Lo llevas<2>?<3>
+505	<1>Muy bien, ¡buena suerte y críalo bien<2>!
+506	<1>¿Quieres vender un monstruo<2>?|<1>Pero si no tienes ninguno<2>.
+507	<1>Te compramos tu monstruo si tienes uno que no necesites<2>.
+508	<1>Podemos pagarte <2> G por tu monstruo. ¿Quieres venderlo<3>?<4>
+509	<1>El monstruo que trajiste es demasiado viejo<2>.^<1>Así que no podemos pagarte por él<2>.^<1>¿Está bien si nos lo llevamos<2>?<3>
+510	<1>Gracias<2>.
+511	<1>Entonces, ¿qué te gustaría hacer<2>?
+512	<1>Adiós<2>...|<1>¡[M]<2>!
+513	<1>En este templo podrás revivir monstruos a partir de piedras disco o de tablillas<2>.
+514	<1>Llegó el gran momento<2>.
+515	<1>Parece que en esta piedra disco hay sellado un monstruo muy raro<2>.
+516	<1>Lamento decirte que<2>...^<1>este monstruo raro solo puede revivirlo un entrenador autorizado por la IMa. Vuelve otro día<2>...
+517	<1>¡Parece que la IMa ya te autorizó<2>!<3><3>|<1>Así que ya puedo revivir tu monstruo<2>...
+518	<1>En este templo también puedes revivir monstruos a partir de tablillas<2>.
+519	<1>Por favor, cuídalo<2>|<3><1>mucho<2>.
+520	<1>(Pon el CD y oprime el botón <2>, o el botón <3> para cancelar.)
+521	<1>El monstruo que trajiste todavía no está bien entrenado<2>.^<1>Así que no podemos pagarte por él<2>.^<1>¿Está bien si nos lo llevamos<2>?<3>
+522	<1>|(Revisando el CD...)
+523	<1>|(Pon el CD.)
+524	<1>|(Leyendo los datos...)
+525	<1>(Vuelve a poner el CD de Monster Rancher 2 y oprime el botón <2>.)
+526	<1>(Pon bien el CD de Monster Rancher 2 y oprime el botón <2>.)
+527	<1>(Pusiste el CD de Monster Rancher 2. ¿Está bien?)<2>
+528	<1>¿Quieres congelar este monstruo<2>?<3>
+529	<1>No puedes<2>...|<1>mientras tengas uno<2>.
+530	<1>Necesitas dos o más monstruos congelados para combinar<2>.^<3><3><1>No tienes suficientes monstruos congelados<2>...
+531	<1>Combinar cuesta 500G. ¿Quieres continuar<2>?<3>
+532	<1>No tienes suficiente dinero<2>.
+533	<1>Te vas a quedar en bancarrota<2>.
+534	<1>Primero, elige el monstruo que quieres usar como raza principal<2>...
+535	<1>Después, elige un monstruo para combinarlo con él<2>.
+536	<1>¿Quieres usar un objeto como ingrediente secreto<2>?<3>
+537	<1>No tienes objetos que sirvan como ingrediente secreto<2>.
+538	<1>No puedes usar este objeto como ingrediente secreto<2>...
+539	<1>El pronóstico de esta combinación es bueno<2>.<3><3><3>|<1>Puedes esperarla con ilusión<2>.
+540	<1>El pronóstico es aceptable<2>...<3><3><3>|<1>Probablemente salga bien<2>.
+541	<1>Aquí el pronóstico es incierto<2>.
+542	<1>Esta combinación no se ve muy bien<2>.<3><3><3>|<1>No te la recomiendo<2>.
+543	<1>Esta depende solo de ti<2>.
+544	<1>Tienes demasiados monstruos congelados<2>...^<1>Hay que hacer espacio combinando monstruos o borrándolos<2>.
+545	<1>No tienes un monstruo para congelar<2>.
+546	<1>No puedes revivir tus monstruos congelados porque ya tienes uno<2>.
+547	<1>Parece que no tienes monstruos congelados<2>.
+548	<1>¿Qué tipo de reproducción quieres<2>?
+549	<1>¿Quieres llevar este monstruo a tu Rancho<2>?<3>
+550	<1>Lamento informarte que<2>...^<1>la IMa no nos permite revivir este monstruo<2>.
+551	<1>¿Continuamos<2>?<3>
+552	<1>No verás sus verdaderas habilidades hasta que esté acorralado<2>.
+553	<1>Se enfurece con facilidad<2>.
+554	<1>Rendirse no está en su naturaleza<2>.
+555	<1>Tiene los sentidos muy agudos<2>.
+556	<1>Es muy apasionado<2>.
+557	<1>Pierde por completo el control cuando se enoja<2>.
+558	<1>Parece que sabe aguantar las dificultades<2>.
+559	<1>Parece seguro de sí mismo<2>.
+560	<1>[M]<2>.<3>.<3>.<3>Mmm.|<3><3><1>Eso es un<2><3>.<3>.<3>.
+561	<1>¿Quieres seguir analizando<2>?<3>
+562	<1>.<2>.<2>.<3>No tiene ninguna característica que llame la atención<1>.
+563	<1>.<2>.<2>.<3>No tiene más características<1>.
+564	<1>El pronóstico de esta combinación es excelente<2>.<3><3><3>|<1>No puede fallar, salvo que pase algo raro<2>.
+565	<1>¿Seguro que quieres empezar a combinar<2>?<3>
+566	<1>¿Seguro que quieres congelar este monstruo<2>?<3>
+567	<1>¿Está bien revivirlo<2>?<3>
+568	<1>¿Está bien borrarlo<2>?<3>
+569	<1>En el Mercado<2>,^<1>puedes elegir "Conseguir un monstruo" o "Vender un monstruo<2>".
+570	<1>Aquí puedes conseguir un monstruo<2>.^<1>Los tipos de monstruos que hay aquí cambian según la estación<2>.^<1>Y<2>...|<1>los monstruos del mismo tipo tienen habilidades idénticas<2>^<3>sin importar cuándo los consigas<4>.
+571	<1>Puedes vender cualquier monstruo que no necesites y recibir dinero por él<2>.^<3>Pero<4>|<3>separarte de tu compañero<4>|<5><5><3>debe de ponerte muy triste<4>...
+572	<1>Aquí puedes revivir un monstruo a partir de una piedra disco (<2>CD<3>) o una tablilla<4> (<2>datos guardados de "Monster Rancher"<3>).^<5>¡De las piedras disco se pueden revivir más de 300 tipos de monstruos<4>!^<5>¡Vamos a criarlos con cariño<4>!
+573	<1>Aquí puedes combinar y congelar monstruos<2>.^<1>Recuerda: aunque congelar es gratis, <3>combinar cuesta dinero<4>.
+574	<1>Necesitas dos o más monstruos congelados para combinar<2>.^<3>Cuando combinas monstruos, sus puntos fuertes se unen<4><5><5><5><6> y nace un monstruo más fuerte<7>.^<1>Cuanto más maduros sean los monstruos<2>,^<8>¡más fuerte será el monstruo combinado<9>!
+575	<1>Aquí puedes congelar tus monstruos<2>.^<1>Los monstruos congelados no envejecen y sus habilidades no cambian<2>.^<3>Puedes usarlos para combinar<4>,^<5>¡y hacerlos pelear contra monstruos de <6>otros entrenadores<7>!
+576	<1>Aquí puedes revivir tu monstruo congelado<2>.
+577	<1>Solo puedes congelar cierta cantidad de monstruos<2>.^<3>Si llenas el congelador, tendrás que borrar los que sobren<2>.^<3>Piensa bien cuáles borras. Los monstruos borrados no se pueden revivir<2>.
+578	<1>¿Quieres usar este objeto como ingrediente secreto<2>?<3>
+579	<1>Aquí puedes ver los datos del monstruo que estás criando<2>.^<3>Pero no podrás ver nada si no tienes un monstruo<4>.
+580	<1>Este es el historial que [T] y yo hemos hecho hasta ahora<2>.
+581	<1>Puedes conseguir un trabajo de medio tiempo si tienes una PocketStation<2>.
+582	<1>Aquí puedes cargar los datos en la PocketStation. Después podrás hacer un trabajo de medio tiempo<2>.
+583	<1>Aquí puedes entregar los resultados del trabajo de medio tiempo que hiciste con la PocketStation<2>.
+584	<1>¡Puedes revivir un monstruo nuevo de la piedra disco (<2>CD<3>) que tengas, <4>[T]<5>!^<6>Prueba muchas piedras disco<7>|<8><8><4>porque podría salirte un monstruo muy raro<5>.
+585	<1>Puedes revivir un monstruo nuevo de la tablilla <2><3><3>(<4>datos guardados de "Monster Rancher"<5>).^<1>Si tienes esa tablilla, ¿por qué no la pruebas, [T]<2>?
+586	<1>Nunca se rinde hasta el último momento<2>.
+587	<1>Se emociona con facilidad<2>.
+588	<1>Parece que esconde sus verdaderas habilidades<2>.
+589	<1>Parece un poco impulsivo<2>.
+590	<1>Comparten una misma mente y se les considera uno solo<2>.
+591	<1>¡El monstruo se congeló con éxito<2>!
+592	<1>El monstruo revivió con éxito<2><3>
+593	<1>El monstruo se borró con éxito<2>...
+594	<1>Todavía no tenemos un monstruo para criar<2>.^<3>Hay que ir al Rancho <4>después de conseguir un monstruo<5>.
+595	<1>Vamos a llevar a [M] al Rancho, ¿sí<2>?<3>
+596	<1>¡Demos lo mejor para criar a [M]<2>!
+597	<1>Aquí puedes informarte sobre <2>las habilidades ocultas de tu monstruo<3>.^<1>Algunos monstruos tienen varias habilidades distintas que muestran en batalla<4>.
+598	<1>La Carta de Monstruo es<2>...^<3>una carta que [T] puede ganar al hacer nacer un monstruo por primera vez<4>.^<3>Cría muchos tipos distintos de monstruos<5>|<6><6><3>y junta muchas cartas<4>.
+599	<1>El Salón de la Fama está<2>|<3><3><1>reservado para los monstruos que crió [T]<2>,^<4>y aquí solo se guardan los historiales de ciertos monstruos destacados<5>.^<4>Demos lo mejor para que el de nuestro monstruo quede aquí<5>.
+600	<1>El Rancho es<2>|<3><3><1>donde están nuestra casa y el establo del monstruo<2>.^<4>Vamos a <5>criar monstruos en el Rancho<6>,^<7>pero<8>,<3><3><3>|<9>solo podemos criar <10>un monstruo a la vez<11>.
+601	<1>Aquí puedes guardar tu partida<2>,^<1>o volver a jugar cierta parte del juego<2>.
+602	<1>[T], si quieres dejar el juego en este punto<2>,^<3>no olvides<4> guardar tu partida aquí<5>.^<3>También puedes guardarla en el Rancho<6>.
+603	<1>Si eliges cargar<2>,^<1>continuarás desde el punto<2><3><3><1> donde guardaste la última vez<2>.^<4>Pero la partida que estás jugando se borrará<5>^<6>si no la guardas antes de elegir esta opción<7>.
+604	<1>Aquí clasificamos materiales para productos industriales<2>.^<1>Si tienes la PocketStation, <3><3>¡puedes hacer con ella un trabajo de medio tiempo<2>!^<4>(Para trabajar necesitas una PocketStation con 5 bloques libres.)^<5><1>¿Quieres ayudarnos<2>?<6>
+605	<1>¡Hola<2>!|<1>¿En qué te puedo ayudar hoy<2>?
+606	<1>No podemos pagarte nada por un desempeño tan pobre<2>.
+607	<1>¿Eh<2>?|<1>Eres entrenador, ¿verdad<2>?^<1>Parece que no traes a tu monstruo contigo<2>.^<1>¡Vuelve cuando tengas tu monstruo<2>!
+608	<1>¿Sabes qué clase de trabajo hacemos<2>?<3>
+609	<1>Quiero que ayudes a clasificar los materiales para los productos industriales<2>.^<1>Vienen en juegos de 2 piezas y cada pieza tiene su propio número<2>.^<1>Primero, si los dos números suman 10, ponlos en el contenedor de arriba<2>.
+610	<1>Bueno, ¿nos ayudas con este trabajo<2>?<3>
+611	<1>Entonces te doy los materiales<2>.^<3>(Pon la PocketStation en la ranura 1 de MEMORY CARD y oprime el botón <4>.)
+612	<1>(La PocketStation no está en la ranura 1 de MEMORY CARD.)
+613	<1>|(No tiene formato.)^<2>(¿Quieres darle formato?)<3>
+614	<1>(¿Quieres sobrescribir los datos del trabajo de medio tiempo?)<2>
+615	<1>(No hay suficientes bloques de memoria en la PocketStation.)^<2>(Necesitas 5 bloques de memoria.)
+616	<1>(Escribiendo los datos. No saques la PocketStation.)
+617	<1>(Los datos se escribieron con éxito en la PocketStation.)
+618	<1>(No se pudieron escribir los datos.)^<2>|(¿Reintentar?)<3>
+619	<1>Aquí tienes... eso es todo<2>.^<1>No se te pagará por un trabajo ofrecido antes ni por uno que conseguiste en otro lugar<2>.^<1>Bueno, ¡buena suerte con tu trabajo<2>!
+620	<1>Lamento oír eso, pero no hay mucho que podamos hacer<2>.|<1>¡Pero vuelve pronto<2>!
+621	<1>¿Hiciste algún trabajo<2>?<3>
+622	<1>Déjame ver los resultados de tu trabajo<2>.^<3>(Pon la PocketStation en la ranura 1 de MEMORY CARD y oprime el botón <4>.)
+623	<1>|(Ocurrió un error.)
+624	<1>(No se encuentran los datos del trabajo de Monster Rancher 2.)
+625	<1>¿Eh? Los números son distintos a los de los materiales que te di la última vez<2>.^<1>Lamento decírtelo, pero no puedo pagarte nada<2>.|<3><3><3><1>Bueno, nos vemos la próxima<2>.
+626	<1>|(Leyendo los datos.)
+627	<1>(Los datos se leyeron con éxito de la PocketStation.)
+628	<1>(No se pudieron leer los datos.)
+629	<1>Así que clasificaste <2> materiales distintos, ¿eh<3>?^<1>¡Este es tu pago, <4> G por tu trabajo<3>!
+630	<1>Y este es tu bono por un trabajo bien hecho<2>.^<3>|(¡Obtuviste|<4>!)
+631	<1>Por cierto, ¿qué tal si haces el siguiente trabajo<2>?<3>
+632	<1>Si te doy materiales nuevos para el siguiente trabajo<2>,^<1>no podré pagarte por el trabajo que estás haciendo con los materiales viejos<2>.^<1>¿Aun así quieres tomar un trabajo nuevo<2>?<3>
+633	<1>¿Por qué no vuelves cuando termines tu trabajo actual<2>?
+634	<1>|(El formato falló.)
+635	<1>|(Formato completado.)
+636	<1>|(Dando formato...)
+637	<1>¡Hiciste un gran trabajo! Clasificaste <2> tipos distintos de materiales, ¿eh<3>?^<1>¡Este es tu pago, <4> G por tu trabajo<3>!
+638	<1>Y este también es tu bono por un trabajo bien hecho<2>.^|<3>(¡Obtuviste|<4>!)
+639	<1>Ah, sí, este es un bono especial para ti por tu buen trabajo constante<2>.^|<3>(¡Obtuviste|<4>!)
+640	<1>¡Vuelve pronto<2>!
+641	<1>No creo haberte pedido que hicieras este trabajo<2>.
+642	<1>|(El programa de la PocketStation está en uso.)^<1>|(Termina el programa en uso.)
+643	<1>Segundo, si los dos son iguales, ponlos en el contenedor de abajo<2>.^<1>Si no, toma la pieza con el número más alto<2>.^<1>El pago depende de cuántos materiales clasifiques<2>.^<1>También recibirás un bono especial si lo haces bien. ¡Buena suerte<2>!
+644	<1>|(Revisando la ranura 1 de MEMORY CARD.)
+645	<1>Hola<2>.^<1>Por favor, firma aquí con tu nombre<2>.
+646	<1>[T]<2>,|<3><3><3><4>vas a ser entrenador, ¿verdad<5>?^<4>Vamos a hacerte la prueba de tipo de entrenador. Por favor, responde estas preguntas<5>.
+647	<1>Eso es todo<2>.|<3><3><4>¡Muchas gracias<5>!^<4>Por favor, espera aquí un momento<5>.
+648	<1>Hola<2>, <3><3><4>[T]<5>.|<3><3><1>Gracias por esperar<2>.^<4>Le estaba explicando a la asistente qué tipo de entrenador eres<5>.
+649	<1>Ella es la asistente de entrenador que irá a tu rancho<2>.^<3>Todavía es un poco infantil<4>,|<5><5><1>pero de verdad es una buena chica<2>.^<3>Aquí está<4>, <5>|<1>¡Coltia<2>!
+650	<1>Mucho gusto<2>,|<1>[T]<2>.|<3><3><1>Soy Coltia<2>.^<1>Por favor, dime<2>|<3><3><4>¡Colt<5>!
+651	<1>Van a trabajar juntos bastante tiempo, así que traten de llevarse bien<2>.^<3>Da lo mejor para criar bien a un monstruo y que gane los 4 Grandes<4>.^<1>¡Espero mucho de ti<2>!
+652	<1>¡Sí, señor<2>!^<3>Bueno, [T]<4>,|<1>¡demos lo mejor<2>!
+653	<1>Primero<2>, <3><3><3><1>debes conseguir un monstruo en el Mercado del Pueblo, o<2>^<1>en el Templo, reviviéndolo de una piedra disco o una tablilla, y luego llevarlo al Rancho<2>.^<1>Bueno, Coltia<2>,|<3><3><4>¡buena suerte<5>!
+654	<1>¡Gracias<2>!
+655	<1>.<2>.<2>.<2><3>Uf<4>.|<2><2><5>Qué bueno que me tocó trabajar contigo<6>.^<5>Yo también quiero ser entrenadora algún día<6>.^<5>Así que, [T]<6>,|<5>voy a ver cómo crías a un monstruo y trataré de aprender de ti<6>.^<5>Por cierto<6>...
+656	<1>¿Viste esa información de ahí<2>?^<3>Yo <4>todavía soy novata aquí<5>.^<1>Y tú, [T], también acabas de volverte entrenador, ¿verdad<2>?^<1>¿Hay algo que quieras preguntar<2>?
+657	<1>Los asistentes de entrenador son<2>|<3><3><1>personas preparadas para ayudar a los entrenadores<2>.^<1>Pasan años de duro entrenamiento<2><3><3><4> para adquirir conocimientos expertos<5>|<3><3><6>sobre cómo criar monstruos<7>,^<8>igual que <3>y<3>o<9><3>.
+658	<1>Un torneo es un evento donde los entrenadores hacen pelear a los monstruos que criaron<2>.^<1>La meta general del entrenador es ganar torneos y ganar dinero para criar monstruos nuevos<2>.
+659	<1>Los 4 Grandes son los torneos de más alto rango<2>.^<1>En ellos solo pueden participar los monstruos más fuertes y selectos<2>.^<3>La meta de todo entrenador<4> <5><5><6>es ganar los cuatro<7>.
+660	<1>Una piedra disco (<2>CD<3>) es una piedra redonda donde hay un monstruo sellado<4>.^<1>No sabes qué monstruo hay en una piedra disco hasta que la revisas en el Templo<4>.^<1>¡Prueba todas las piedras disco que puedas<5>!
+661	<1>El Rancho es donde se cría a un monstruo<2>.^<1>Nuestra casa<2><3><3><1> y el establo del monstruo también están en el Rancho<4>.
+662	<1>¿Terminaste<2>?<3>
+663	<1>Entonces<2>,|<3><3><4>vamos a buscar<5>|<3><6>nuestro monstruo<7>!
+664	<1>¿Qué quieres que te explique<2>?
+665	<1>|(No tiene formato. Oprime el botón <2>.)
+666	<1>|(Se sacó la PocketStation.)^<1>(Se cancela el formato. Oprime el botón <2>.)

@@ -1,0 +1,331 @@
+# artists whose albums go into the Shrine's disc list (tools/mkdiscs.py), one per line
+The Beatles
+The Rolling Stones
+Led Zeppelin
+Pink Floyd
+Queen
+David Bowie
+Bob Dylan
+Elvis Presley
+Michael Jackson
+Madonna
+Prince
+U2
+Nirvana
+Pearl Jam
+Soundgarden
+Alice in Chains
+Radiohead
+Oasis
+Blur
+The Cure
+Depeche Mode
+New Order
+Joy Division
+The Smiths
+R.E.M.
+Red Hot Chili Peppers
+Metallica
+Iron Maiden
+Black Sabbath
+Judas Priest
+Megadeth
+Slayer
+Pantera
+AC/DC
+Guns N' Roses
+Aerosmith
+Van Halen
+Bon Jovi
+Def Leppard
+Kiss
+Deep Purple
+Rush
+The Who
+The Doors
+Jimi Hendrix
+Eric Clapton
+Fleetwood Mac
+Eagles
+Bruce Springsteen
+Tom Petty and the Heartbreakers
+Dire Straits
+The Police
+Sting
+Genesis
+Phil Collins
+Peter Gabriel
+Yes
+King Crimson
+Jethro Tull
+Supertramp
+Electric Light Orchestra
+Elton John
+Billy Joel
+Stevie Wonder
+Marvin Gaye
+Aretha Franklin
+James Brown
+Ray Charles
+Bob Marley & The Wailers
+ABBA
+Bee Gees
+Whitney Houston
+Mariah Carey
+Celine Dion
+Janet Jackson
+Britney Spears
+Christina Aguilera
+Backstreet Boys
+*NSYNC
+Spice Girls
+Destiny's Child
+TLC
+Alanis Morissette
+Sheryl Crow
+No Doubt
+Garbage
+The Cranberries
+Björk
+Tori Amos
+Fiona Apple
+Sarah McLachlan
+Green Day
+The Offspring
+blink‐182
+Weezer
+Foo Fighters
+The Smashing Pumpkins
+Stone Temple Pilots
+Nine Inch Nails
+Marilyn Manson
+Tool
+Rage Against the Machine
+Korn
+Limp Bizkit
+Linkin Park
+System of a Down
+Deftones
+Slipknot
+Rammstein
+Sepultura
+Dream Theater
+Faith No More
+Beastie Boys
+Run‐D.M.C.
+Public Enemy
+2Pac
+The Notorious B.I.G.
+Dr. Dre
+Snoop Dogg
+Eminem
+Jay‐Z
+Nas
+Wu‐Tang Clan
+OutKast
+A Tribe Called Quest
+Fugees
+Lauryn Hill
+Missy Elliott
+Daft Punk
+The Prodigy
+The Chemical Brothers
+Fatboy Slim
+Massive Attack
+Portishead
+Moby
+Aphex Twin
+Kraftwerk
+Jean‐Michel Jarre
+Enya
+Enigma
+Pet Shop Boys
+Duran Duran
+a‐ha
+Eurythmics
+Tears for Fears
+INXS
+Simple Minds
+Talking Heads
+Blondie
+Ramones
+The Clash
+Sex Pistols
+The Velvet Underground
+Lou Reed
+Iggy Pop
+Pixies
+Sonic Youth
+Beck
+The White Stripes
+The Strokes
+Coldplay
+Muse
+Travis
+The Verve
+Suede
+Pulp
+Manic Street Preachers
+Placebo
+Jamiroquai
+Simply Red
+George Michael
+Robbie Williams
+Kylie Minogue
+Roxette
+Ace of Base
+Scorpions
+Europe
+Santana
+Carlos Santana
+Shakira
+Ricky Martin
+Enrique Iglesias
+Luis Miguel
+Juan Gabriel
+Maná
+Soda Stereo
+Gustavo Cerati
+Café Tacvba
+Caifanes
+Los Fabulosos Cadillacs
+Héroes del Silencio
+Enanitos Verdes
+Los Prisioneros
+Charly García
+Fito Páez
+Andrés Calamaro
+Joaquín Sabina
+Alejandro Sanz
+Juanes
+Carlos Vives
+Selena
+Gloria Estefan
+Celia Cruz
+Marc Anthony
+Juan Luis Guerra
+Rubén Blades
+Héctor Lavoe
+Willie Colón
+Tito Puente
+Buena Vista Social Club
+Molotov
+Aterciopelados
+La Ley
+Mecano
+Julio Iglesias
+José José
+Vicente Fernández
+Los Tigres del Norte
+Thalía
+Paulina Rubio
+Laura Pausini
+Eros Ramazzotti
+Andrea Bocelli
+Luciano Pavarotti
+Frank Sinatra
+Nat King Cole
+Ella Fitzgerald
+Louis Armstrong
+Miles Davis
+John Coltrane
+Duke Ellington
+Billie Holiday
+Charles Mingus
+Herbie Hancock
+Dave Brubeck
+Thelonious Monk
+Johnny Cash
+Willie Nelson
+Dolly Parton
+Garth Brooks
+Shania Twain
+Simon & Garfunkel
+Paul Simon
+Neil Young
+Joni Mitchell
+Leonard Cohen
+Van Morrison
+Cat Stevens
+James Taylor
+Carole King
+Creedence Clearwater Revival
+The Beach Boys
+The Kinks
+The Byrds
+Grateful Dead
+Lynyrd Skynyrd
+ZZ Top
+Journey
+Foreigner
+Boston
+Toto
+Chicago
+Earth, Wind & Fire
+Donna Summer
+Tina Turner
+Cher
+Barbra Streisand
+Lionel Richie
+Diana Ross
+The Supremes
+The Jackson 5
+The Temptations
+Otis Redding
+Sade
+Seal
+Lenny Kravitz
+R. Kelly
+Boyz II Men
+Usher
+Mary J. Blige
+Alicia Keys
+Norah Jones
+Dave Matthews Band
+Counting Crows
+Hootie & the Blowfish
+Matchbox Twenty
+Goo Goo Dolls
+Live
+Bush
+Creed
+Third Eye Blind
+Sublime
+311
+Incubus
+Hole
+Jane's Addiction
+Primus
+Ministry
+White Zombie
+Type O Negative
+Motörhead
+Ozzy Osbourne
+Dio
+Helloween
+Blind Guardian
+Nightwish
+Opeth
+In Flames
+Ludwig van Beethoven
+Wolfgang Amadeus Mozart
+Johann Sebastian Bach
+Antonio Vivaldi
+Pyotr Ilyich Tchaikovsky
+Frédéric Chopin
+John Williams
+Hans Zimmer
+Ennio Morricone
+Nobuo Uematsu
+Yoko Kanno
+Joe Hisaishi
+Koji Kondo
+X JAPAN
+L'Arc~en~Ciel
+Utada Hikaru
+Namie Amuro
+Ayumi Hamasaki
+B'z
+Hikaru Utada
+Yellow Magic Orchestra
+Ryuichi Sakamoto

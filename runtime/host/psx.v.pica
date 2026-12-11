@@ -1,0 +1,51 @@
+; PSX primitives: positions in pixels, colours 0..255, texture coordinates in
+; 1/1024 of the texture, and which of the three texture units reads them (the
+; others read the blank texel their atlas starts with)
+
+.fvec proj[4]
+
+; k.w: a little over 1/255, so that no colour comes out one short
+.constf k(0.0, 1.0, -0.5, 0.003937)
+; a unit of texture coordinates, and the blank texel (4, 4) before and after the scale
+.constf t(0.0009765625, -4.0, 0.00390625, 0.0)
+
+.out outpos position
+.out outclr color
+.out outtc0 texcoord0
+.out outtc1 texcoord1
+.out outtc2 texcoord2
+
+.alias inpos v0
+.alias inclr v1
+.alias intc v2
+.alias insel v3
+
+.proc main
+	mov r0.xy, inpos.xy
+	mov r0.z, k.z
+	mov r0.w, k.y
+
+	dp4 outpos.x, proj[0], r0
+	dp4 outpos.y, proj[1], r0
+	dp4 outpos.z, proj[2], r0
+	dp4 outpos.w, proj[3], r0
+
+	mul outclr, k.wwww, inclr
+
+	; (uv - blank) * scale, times 1 or 0, plus blank
+	mov r1, k.xxxx
+	add r1.xy, t.yy, intc.xy
+	mul r1.xy, t.xx, r1.xy
+
+	mul r2, r1, insel.xxxx
+	add r2.xy, t.zz, r2.xy
+	mov outtc0, r2
+	mul r2, r1, insel.yyyy
+	add r2.xy, t.zz, r2.xy
+	mov outtc1, r2
+	mul r2, r1, insel.zzzz
+	add r2.xy, t.zz, r2.xy
+	mov outtc2, r2
+
+	end
+.end

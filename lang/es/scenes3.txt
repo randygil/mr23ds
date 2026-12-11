@@ -1,0 +1,227 @@
+470	Por cierto, nos enorgullece decirles que este es mes de descuento.^El costo total es de solo <1>1,000G<2>.^Les recomiendo mucho apuntarse a nuestro programa.
+471	¿Vieron el aviso?^Ofrecemos un costo total de <1>1,000G<2>.
+472	El descuento es solo por un mes. Es la oportunidad para entrar.
+473	¿Recibieron nuestro anuncio?^Ofrecemos la expedición por un costo total de <1>1,000G<2>.
+474	El descuento dura solo un mes. Por favor, usen nuestras instalaciones.
+475	Ah, eres tú.
+476	[T] y Colt.
+477	[T] y la señorita Colt.
+478	Anden, elijan el lugar. Rápido.
+479	Bien, elijan su lugar.
+480	Por favor, elijan su lugar.
+481	La cuota es de <1>2,000G<2>. Volvimos al costo normal.
+482	Nuestro costo volvió a <1>2,000G<2>.
+483	[T],^tu monstruo está arriba del rango B.^Entonces puedes usar el lugar que quieras.
+484	Oh, [M] está arriba del rango B.^Entonces pueden usar el lugar que quieran.
+485	Nunca pensé que tu monstruo vencería a un monstruo salvaje.^Lástima que no lo atraparon.^Pero les doy las gracias.
+486	Lástima que no lo atraparon.^Pero gracias.
+487	B-bueno.
+488	Ah, sí, el premio en dinero. Casi lo olvido.^Toma.
+489	Bueno, sigan así.
+490	Oh, lo hicieron otra vez.^Buen trabajo...
+491	Tu monstruo es bastante bueno.^Diré que buen trabajo.
+492	Toma, el premio en dinero.
+493	Qué lástima que no lo atraparon. Pero lo vencieron...^Lo sabía. Sabía que el monstruo de [T] es fuerte.
+494	Es demasiado halago.
+495	No, para nada.^Gracias a ustedes, los demás entrenadores no tienen que preocuparse por los ataques de los salvajes.^Muchísimas gracias.
+496	Permítanme entregarles el premio en dinero.
+497	Volveré a contar con ustedes.
+498	Lo hicieron muy bien.
+499	Lo hicieron otra vez.^No sé cómo agradecerles.
+500	Muchísimas gracias.^Gracias a [T] y a la señorita Colt,^los demás entrenadores no tienen que preocuparse por el ataque del monstruo salvaje.
+501	Corre el rumor de que en esta región aparece un monstruo grande parecido a un pez.^Dicen que se parece a un Zilla, legendario y antiguo...^Tengan cuidado.
+502	Gracias.
+503	Mejor voy a tirar esto...
+504	Señorita Colt,^corre el rumor de que aparece un monstruo grande en la región de los montes Papas.^Sé que su fuerte [M] puede vencerlo de un golpe.^Pero tengan cuidado.
+505	Gracias...
+506	¿Te acuerdas de las huellas que encontramos cuando fuimos de aventura con Rovest, [T]?^¿Serán las huellas de ese monstruo del que hablan?^Da un poco de miedo, pero tengo curiosidad.
+507	¿Qué...?^¿Qué recogiste, [M]?
+508	Parece una lanza.^¿Dónde la encontraste?^...Me la llevo por ahora.
+509	[T] y señorita Colt.^Supe que ya son maestros.^Felicidades.
+510	M-muchas gracias...
+511	Lo sabía. Sabía que [T] llegaría al rango de maestro.^Por favor, acuérdense de nosotros y usen nuestras instalaciones.
+513	......qué raro^[M],^[M], ¿qué pasó?
+514	¡[M]!
+515	...¿qué rayos...? ¿Qué es ese ruido?
+516	¡Aaah!
+517	...se detuvo... pero... ¿estará bien?
+518	¿Estás bien? ¿Qué pasó?
+519	No...^No me digas que excavaste eso...
+520	...ahora tenemos aguas termales...
+521	¡Cuac, cuac, cuac!
+522	¿Qué pasa, Joy?^...¿mmm? ¿Qué es esto?
+523	Me quedo con esto por ahora. Luego le pregunto al maestro.
+524	Bueno... no sé si genial sea la palabra correcta...^En fin... bien hecho, [M].
+525	[T] y Colt, supe que volvieron las aguas termales.
+526	Sí, maestro Pabs.^[M] las excavó.
+527	Pasan cosas raras...^Me gustaría darme un chapuzón.
+528	Claro... Están por aquí.
+529	Mmmm... Qué buen baño.^Voy a repetirlo...
+530	Cuando quiera.^Ah, eso me recuerda. Maestro Pabs, encontré esto en las aguas termales.^¿Sabe qué es?
+531	Déjame ver...^mmm... Dice "el agua es" o "nacido".^Quizá en el Lab. encuentren más información sobre esto. Llévenlo y pregunten.
+532	Al Lab. Gracias, maestro Pabs.
+533	Nos vemos luego, [T] y Colt.
+534	......|Vayamos al Lab. más tarde.
+535	[T],^hoy fui al altar y noté que se ve bastante descuidado...^Por nuestros monstruos que ya no están,^mejorar el altar puede ser buena idea.^Cuesta 5,000G. ¿Qué opinas? ¿Renovamos el altar<1>?
+536	Tienes razón.^"Los monstruos mueren, pero sus almas viven". Eso decía el maestro Pabs.^Esos monstruos que se fueron estarán contentos.^Entonces llamo al conocido del maestro.
+537	...está bien. Iré otra vez a limpiarlo.
+538	¡Mira esto! El altar nuevo.
+539	Los monstruos en el cielo quizá estén contentos...
+540	¡Colt! ¿¡Qué estás haciendo!?
+541	¿¡Q-qué, maestro Pabs!?
+542	¡Y tú, [T]!^¡Cómo puedes dejar el altar así!^¿¡Crees que llegaste a tu rango sin ayuda!?
+543	...el altar...^Ay, no. Olvidé limpiarlo.
+544	¡Eso no se olvida!^"La mancha del altar es la mancha del alma". ¡Te dije que nunca olvidaras limpiar el altar!
+545	S-sí,^lo siento, maestro.
+546	¡No te disculpes conmigo! Tú sabes con quién disculparte.^¿Y por qué no renuevan el altar? Quizá sea lo más apropiado.^No digo que gasten hasta el último centavo, pero hay que recompensar a esos monstruos.
+547	Sí...^[T], lo siento.^Limpiar el altar era mi deber. Y aun así te regañaron a ti también.^...pero qué hacemos. Agrandar el altar costará unos 8,000G, ¿está bien<1>?
+548	Sí. Creo que sí.^Yo lo arreglo.
+549	......|Ya veo.^Bueno, agrandemos el altar algún día.
+550	Mira, ya quedó... un altar nuevo.
+551	Pedí que lo hicieran bastante grande.^Espero que los monstruos en el cielo ya me perdonen...
+552	Oye, [T].^¿Te acuerdas de que hablamos de renovar el altar?^Cuesta 5,000G. ¿No crees que ya es hora de hacerlo<1>?
+553	...está bien. La próxima vez.
+554	Oye, [T].^¿Te acuerdas de que hablamos de renovar el altar?^Cuesta 8,000G. ¿No crees que ya es hora de hacerlo<1>?
+555	[T], como agrandamos el altar, voy a ir a limpiarlo.
+556	Uf...^¿Lo habremos hecho demasiado grande?... Limpiarlo es mucho trabajo...
+557	¡Cuac, cuac!
+558	¿Qué, Joy?...^¿Qué?
+559	¿Qué es esto? Un palo...^Creo que me lo llevo a casa...
+560	Buena chica, Colt.^Veo que estás limpiando el altar.
+561	Maestro Pabs, mire esto.
+562	Esto es...^Tienes suerte, Colt.
+563	¿Qué es?
+564	Es un regalo de los monstruos del cielo. Llévalo al Lab. Puede que pase algo bueno.
+565	¿Qué es, maestro?
+566	Solo llévalo al Lab. Puedes usarlo para combinar.^Y de ahora en adelante no olvides mantener limpio el altar.
+567	No lo olvidaré...^¿Qué será esto? Lo llevaré al Lab. la próxima vez que vaya.
+568	¿Para qué me llamaste?
+569	Perdón por molestarlo, maestro...^Pero quiero que vea esto.
+570	[M] lo encontró durante su expedición en Torble...
+571	...¡esto es una Barba de Zilla!^Es una especie antigua de monstruo de hace varios cientos de años.^Mi maestro me mostró esta barba una sola vez.
+572	¿Es el monstruo Zilla que no se puede criar? Están extintos, ¿no?
+573	Con la técnica que tenían en esa época, era imposible.^Lo intentaron todo.
+574	Maestro,^¿cree que podamos revivir al Zilla con esta barba?
+575	Deberías preguntarle al muchacho del Lab.^Sé que investigaba algo así.
+576	Bien. Le preguntaré.
+577	Nos vemos.
+578	Zilla... ¿Qué clase de monstruo habrá sido?^Me da curiosidad entrenar uno.
+579	Sí... Hola, maestro Pabs.
+580	Colt, [T], les traje esto.
+581	Legend Cup...^¿qué es esto?
+582	Es el torneo que enfrenta a los participantes contra el elegido de la FIMBA o el mío.^Yo voy a inscribir a Most.
+583	¡¡¡!!!^Most es el monstruo más fuerte que tiene. ¡Ganó los 4 Grandes!
+584	La FIMBA inscribirá a su monstruo más fuerte.
+585	¿La FIMBA participa en esto?^¿Por qué... por qué decidió abrir un torneo así?
+586	Estuve hablando con un entrenador de la FIMBA.^Vimos que los entrenadores que llegan a maestro pierden el impulso y se vuelven flojos.^Así que creamos un incentivo para ellos...^El Salón de la Fama.
+587	¿¡El Salón de la Fama!?
+588	Antes dejábamos entrar al Salón de la Fama a cualquier monstruo que alcanzara cierto nivel de fuerza.^Pero de ahora en adelante solo entrarán los ganadores del torneo.
+589	Entonces...
+590	Este torneo es para quien haya ganado los 4 Grandes.^Así que tu [M] puede entrar.
+591	Si [M] está en buena forma, participen.^Espero verlos ahí.
+592	......[T], puede que sea esto. Puede que sea la oportunidad de entrar al Salón de la Fama.^¡Vamos a entrar a este torneo, pase lo que pase!
+593	Mejor voy a tirar esto...
+594	No podemos renunciar a esto.
+595	Oh, Colt. Cuánto tiempo sin verte.
+596	Maestro Pabs, qué gusto verlo.^[T], él es el maestro Pabs.
+597	[T]...^Soy Pabs. Mucho gusto.
+598	Fue el mejor entrenador.
+599	Ya, Colt.^[T], sigue trabajando bien con Colt.^Ya me tengo que ir. Tengo una cita.
+600	El maestro Pabs era el entrenador número uno de la IMa.^Ya sé, no lo parece.
+601	¿Qué te pasa, [M]?
+603	Oye, [M] no quiere "Carne".
+604	Quiere "Pescado".^¿Qué hacemos? ¿Le damos el "Pescado"<1>?
+605	...Está bien.
+606	Así es.^¡Te la tienes que comer, [M]!
+607	[M] no quiere comer "Papa".
+608	Quiere "Carne".^¿Qué hacemos? ¿Le damos la "Carne"<1>?
+609	Sí... entendido.
+610	Claro, no hay que malcriarlo.^Tienes que comer, [M].
+611	Oye, [M] dice que odia la "Papa".
+612	[M] dice que odia la "Carne".
+613	Dice que le traigan "Pescado".^¿Qué hacemos? ¿Quieres darle un "Pescado"<1>?
+614	Supongo que no hay remedio...
+615	Así es, [M]. No te quejes.
+616	[T],^[M] quiere más "Papa".
+617	¿Quieres darle más "Papa"<1>?
+618	Entendido. Aquí tienes, [M].
+619	Tienes razón. No podemos malcriarlo.^[M], ¡ya comiste suficiente por hoy!
+620	Toma, come bien.
+621	Mira esto. ¡Una marca de diamante!
+622	Vamos a juntar cinco de estas.
+623	Con esta van dos... faltan tres...
+624	¡No aguanto las ganas de tenerlas todas!
+625	Esta es la tercera... faltan dos...
+626	Esta es la cuarta. Falta una.
+627	¡Sí! ¡El quinto diamante!
+628	Quiere una "Gelatina".^¿Quieres darle una "Gelatina"<1>?
+629	[T],^[M] quiere más del "Pescado" que le acabamos de dar.
+630	¿Quieres darle más "Pescado"<1>?
+631	Está bien...^toma, [M].
+632	Tienes razón. No podemos malcriarlo.^Ya comiste suficiente, [M].
+633	[T],^[M] quiere más "Carne".
+634	¿Qué hacemos? ¿Quieres darle más "Carne"<1>?
+635	Sí. No te quejes.
+636	¡Si juntamos cinco de estas, nos dan una "Lata de Juguetes"!^Siempre quise una de niña.^Me la quedo.
+637	¡Oh, una marca de diamante!
+638	¡Ya puedo conseguir una "Lata de Juguetes"!^Voy a mandar estas cinco marcas.
+639	¿¡Qué!?^¿E-esto es...?
+640	...ya veo... así que esto es el "Capullo de Worm"...
+641	El Worm hace un capullo y a veces se vuelve un monstruo distinto...^Recuerdo haberlo leído en un libro de texto...
+642	¡Tengo que avisarle al maestro Pabs!
+643	Es este, maestro.
+644	Mmm... Es un "Capullo de Worm".^También es la primera vez que veo uno de verdad.^Por aquí no había ningún Worm.
+645	Solo lo había visto en los archivos de la FIMBA. Estoy tan sorprendido como ustedes.^Es increíble que el Worm haga un capullo tan grande de un día para otro.
+646	¡Mira, se mueve!
+647	¿¡Quieres decir que ya está saliendo!?
+648	Ya se detuvo...
+649	¡Oh!
+650	¡Aaah!
+651	Guau, increíble.
+652	......|Ahora da miedo.
+653	Te volviste muy lindo, [M].
+654	Tomó una forma muy distinta.
+655	Quedaste lindo, [M].
+656	......|Creo que me gustaba más como se veía antes.
+657	Bueno, ya renació.^Cuídenlo mucho.^Yo me voy.
+658	Nos vemos, maestro.
+659	Es increíble, [T].^Ahora se ve muy distinto. Pero vamos a cuidarlo mucho.
+660	E-esto es...^¿Qué monstruo es este?
+661	No sé... Yo tampoco lo había visto...^Nunca supe que saliera uno así.
+662	¿Una especie nueva?
+663	Supongo... Hay que reportarlo a la IMa.^Voy a la IMa. ¡Cuiden a este monstruo!
+664	Sí, maestro.
+665	Guau, esto no me lo esperaba.^¡Tenemos que cuidarlo mucho!
+667	¡Estamos en el Torneo Oficial de Grado E!^Los monstruos jóvenes se reúnen aquí con la ambición de ser la estrella del mañana.^Es hora de empezar el torneo oficial.
+668	¡Estamos en el Torneo Oficial de Grado D!^¿Quién sobrevivirá esta vez? Los ojos de los fans están pegados a esta batalla.^¡Y empezamos!
+669	Pasaron tres meses desde el último Torneo Oficial de Grado C.^Y aquí estamos de nuevo. Las futuras estrellas se reúnen otra vez.^El emocionante torneo está por comenzar.
+670	Pasaron tres meses desde el último Torneo Oficial de Grado B.^Y aquí estamos de nuevo. Esta es la pared con la que topan casi todos. ¿Quién la superará esta vez?^El torneo está por comenzar.
+671	Cambió la estación. ¡Sí, por fin estamos en el Torneo Oficial de Grado A!^¿Quién alcanzará el grado más alto? Los más fuertes que puedas imaginar están aquí, listos para pelear.
+672	Estamos en el Torneo Oficial de Grado S: el más alto.^¡Los monstruos más feroces pelearán por el oro! La batalla está por comenzar.
+673	Es nuestro primer torneo oficial.^Estoy un poco nerviosa...^¡Pero vamos por la victoria!
+674	[T], ¡vamos a ganar!
+675	Es nuestro primer torneo oficial.^Me pone nerviosa... Es de alto nivel...^¡Pero vamos por ellos!
+676	Estamos en la arena de Parepare. Aquí, cuando llega marzo, ya hace clima de verano.
+677	Estamos en la arena de Parepare. Apenas es primavera, pero ya se siente como verano.
+678	Tenemos lluvia de primavera en la arena de Parepare.
+679	Estamos en la arena de Parepare, en un día bochornoso de primavera.
+680	Estamos en la arena de Parepare con un calor ardiente de verano.
+681	Estamos en la arena de Parepare. Este lugar está tan alto que el sol abrasador pega de lleno.
+682	Estamos en la arena de Parepare, con el típico aguacero de la selva.
+683	La arena de Parepare es un gran campo abierto, y la lluvia parece caer más fuerte que en otras.
+684	Estamos en la arena de Parepare. Todavía se siente el calor del verano.
+685	Estamos en la arena de Parepare. De noche se siente una brisa fresca de otoño.
+686	Estamos en la arena de Parepare. Una lluvia de otoño suaviza el calor.
+687	Cae una larga lluvia de otoño.
+688	Por fin tenemos un clima fresco en esta tierra tropical.
+689	Ahora que es invierno, tenemos un clima fresco.
+690	Estamos en la arena de Parepare. Es invierno y llueve. Tenemos un clima fresco perfecto.
+691	Llueve. Y la temperatura bajó. Tenemos un clima fresco y agradable poco común.
+692	Todavía hace frío aquí en la arena de Torble.
+693	Tenemos un sol suave de primavera aquí en la arena de Torble.
+694	Sopla una agradable brisa marina de primavera aquí en la arena de Torble.
+695	Cada lluvia nos recuerda que el verano está cerca.
+696	Cae una llovizna de primavera aquí en la arena de Torble.
+697	Una brisa marina suaviza el calor en la arena.
+698	Cielo despejado. Sol de verano. Estamos en la arena de Torble.
+699	Cae una lluvia de verano aquí en la arena de Torble.

@@ -1,0 +1,216 @@
+1170	Bueno...^¿Qué opinas, [T]? ¿Puedo ir<1>?
+1171	Sí, estoy bien.^¿Entonces va al Kawrea, doctor?
+1172	Sí. Adivinaste.
+1173	Claro. Un momento.^[T], ¿puedo ir<1>?
+1174	Tenía ganas de ir de aventura, pero...^Bueno, no es para tanto.
+1175	¿Cómo son estas aventuras?^Me daría curiosidad ir cuando tenga oportunidad.
+1176	Sí, la próxima.
+1177	Sí, vino.
+1178	Bueno, por favor ayúdenlo cuando vuelva.^En fin, sé que es repentino, pero ¿quieren ir conmigo al volcán Kawrea?
+1179	Hola, ¿cómo han estado?^¿No los visitó mi hijo?
+1180	¿Su hijo?^...No, no vino.
+1181	Ah, ya veo. Bueno, vendrá tarde o temprano.^Por cierto, ¿quieren ir al volcán Kawrea?
+1183	Hola, jovencita.^¿Está [T]?
+1184	Disculpe, ¿quién es usted?
+1185	Soy Kavaro.^Podría decirse que soy un cazador de tesoros que viaja a ruinas históricas en toda clase de lugares.^Oye, tengo un asunto que tratar con [T].
+1186	Puede hablar conmigo. Soy la asistente de entrenador.
+1187	¿De veras? Bueno, está bien.^Dicen que en la selva de Parepare existió una civilización antigua.^Pienso ir allá a buscar su misterio,^y necesito un monstruo que me ayude en esta aventura.
+1188	¿Se refiere a [M]?
+1189	Ajá. [M] ya ha ido a muchas aventuras,^y además pagaré bien.
+1190	Un momento.^¿Qué hacemos, [T]? ¿Está bien<1>?
+1191	Entiendo. No quieres que se lastime, ¿eh?
+1192	Lo siento, Kavaro, pero no podemos cooperar contigo.
+1193	Rayos.^Está bien, [T], volveré otra vez.^Nos vemos, jovencita.
+1194	Entiendo.^Está bien, Kavaro.
+1195	Genial.^Entonces vámonos de inmediato, antes de que cambien de opinión.
+1196	Es muy repentino.
+1197	Yo ya estoy listo.^Pero quiero que uno de ustedes venga conmigo.
+1198	Yo voy contigo.
+1199	¿Tú eres la que quiere ir? Bueno, está bien.
+1200	Vámonos entonces, jovencita.
+1201	Sí, vámonos.^Nos vemos luego.
+1202	¡Hola, jovencita!^Ya regresé.
+1203	Ka, Kavaro...^Hola.
+1204	Hoy vine por una respuesta positiva, [T].^¿Puedes ir conmigo a la aventura en la selva de Parepare?
+1205	¿Qué opinas, [T]?^Suena bastante peligroso, pero ¿quieres ir con él<1>?
+1206	Hola, jovencita. Aquí estoy otra vez.
+1207	Oh, Kavaro.^Hola.
+1208	Voy a regresar a Parepare. ¿Quieren venir conmigo?
+1209	Un momento.^¿Qué opinas, [T]?^¿Vamos otra vez con él<1>?
+1210	¿Cuál es la respuesta?
+1211	Lo siento, Kavaro, pero no.
+1212	Ya veo.^Entiendo. Regresaré en otra ocasión.^Cuídate, jovencita.
+1213	Sí, Kavaro. Vamos contigo.
+1214	Bien. Les pagaré bien otra vez. Cuenten con eso.
+1215	Hola, jovencita.^Aquí estoy otra vez.
+1216	Ka, Kavaro.^¿Qué pasa?
+1217	Bueno, ¿qué tal si van conmigo a Parepare otra vez?
+1218	¿Parepare...? Ya conseguiste lo que querías ahí.
+1219	Soy cazador de tesoros, ¿sabes?^Me quedo en la ruina si no encuentro tesoros en mis aventuras.^Creo que es muy probable que Parepare guarde muchos tesoros.
+1220	Ya veo. Pero espera un momento.^¿Qué hacemos, [T]?^¿Quieres que tu monstruo vaya con él<1>?
+1221	Está bien, Kavaro. Podemos ir.
+1222	Muchas gracias.
+1223	Entonces vámonos, jovencita.
+1224	Ya, ya. Me voy.
+1225	¿Ka, Kavaro?^¿De verdad piensas ir otra vez a Parepare?
+1226	Por supuesto.^Por mi tipo de trabajo, debo ganar todo lo posible mientras soy joven y activo.
+1227	Déjame preguntarte, [T].^¿Puedes dejar que tu monstruo vaya con Kavaro<1>?
+1228	No me gusta su actitud.^Aunque se ve temible.
+1229	Uf.
+1231	Hola. Esta es la casa de [T], ¿verdad?^Ah, ¿tú eres Colt? Mucho gusto.
+1232	Sí, soy yo. ¿Quién eres?
+1233	Ah, disculpa.^Esta es mi tarjeta.
+1234	Ajá. ¿Y qué quiere de nosotros un estudioso de los monstruos?
+1235	Supe que descubrieron un monstruo misterioso en los montes Torles,^en el centro del continente.^Me pregunto si será un nuevo tipo de monstruo.
+1236	¿Un nuevo tipo de monstruo?
+1237	Sí, un nuevo tipo de monstruo.^Quiero ir a los confines de la cordillera a investigar,^pero por allá es bastante peligroso.
+1238	Entonces, quieres saber si puedes llevarte a [M] a esta aventura, ¿verdad?
+1239	Así es.^Cuando mi padre me habló de [T] y Colt,^pensé que era la idea perfecta. Y aquí estoy.
+1240	¿Tu padre?
+1241	Sí, soy hijo de Talico.
+1242	Ah, el hijo de Talico. Bien.^Oye, [T],|^¿puedes cooperar con él en esta aventura<1>?
+1243	Ya veo. No quieres que se lastime, ¿verdad?^Lo siento, Rovest, pero [M] está pasando por un momento difícil y no puede ayudarte.
+1244	Qué lástima.^Bien, trataré de volver.^Por favor, la próxima vez díganme que sí.
+1245	Está bien, Rovest.
+1246	Genial.^Gracias, [T].
+1247	[T], yo lo acompaño.
+1248	Tonto.
+1249	Entonces, ¡vámonos, Colt!
+1250	Sí, vámonos. Ya me voy, [T].
+1251	¿Sí? ¿Quién es?
+1252	¡Hola otra vez!^¿Esta vez sí pueden decir que sí a ir conmigo de aventura a los montes Torles?
+1253	Es muy repentino.^¿Qué hacemos, [T]?^¿Puede tu monstruo ir con Rovest<1>?
+1254	¡Hola, Colt!
+1255	Oh, hola, Rovest. Cuánto tiempo sin verte.
+1256	Es algo repentino, pero estoy pensando en salir a los montes Torles a investigar.
+1257	Entonces, ¿viniste a invitarnos otra vez?
+1258	Así es.^Tan solo con que estén me siento seguro.^¿Qué dicen?
+1259	Bueno, ¿qué opinas, [T]?^¿Puede ir tu monstruo<1>?
+1260	¡Hola!^¿Cómo están?
+1261	Bien. ¿Qué te trae hoy por aquí?
+1262	Mi asunto siempre es invitarlos a aventuras.^¿No quieren ir otra vez a los montes Torles?
+1263	¿Qué? Pero si ya...
+1264	Sí, ya sé.^Pero ese lugar está lleno de descubrimientos nuevos para mí.^Siento que la otra vez no pasé suficiente tiempo ahí, así que decidí ir de nuevo.
+1265	Bueno. Un momento.^[T], ¿qué hacemos? Dice que va otra vez a los montes Torles.^¿Puedes dejar que [M] vaya otra vez<1>?
+1266	Lo siento, pero esta vez no podemos.
+1267	Ya veo.^Bueno, quizá la próxima. Entonces me voy por ahora.
+1268	Está bien, Rovest, vamos.
+1269	¡Oh, gracias! De verdad se los agradezco.
+1270	Sí. Oh, Rovest.
+1271	Hola.^¿Cómo están?
+1272	Bien. ¿Es una invitación a otra aventura?
+1273	Así es.^¿Qué tal otro viaje a los montes Torles?
+1274	No sé. Déjame preguntarle a [T].^¿Puede [M] ir a una aventura<1>?
+1275	No pensé que el Dr. Talico tuviera un hijo.^Me sorprendió muchísimo.
+1276	De tal palo, tal astilla.^El Dr. Talico y su hijo son los dos muy repentinos.
+1277	Rovest estaba tan enérgico como siempre.
+1278	Nos vemos la próxima, ¿verdad?
+1280	Colt...^Lamento lo de [M]...
+1281	Maestro...
+1282	Dicen que "todo ser vivo muere algún día". No podemos luchar contra la naturaleza.^¿Lo entiendes, Colt?
+1283	......Sí...
+1284	Murió por causas naturales.
+1285	Es verdad, quizá lo criaron con demasiada dureza.^Pero ya es tarde.
+1286	Tuvo un poco de mala suerte.^Cosas así pasan.
+1287	Oye, [T], dicen que "aunque un monstruo muera, su alma vive".^¿Qué tal si le hacen un funeral y construyen un altar para rezar por su alma?
+1288	Oye, [T],^¿qué tal si le hacen un funeral a [M]?
+1289	¿Qué vamos a hacer, [T]?^Va a costar mucho, pero...^¿le hacemos un funeral a [M]<1>?
+1290	¿Qué vamos a hacer, [T]?^Va a costar algo de dinero, pero...^¿le hacemos un funeral a [M]<1>?
+1291	¿Qué vamos a hacer, [T]?^¿le hacemos un funeral a [M]<1>?
+1292	Un funeral...^Ahora no podemos pagarlo...
+1293	Sí, está bien.^Voy a pedirle a mi amigo que se encargue de este asunto.
+1294	Gracias... maestro.
+1295	Bueno, lo más importante no es el tipo de funeral, sino nuestro cariño por el monstruo.^Ni siquiera importa si hacen o no una ceremonia.^Despídanse del monstruo a su manera, en privado.
+1296	......Sí.^[T], vamos a despedirnos de [M].
+1297	Colt, trata de no desanimarte tanto.
+1298	Tía, gracias.
+1299	Bueno, lo siento.^[M] fue un gran luchador.
+1300	Sí, gracias por todo.
+1301	Oh, señorita Colt y maestro [T]. Es una pérdida muy grande.^Lo lamento muchísimo.
+1302	Gracias por tomarse la molestia de venir.
+1303	[T]... y Colt...^Traten de no desanimarse tanto.
+1304	Sí. Muchas gracias.
+1305	Lo siento mucho. [M] fue un buen monstruo.
+1306	Sí. Gracias por darse el tiempo de venir, Dr. Talico.
+1307	Colt, [T], por favor traten de no desanimarse tanto.
+1308	Gracias, Rovest.
+1309	......|Le debía mucho a ese monstruo.
+1310	Kavaro... gracias.
+1311	Adiós, [M]...
+1312	[M] ya se fue...^Vengamos a visitarlo aquí de vez en cuando...
+1313	Oye, jovencita, trata de no desanimarte tanto.
+1314	Sí, gracias, Binto.
+1315	¡¡¡¡¡Qué te pasa, [M]!!!!!
+1317	Sí. Oh, maestro. Pase.
+1318	¿Cómo les va, Colt y [T]?
+1319	Bueno, más o menos.^¿Qué pasa, maestro?
+1320	Nada en especial. Solo pasé porque supe que ya regresaron de su aventura.
+1321	Ya veo.^Quédese todo el tiempo que quiera.
+1322	No puedo quedarme tanto.^Oh, ¿qué es esto?
+1323	Es una "Máscara" que encontré en nuestra aventura.
+1324	Mmm... Qué máscara tan tétrica.^......|¿Se la pondrían así?
+1325	¡Maestro!
+1326	¡¡Ay, no!! ¡¡No me la puedo quitar!!
+1327	¡¡Maestro!! ¡¡Auxilio!!
+1328	No puedo creer que se la probara sin estudiarla primero.
+1329	¡¡¡Mmgaa, guaaaammm!!!
+1330	Bueno, está bien.^Oye, [T], después de nuestra aventura volví a la universidad e investigué esta máscara.^Pensé que podría hacer pareja con esta "Máscara Gali".
+1331	La FIMBA me dio la Máscara Gali después de nuestra aventura.^No sé si servirá... pero acerquemos esta máscara a la que tiene pegada.
+1332	¡Guau!
+1333	¡Mmmga!
+1334	Uf. ¡Ya salió!
+1335	Mmm...^En la región de la FIMBA dicen que Gali es una deidad guardiana de los monstruos.^Quizá el poder de Gali sacó un espíritu maligno de la máscara.^Aunque tendré que estudiarlo más.
+1336	Sea lo que sea, qué alivio.^¡Fue una experiencia horrible!
+1337	Aprende la lección, y no trates de hacer nada con algo que no conoces, Pabs.^Como siempre dices: "El sabio evita el peligro".
+1338	Tch, tch. Ya sé...
+1339	Oye, [T].^¿Por qué no te llevas esta máscara y la usas en el Lab.?^Creo que tiene encerrado algún tipo de poder.
+1340	Eso haremos.^Muchas gracias, Dr. Talico.
+1341	Bueno, ya me voy.^Recuerden, no le cuenten esto a nadie, ¿¡sí!?
+1342	¡Sí, señor!
+1343	Ah, el buen maestro de siempre...^En fin, sobre esta máscara...
+1344	¿Qué clase de poder tendrá?^Preguntémosle a Dadge cuando vayamos al Lab.
+1345	Sí. ¿Quién es?
+1346	Tengo una entrega para ustedes.
+1347	Sí. Gracias.
+1348	Adiós.
+1349	...|¿Qué es esto?^"De un fan de [M]"...?
+1350	¡¡Cuac, cuac!!
+1351	¿Tú también lo crees, Joy?^...No debería decirlo, pero este muñeco no me da buena espina...^¿Puedo tirarlo<1>?
+1352	...|Me siento mal por tirar un regalo, pero...^...lo voy a tirar.
+1353	......|No debería tirar este regalo...^Aunque no sé... Lo guardaré al fondo.
+1354	¿No crees que hemos tenido mucha mala suerte estos días?^Es bastante raro que el monstruo se lastime una y otra vez.^¿Habrá algo mal en la forma en que lo criamos?
+1355	...|¿Qué es...?^¡Ay!
+1356	Nos volvieron a entregar lo mismo.^¿Qué vamos a hacer? ¿Lo tiramos otra vez?<1>
+1357	Sí... Da miedo...
+1358	......|Tirarlo también da algo de miedo...
+1359	...|¿Qué es...?^¡¡Aaaaah!!
+1360	¡O-otra vez!^¿Qué hacemos con esto...? ¿Lo tiramos esta vez?<1>
+1361	Tengo miedo...^¿Quién rayos nos lo mandó...?
+1362	...Ay, está bien, me lo quedo.^Pero lo voy a guardar hasta el fondo.
+1363	...|¿Qué es...?^¡¡Aaaaaah!!
+1364	...Ya, ya. Ya tuve suficiente...^[T], no sirve de nada tratar de tirarlo.^Lo guardaré muy, muy al fondo. ...Mejor olvidémoslo... ¿sí?
+1365	¿Eh?
+1366	Oye, ¿qué hace el muñeco aquí afuera?^¿Lo moviste tú, [T]<1><2>
+1367	No, no. Este muñeco tiene que estar guardado.^Por favor, no lo vuelvas a mover.
+1368	¿Y tú, Joy?
+1369	¿Cuac...?
+1370	Qué raro...^Bueno, de todos modos, ¡no lo vuelvan a mover!
+1371	Mejor voy a tirarlo.
+1372	No podemos renunciar a esto.
+1373	¿No sientes algo distinto en el ambiente del Rancho?
+1374	Oh, ¿a dónde se fue el árbol que estaba aquí?
+1375	¡¡¡¡!!!!
+1376	Oiga, maestro Pabs. ¿Qué rayos es esto?
+1377	¡Es un <1>Mock<2>!^Dicen que mataron a casi todos estos monstruos árbol^porque una gran manada de ellos hizo que los árboles del bosque dejaran de crecer.^No sabía que aún existieran sus semillas.
+1378	Entonces, la semilla que nos dio la tía Verde era la semilla del monstruo.^Maestro, ¿podemos criarlo?
+1379	Antes los criaban en Parepare.^Así que creo que pueden criarlo mientras avisen a la IMa.^También pueden pedirles que se encarguen de él.
+1380	Mmm. ¿Qué opinas?^¿Les pedimos que se encarguen de él<1>?
+1381	Mmmmm. Supongo que podríamos.^Pero como que tengo ganas de criarlo, porque parece un monstruo único.
+1382	Es cierto. Vaya que suena único. ¿Lo criamos?
+1383	¡Dejen de darle tantas vueltas y críenlo!
+1384	Ya, ya. Lo criaremos.^[T], vamos a criarlo.
+1385	Entonces, maestro, ¿<1>Mock<2> es de verdad el nombre de su especie?
+1386	Debería serlo.
+1387	A este monstruo le voy a poner <1>Gonzalez<2>.
+1388	Cuídenlo mucho, ¿sí?^Yo lo registro en la IMa por ustedes.
+1389	Sí, maestro.^La situación dio un giro inesperado, ¿verdad, [T]?

@@ -1,0 +1,222 @@
+88	Papa
+89	Pescado
+90	Carne
+91	Leche
+92	Gelatina
+93	Tableta
+94	Escultura
+95	Vasija Gémin
+96	Bloque Hielo
+97	Piedra Fuego
+98	Oro Puro
+99	Plata Pura
+100	Platino Puro
+101	Mango
+102	Dulce
+103	Víbora Ahum.
+104	Pastel Manz.
+105	Hoja Menta
+106	Polvo
+107	Gelat. Dulce
+108	Gelat. Agria
+109	Pinza Cangr.
+110	Aceite Nuez
+111	Ciruela Estr
+112	Durazno Oro
+113	Durazn Plata
+114	Banana Mágic
+115	Mordisqueada
+116	Irritadora
+117	Afligidora
+118	Teromeann
+119	Manseitan
+120	Larox
+121	Kasseitan
+122	Troron
+123	Nageel
+124	Paradoxine
+125	Trozos Disco
+126	Camarón
+127	Incienso
+128	Zapatos
+129	Galleta Arr.
+130	Aceite Oliva
+131	Caleidoscop.
+132	Agua Torles
+133	Perfume
+134	Vara
+135	Hueso
+136	Aceite Perf.
+137	Bola de Lana
+138	Tronco Cedro
+139	Mucha Carne
+140	Tierra
+141	Dulce Roca
+142	Muñeco
+143	Hielo Papas
+144	Grasa
+145	Cápsula ADN
+146	Tabla Dioses
+147	Placa Héroe
+148	Placa Villan
+149	Muñeco Cuac
+150	Colmillo Dr.
+151	Vaina Vieja
+152	Doble Filo
+153	Vasija Mágic
+154	Máscara
+155	Gran Huella
+156	Botas Grand.
+157	Pluma Fuego
+158	Cuerno Tauro
+159	Cola de Dino
+160	Barba Zilla
+161	Lata Juguet.
+162	Pegam Fuerte
+163	Semilla Míst
+164	Té Parepare
+166	Palillo
+167	Compañero
+168	Piedra Afil.
+169	Pulidor
+170	Tela de Seda
+171	Plato Disco
+172	Gramófono
+173	Piedra Brill
+174	Meteorito
+175	Pan al Vapor
+176	Navaja
+177	Paleta Hielo
+178	Espina
+179	Lámpara Sol
+180	Sombrero
+181	Medio Pastel
+182	Raspado
+183	Camote
+184	Medalla
+185	Medalla Oro
+186	Medall Plata
+187	Caja Música
+188	Medallón
+189	Sin deseo
+190	Torneo
+191	Descanso
+192	Jugar
+193	Espejo
+194	Té Colart
+195	Nuez Galoe
+196	Palito Hielo
+197	Piedra Mar
+198	Alga
+199	Muñeco Barro
+200	Nuez Mock
+201	Pastel Colt
+202	Flor
+203	Máscara Gali
+204	Cristal
+205	Tabla Undine
+206	Premio
+207	Lanza
+208	Muñec Wracky
+713	¡Oye, mira, [T]!
+714	Mira esto.^¿Será la trampa de alguien o algo así?
+715	Se ve raro. Voy a pedirle al maestro Pabs que lo revise, ¿sí?
+716	Bueno, Colt. ¿Dónde está esa cosa rara de la que hablas?
+717	¡Oiga, maestro!^Por aquí.
+718	Es esto.
+719	Ah, esto. Vaya que tiene un dibujo misterioso.^...Creo... que ya había visto algo parecido...^......¡¡¡!!!^¡Colt! ¡Podría ser algo muy importante!
+720	¿Eh? ¿Qué?
+721	.......^Mira. ¿Te acuerdas de este libro de historia de la Escuela de Entrenadores?^Creo que se mencionaba en la sección de leyendas de varias ciudades.
+722	"Hace mucho tiempo, en una noche despejada, un gran vehículo brillante cayó del cielo.
+723	"El vehículo brillante pasó sobre los cultivos de la granja y dejó tras de sí varios rastros grandes como dibujos.
+724	"El vehículo brillante apareció tres veces. La última vez se disculpó por las molestias^y dejó un gran pilar brillante en la aldea".
+725	Eso decía.^Estos dibujos de aquí son los que dejó el vehículo brillante.
+726	¿Ves? ¿No crees que uno de los dibujos se parece a este?
+727	¿¡En serio, maestro!? Nuestro instructor de la escuela decía que solo es un cuento antiguo.^Es una de las leyendas de los monstruos.
+728	Esa historia se puede explicar científicamente, y... bueno, ¿cómo lo decía el instructor?^No importa. En fin, el instructor decía que no hay que meter a los monstruos en todo.^...Quizá.
+729	¡Tonta!^Muchas veces la verdad se esconde en este tipo de leyendas antiguas.^......|Tengo una buena idea. Deberíamos vigilar una noche.
+730	¿Ah, de veras?
+731	¡Cállate!^Regreso más tarde.
+732	...Tch. Esto no era lo que esperaba.^Bueno, por ahora voy a borrar el dibujo del Rancho.
+733	Aquí estoy.
+734	Hola. ¡Guau, esta noche vamos a tener un encuentro cercano del tercer tipo!^¿Verdad?
+735	Jum. Te vas a arrepentir de lo que acabas de decir.
+736	Todavía no llegan, maestro.
+737	Silencio. La luna ni siquiera ha salido todavía.
+738	Ya, ya. Esperemos unos minutos más, [T].
+739	......¡¡!! ¿Oyen algo?
+740	¿Qué......? No... oigo...
+741	Guau......
+742	Aaaah. ¡¡Ahí viene!!^......¿¡Oh!?
+743	Se fue...
+744	¡Mira, Colt! ¡Ya ves, [T]!^¡Ustedes se burlaban de mí, pero yo tenía razón!
+745	Sí, vaya que vino.^...¡¡!! ¡Qué gran noticia!^Bueno, maestro, ¿cree que vuelva otra vez? ¿¡Sí!?
+746	Mmm... Será como en el cuento.^El cuento decía que apareció tres veces, en tres noches de luna brillante.
+747	Quiero verlo al menos una vez más.^Hay que asomarnos seguido. ¿Sí, maestro?
+748	De acuerdo. Puede que veamos algo impresionante.^Bien, volveré aquí otra noche despejada.
+749	¿Supiste la noticia, Colt?
+750	Hola, maestro.^¿Qué noticia?
+751	Parece que va a ser una noche perfecta de luna. Ni una nube.
+752	¡Oh, el vehículo brillante!
+753	Así es. ¡Vamos, [T], Colt!
+754	Ya casi es hora.
+755	Me estoy poniendo nerviosa, ¿y tú, [T]?^...¡Oh!
+756	¡Ahora!
+757	¡¡!!
+758	¡Aaah! ¿¡Qué está pasando!?
+759	Aaah... U... ¡U--Un alienígena!
+760	...Dón......|...nuest.....clo...
+761	¿¡Qué rayos es eso!?^¡Algo hace eco en mi cabeza!
+762	¿Dónde están nuestros "Clones"?
+763	¿Eh? ¿De qué hablas?
+764	¿Cómo han estado nuestros clones? Los sellamos en las piedras redondas cuando aterrizamos aquí hace mil años.
+765	Las piedras redondas...^¿Quieres decir las piedras disco?
+766	¿Piedras disco?
+767	Creo que pregunta por sus clones, los que están sellados en las piedras disco.
+768	¿¡Qué!? Nunca había visto monstruos así.
+769	¡¡!! ¿¡Qué!? Les dimos a ustedes, humanos, una llave para liberarlos.^Quizá simplemente no han podido liberar a los clones.
+770	Es cierto, hay piedras disco cuyo contenido sellado no se puede liberar.
+771	El coeficiente intelectual de los humanos debe de ser más bajo de lo que esperábamos. Está bien, usen esto.
+772	Esta es la versión actualizada. Con ella podrán liberar a los monstruos.
+773	¿Aunque nuestro coeficiente sea bajo?
+774	Liberen a los clones y críenlos en este planeta.
+775	¡Oh!
+776	¿Qué hacemos con esto?
+777	La reproducción se puede hacer en el Templo.^Llévenle esto a Chaille, en el Templo.
+778	Estoy un poco cansado.^Nos vemos, [T], Colt.
+779	Buenas noches, maestro.
+780	......|Las cosas se pusieron más serias, ¿verdad, [T]?^Nadie va a creer nuestra historia.^En fin, mejor llevamos esto al Templo en unos días.
+782	¿No sientes algo distinto en el ambiente del Rancho?
+783	Oh, ¿a dónde se fue el árbol que estaba aquí?
+784	¡¡¡¡!!!!
+785	Oiga, maestro Pabs. ¿Qué rayos es esto?
+786	¡Es un <1>Mock<2>!^Dicen que mataron a casi todos estos monstruos árbol^porque una gran manada de ellos hizo que los árboles del bosque dejaran de crecer.^No sabía que aún existieran sus semillas.
+787	Entonces, la semilla que nos dio la tía Verde era la semilla del monstruo.^Maestro, ¿podemos criarlo?
+788	Antes los criaban en Parepare.^Así que creo que pueden criarlo mientras avisen a la IMa.^También pueden pedirles que se encarguen de él.
+789	Mmm. ¿Qué opinas?^¿Les pedimos que se encarguen de él<1>?
+790	Mmmmm. Supongo que podríamos.^Pero como que tengo ganas de criarlo, porque parece un monstruo único.
+791	Es cierto. Vaya que suena único. ¿Lo criamos?
+792	¡Dejen de darle tantas vueltas y críenlo!
+793	Ya, ya. Lo criaremos.^[T], vamos a criarlo.
+794	Entonces, maestro, ¿<1>Mock<2> es de verdad el nombre de su especie?
+795	Debería serlo.
+796	A este monstruo le voy a poner <1>Gonzalez<2>.
+797	Cuídenlo mucho, ¿sí?^Yo lo registro en la IMa por ustedes.
+798	Sí, maestro.^La situación dio un giro inesperado, ¿verdad, [T]?
+799	¿Eh? ¿Oyes algo?
+800	¡¡¡!!!
+801	¿Q-qué rayos es esto?
+802	¡Oh! Esto debe de ser...
+803	Maestro Pabs, ¿y esto qué es?
+804	¡¡<1>Wracky<2>!!^Es el monstruo que usaban los humanos antes de que se fundara la IMa...^Antes de que hubiera reglas para las batallas de monstruos.
+805	¿Por qué desapareció?
+806	Solo sé que era un monstruo muy peligroso.^También dicen que traía mala suerte. Pero es solo un rumor.
+807	Mmm. Este monstruo no me da buena espina.^[T], ¿por qué no le pedimos a la IMa que se lo quede?
+808	Un momento.^Hay un dicho: "Cuanto más cuesta criarlo, más cuesta olvidarlo".^A quien sabe criar bien a un monstruo problemático se le llama entrenador hecho y derecho.^¿No crees, [T]?
+809	Mmm.
+810	¿Por qué no tratas de criarlo, [T]?^¿Sí, Colt?^Yo ya me voy.
+811	Ah, espere...
+812	Supongo que no hay remedio.^Vamos a criar a este tipo.
+813	A ver, tu nombre será...^¿Qué tal|<1>Charles<2>?
+814	Silencio. ¡Ese va a ser tu nombre!^¡Vamos a enseñarle mucha disciplina, [T]!
+815	¿Eh? Algo viene hacia nosotros desde el establo.

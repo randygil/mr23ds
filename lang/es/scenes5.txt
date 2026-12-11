@@ -1,0 +1,227 @@
+940	¡Genial!^¡Soy su fan!^Ah, eh, ¿me podría dar su autógrafo?^¿Aquí...?
+941	C-claro...^Aquí tienes...
+942	¡Muchísimas gracias!^¡Usted es la entrenadora más popular! Voy a presumirle su autógrafo a mi amiga.
+943	Así que tú...^¿También quieres ser entrenadora?
+944	Sí. ¡Me llamo Colt!^¡Quiero ser como usted!
+945	Sé que el camino es duro, pero aguanta. No te dejes vencer.^Espero verte en el torneo.
+946	...[T], ¡qué gusto poder entrar a este torneo!^
+947	¡Holly!
+948	Hola, Colt y [T].^¡Esta vez no voy a perder!
+949	Yo tampoco voy a perder.^¿Verdad, [T]?
+950	Espero con ganas la batalla.
+951	Hola, Colt y [T].^Fue bueno pelear con ustedes.
+952	La otra vez ganaste tú, pero esta vez te vamos a ganar.^¿Verdad, [T]?
+953	Mi monstruo también está en buena forma.^No creo que pierda.
+954	Esperamos con ganas pelear contigo.
+955	Hola, Colt.
+956	Qué lástima que no pueda enfrentarme a ti.
+957	Bueno, todavía queda la próxima.
+958	Supongo. Nos vemos pronto.
+959	El torneo ha terminado.^Permítanme anunciar el resultado.
+960	El ganador de este año es^¡el equipo de la FIMBA!
+961	El ganador del torneo IMa vs FIMBA de este año es^¡el equipo de la IMa!
+962	¡El equipo de la FIMBA se llevó la victoria!^Los aplausos del público no paran para reconocer al ganador de este año.
+963	¡El equipo de la IMa se llevó la victoria!^Los aplausos del público no paran para reconocer al ganador de este año.
+964	¡El ganador de este año es la FIMBA!^¡Algo triste para la IMa! Ya están pensando en el torneo del próximo año.
+965	¡El ganador de este año es la IMa!^¡Venció a la FIMBA y se llevó la victoria!
+966	Con el apoyo de la FIMBA, el Torneo por Invitación está por comenzar.^¿Conseguiremos un monstruo nuevo? Ya veremos.
+967	Eh... soy Karn, presidente de la FIMBA.^Este torneo se celebra para presentarles a un gran entrenador nuestro^que les enseñará cómo criar un Dragon.
+968	¡Un Dragon! ¿¡Oíste eso, [T]!? ¡Un Dragon!
+969	Quien venza a nuestro Dragon Lagirus recibirá todos los objetos necesarios para revivir un Dragon.^¡Buena suerte!
+970	Qué bueno sería criar un Dragon...^
+971	El señor Karn habla mucho...
+972	Quien se lleve la victoria recibirá todos los objetos necesarios para revivir un Dragon.
+973	Felicidades, [T].
+974	Muchas gracias.
+975	El colmillo de Dragon que te voy a dar se usa en el Lab. como ingrediente secreto al combinar.^Así deberías poder conseguir un Dragon.
+976	Este colmillo de Dragon se usa como ingrediente secreto. Ya veo.
+977	Así es.^Espero que cuides bien a un Dragon.
+978	Viniste otra vez.
+979	S-sí...
+980	Cuida bien a un Dragon.
+981	Está por comenzar el combate por la espada Doble Filo,^un tesoro de la antigua civilización de Parepare que fue robado de las ruinas.
+982	Damas y caballeros,^hoy tenemos un pequeño cambio de programa en el combate.^Dadge, del Lab., se los explicará.
+983	...Usando la espada Doble Filo,^obtuvimos un monstruo nuevo...
+984	Eh, es el resultado de la investigación del Lab.^Descubrimos que el premio de este combate, la espada Doble Filo,^sirve como ingrediente secreto para producir un monstruo nuevo.
+985	[T], ¿¡oíste eso!? ¡Un monstruo nuevo!
+986	¡El nombre del monstruo nuevo es Durahan!
+987	¡Durahan!^Suena genial, ¿no?
+988	Quien venza a Durahan se llevará la espada Doble Filo.
+989	Tenemos que conseguir la espada, [T].^
+990	En este torneo, quien venza a nuestro Durahan....
+991	¿Durahan?^¿Qué es Durahan?
+992	...se llevará la espada Doble Filo.^Usando la espada Doble Filo como ingrediente secreto al combinar,^deberías poder conseguir el monstruo Durahan.
+993	Ah, ya veo. Durahan es el nombre del monstruo nuevo.^
+994	¿Por qué la gente importante siempre habla tanto?
+995	No olvides usar la espada Doble Filo para combinar.
+996	Recibirás la espada Doble Filo como premio.^Pídele a Dadge en el Lab. que la use como ingrediente secreto al combinar. Deberías poder conseguir a Durahan.
+997	Entiendo.
+998	Sigue así.
+999	Ganaste otra vez, [T].^Felicidades.
+1000	Supongo que ya sabes cómo usar la Doble Filo.
+1001	Sí. Es un ingrediente secreto.
+1002	Así es.^Sigue así.
+1004	¡Oye, mira, [T]!
+1005	Mira esto.^¿Será la trampa de alguien o algo así?
+1006	Se ve raro. Voy a pedirle al maestro Pabs que lo revise, ¿sí?
+1007	Bueno, Colt. ¿Dónde está esa cosa rara de la que hablas?
+1008	¡Oiga, maestro!^Por aquí.
+1009	Es esto.
+1010	Ah, esto. Vaya que tiene un dibujo misterioso.^...Creo... que ya había visto algo parecido...^......¡¡¡!!!^¡Colt! ¡Podría ser algo muy importante!
+1011	¿Eh? ¿Qué?
+1012	.......^Mira. ¿Te acuerdas de este libro de historia de la Escuela de Entrenadores?^Creo que se mencionaba en la sección de leyendas de varias ciudades.
+1013	"Hace mucho tiempo, en una noche despejada, un gran vehículo brillante cayó del cielo.
+1014	"El vehículo brillante pasó sobre los cultivos de la granja y dejó tras de sí varios rastros grandes como dibujos.
+1015	"El vehículo brillante apareció tres veces. La última vez se disculpó por las molestias^y dejó un gran pilar brillante en la aldea".
+1016	Eso decía.^Estos dibujos de aquí son los que dejó el vehículo brillante.
+1017	¿Ves? ¿No crees que uno de los dibujos se parece a este?
+1018	¿¡En serio, maestro!? Nuestro instructor de la escuela decía que solo es un cuento antiguo.^Es una de las leyendas de los monstruos.
+1019	Esa historia se puede explicar científicamente, y... bueno, ¿cómo lo decía el instructor?^No importa. En fin, el instructor decía que no hay que meter a los monstruos en todo.^...Quizá.
+1020	¡Tonta!^Muchas veces la verdad se esconde en este tipo de leyendas antiguas.^......|Tengo una buena idea. Deberíamos vigilar una noche.
+1021	¿Ah, de veras?
+1022	¡Cállate!^Regreso más tarde.
+1023	...Tch. Esto no era lo que esperaba.^Bueno, por ahora voy a borrar el dibujo del Rancho.
+1024	Aquí estoy.
+1025	Hola. ¡Guau, esta noche vamos a tener un encuentro cercano del tercer tipo!^¿Verdad?
+1026	Jum. Te vas a arrepentir de lo que acabas de decir.
+1027	Todavía no llegan, maestro.
+1028	Silencio. La luna ni siquiera ha salido todavía.
+1029	Ya, ya. Esperemos unos minutos más, [T].
+1030	......¡¡!! ¿Oyen algo?
+1031	¿Qué......? No... oigo...
+1032	Guau......
+1033	Aaaah. ¡¡Ahí viene!!^......¿¡Oh!?
+1034	Se fue...
+1035	¡Mira, Colt! ¡Ya ves, [T]!^¡Ustedes se burlaban de mí, pero yo tenía razón!
+1036	Sí, vaya que vino.^...¡¡!! ¡Qué gran noticia!^Bueno, maestro, ¿cree que vuelva otra vez? ¿¡Sí!?
+1037	Mmm... Será como en el cuento.^El cuento decía que apareció tres veces, en tres noches de luna brillante.
+1038	Quiero verlo al menos una vez más.^Hay que asomarnos seguido. ¿Sí, maestro?
+1039	De acuerdo. Puede que veamos algo impresionante.^Bien, volveré aquí otra noche despejada.
+1040	¿Supiste la noticia, Colt?
+1041	Hola, maestro.^¿Qué noticia?
+1042	Parece que va a ser una noche perfecta de luna. Ni una nube.
+1043	¡Oh, el vehículo brillante!
+1044	Así es. ¡Vamos, [T], Colt!
+1045	Ya casi es hora.
+1046	Me estoy poniendo nerviosa, ¿y tú, [T]?^...¡Oh!
+1047	¡Ahora!
+1048	¡¡!!
+1049	¡Aaah! ¿¡Qué está pasando!?
+1050	Aaah... U... ¡U--Un alienígena!
+1051	...Dón......|...nuest.....clo...
+1052	¿¡Qué rayos es eso!?^¡Algo hace eco en mi cabeza!
+1053	¿Dónde están nuestros "Clones"?
+1054	¿Eh? ¿De qué hablas?
+1055	¿Cómo han estado nuestros clones? Los sellamos en las piedras redondas cuando aterrizamos aquí hace mil años.
+1056	Las piedras redondas...^¿Quieres decir las piedras disco?
+1057	¿Piedras disco?
+1058	Creo que pregunta por sus clones, los que están sellados en las piedras disco.
+1059	¿¡Qué!? Nunca había visto monstruos así.
+1060	¡¡!! ¿¡Qué!? Les dimos a ustedes, humanos, una llave para liberarlos.^Quizá simplemente no han podido liberar a los clones.
+1061	Es cierto, hay piedras disco cuyo contenido sellado no se puede liberar.
+1062	El coeficiente intelectual de los humanos debe de ser más bajo de lo que esperábamos. Está bien, usen esto.
+1063	Esta es la versión actualizada. Con ella podrán liberar a los monstruos.
+1064	¿Aunque nuestro coeficiente sea bajo?
+1065	Liberen a los clones y críenlos en este planeta.
+1066	¿Qué hacemos con esto?
+1067	La reproducción se puede hacer en el Templo.^Llévenle esto a Chaille, en el Templo.
+1068	Estoy un poco cansado.^Nos vemos, [T], Colt.
+1069	Buenas noches, maestro.
+1070	......|Las cosas se pusieron más serias, ¿verdad, [T]?^Nadie va a creer nuestra historia.^En fin, mejor llevamos esto al Templo en unos días.
+1072	¡[T]!^¡Algo le pasa a [M]!
+1073	No se ha movido nada desde la mañana.
+1074	¡Ah!
+1075	¿Qué? ¿Qué significa esto, [M]?
+1076	[M]...|¡Oye!
+1077	¡Espera, [M]!
+1078	¡¡[M]!!
+1079	...Ya veo... Se fue...
+1080	...
+1081	Supongo que los enviaron a investigar este planeta.^Así que deben regresar a informar después de investigar un tiempo.
+1082	¿Usted cree?
+1083	Eso creo.^Eso significa que [M] quizá no esté muerto, [T].
+1084	Bueno, ¿por qué no van los dos a buscar un monstruo nuevo?
+1085	......|Sí, maestro.^Vamos, [T].
+1086	¡[T]!^¡Mira a [M]!
+1087	Ya veo. Así que te vas a casa, [M].
+1088	[M]...
+1089	Adiós, [M].
+1090	[M] ya se fue.
+1091	Bueno, [T]. ¡Vamos a buscar un monstruo nuevo!
+1092	¿[M]?
+1093	¡[T]! ¡Mira a [M]!
+1094	...Mmm. A mí no me parece una huida.^Probablemente sintió que la muerte estaba cerca.
+1095	¿Se va a morir?
+1096	NO. Dicen que el Phoenix es inmortal.^Pero, como sintió que se moría, se fue a algún lugar a revitalizarse.
+1097	Inmortal... No se va a morir...
+1098	Como solo es algo que se dice, no sé si es verdad.^Pero es bastante romántico si lo pensamos.
+1099	Es cierto. Entonces [M] está vivo en algún lugar.^......|[T],^¡vamos al Pueblo a buscar un monstruo nuevo!
+1100	[M]......
+1101	Adiós, [M].
+1102	Bueno, [T], ¡vamos a buscar un monstruo nuevo!
+1104	¿Sí? ¿Quién es?
+1105	¿Es la casa de [T]?
+1106	Sí, pero ¿quién es usted?
+1107	Ah, esta es mi tarjeta.
+1108	Dr. Talico... ¿Universidad de Torble? Entonces, ¿a qué se debe su visita?
+1109	Hace mucho tiempo, cuando el mundo era un solo gran continente,^Dios selló a los monstruos en piedras disco y escondió todas las piedras en un templo...^y he comprobado que... ¡el templo legendario está en este continente!
+1110	...Ajá...
+1111	¡Nada de "ajá"! ¡Es un gran descubrimiento!^Tengo que ir allá.
+1112	Bueno, ¿y eso qué tiene que ver con nosotros?
+1113	Parece que... hay varios obstáculos en el camino al templo.^Quiero que ustedes vayan conmigo a esta aventura.^Les pagaré y les daré algunos de los objetos que encontremos en la aventura.
+1114	¿Eh?
+1115	Para quitar esos obstáculos y seguir con esta aventura, hay que usar un monstruo...^un monstruo fuerte, claro.^Vine porque Pabs me lo dijo.
+1116	Ah, ¿conoce a Pabs? Lo hubiera dicho desde el principio.^Ya entiendo. [T],^tu monstruo podría lastimarse. ¿Dejas que vaya con él<1>?
+1117	Entiendo. No quieres que se lastime, ¿eh?
+1118	Lo siento, Dr. Talico, pero no podemos cooperar con usted.
+1119	...Mmm... Bueno, entonces me voy por ahora.^Pero todavía quiero que me ayuden algún día.
+1120	No sabes qué va a pasar. Algo podría lastimar a tu monstruo.^¿Seguro que quieres dejar que vaya con él<1>?
+1121	Dr. Talico, podemos dejarlo ir.
+1122	Justo lo que esperaba de [T]. Maravilloso.^Entonces, ¿puede venir conmigo a la aventura Colt o [T]?^Yo solo no puedo manejar a su monstruo.
+1123	Hasta sabe mi nombre.^Bien, yo voy con usted.
+1124	Bien hecho. ¡Vámonos!
+1125	¿¡Estamos listos!?
+1126	Sí, mejor nos vamos antes de que cambien de opinión.^¡Vámonos!
+1127	...Me voy, [T].
+1128	¿Sí? ¿Quién es?
+1129	Hola. Ya regresé.^¿Qué tal si van conmigo a una aventura para estudiar la historia de los monstruos?
+1130	Ya, ya. Bueno, [T],^tu monstruo podría lastimarse, ¿quieres dejar que vaya con él<1>?
+1131	Doctor, nuestro monstruo puede ir con usted.
+1132	Ah, qué bien.^Entonces vámonos ya, antes de que cambien de opinión.
+1133	¿¡Qué!?
+1134	Dicen que el que duda, pierde.^¡Así que vámonos!
+1135	Bueno, está bien.^[T], ya me voy.
+1136	Vamos al volcán. ¡Al volcán!
+1137	Dr. Talico. ¿Otra aventura?
+1138	Así es.^Bueno, [T],^¿me prestas a [M]?
+1139	¿Qué opinas, [T]?^¿Puede [M] ir otra vez al volcán con el Dr. Talico<1>?
+1140	Lo siento, Dr. Talico, pero esta vez pasamos.
+1141	...Mmm... Bueno, entonces me voy por ahora.^Será la próxima.
+1142	Doctor, [T] dijo que sí.
+1143	Ah, qué bien.^Entonces, igual que la otra vez, ¡¡en marcha!!
+1144	Oh, Dr. Talico.
+1145	Hola, ¿cómo han estado?^Supe que mi hijo los visitó.
+1146	Usted siempre tan repentino.^¿Para qué es este viaje?
+1147	Ya saben que desde que apareció el Phoenix podemos entrar más adentro del volcán Kawrea.^Pues comprobé que ahí hay datos sobre monstruos antiguos.
+1148	¿En el Kawrea? ¿Por qué rayos...?
+1149	Entonces, quiero pedirles que me ayuden otra vez en esta aventura,^porque la otra vez lo hicieron muy bien.
+1150	Entiendo.^Bueno, [T],^¿qué hacemos? ¿Acompañamos al Dr. Talico en esta aventura<1>?
+1151	Lo siento, Dr. Talico, pero esta vez pasamos.
+1152	Qué lástima.^Bueno, entonces regreso en otra ocasión.
+1153	Entonces, ¿quieres que vaya?^Dr. Talico, nos gustaría cooperar con usted.
+1154	Oh, muchas gracias, [T].^Entonces, como siempre, ¡¡vámonos ya!!
+1155	Está bien.^Bueno, [T], ya me voy.
+1156	Aquí estoy otra vez, Colt.
+1157	Me pregunto si ya tienen ganas de ir conmigo a estudiar la historia de los monstruos.
+1158	Espere, por favor. Voy a preguntar.^¿Qué opinas, [T]?^¿Puede tu monstruo ir al Kawrea con el Dr. Talico<1>?
+1159	Sí... ¡Oh, Dr. Talico!
+1160	Hola, Colt y [T].^¿Cómo están?
+1161	Bien, gracias.
+1162	Estoy pensando en ir otra vez al Kawrea.^¿Pueden venir conmigo otra vez?
+1163	Bueno... déjeme preguntar.^¿Qué opinas, [T]? ¿Podemos ir<1>?
+1164	Ya veo... En otra ocasión, entonces...
+1165	Gracias. Vamos todos otra vez.^Y entonces...
+1166	Entonces, "¡Vámonos!", ¿verdad?
+1167	Voy a regresar otra vez al Kawrea.^¿Pueden venir conmigo?
+1168	Qué repentino.^Además, ya conseguimos los datos importantes.
+1169	Hay muchas más cosas del Kawrea que quiero investigar.^Entonces, ¿pueden venir conmigo?

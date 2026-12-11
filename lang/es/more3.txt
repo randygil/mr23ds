@@ -1,0 +1,28 @@
+922	¿No te alegra el buen clima, [M]?^Hoy [T] va a jugar contigo, como lo prometió.
+923	¿Te explico cómo se juega?<1>
+924	Por desgracia, el clima no está muy bien,^pero [T] va a jugar contigo de todos modos, como lo prometió.^¿No te alegra, [M]?
+925	Hace frío. Aunque es buen clima para una guerra de bolas de nieve.
+926	Empecemos, ¿sí?
+927	Ahora voy a explicar la Guerra de Nieve.
+928	Ahora voy a explicar la Guerra de Lodo.
+929	Ahora voy a explicar el Combate de práctica.
+930	Ahora voy a explicar el Sumo de empujones.^Cuando aparezcan las palabras "Ready Fight",^pulsa uno de estos botones: <1><2><3>, <4><5><3> o <6><7><3>.
+931	Primero, busca a tu monstruo con los botones de dirección.^La flecha de abajo a la izquierda de la pantalla te muestra en qué dirección está tu monstruo.
+932	Puedes moverte de lado sin dejar de mirar al frente con los botones L y R.
+933	Cuando veas a tu monstruo, pulsa el botón <1><2> <3>para cambiar al <4>"Modo Mira".<3>
+934	En el <1>"Modo Mira",|<2>apunta al monstruo con los botones de dirección.
+935	Si pulsas el botón <1><2> <3>en el <4>"Modo Mira",|<3>puedes lanzar una bola.^Pero cuidado, porque no puedes moverte en el <4>"Modo Mira".<3>
+936	Además, puedes llevar un máximo de tres bolas a la vez.^Toma tiempo juntar otras bolas cuando ya lanzaste las tres.
+937	El número de arriba a la izquierda son los puntos de [T].^Haz lo posible por superar los puntos de [M], que aparecen arriba a la derecha.
+938	¿Quieres que lo explique otra vez?<1>
+939	[M] te va a atacar.^Así que debes bloquear su ataque y lanzar el tuyo, tomándolo desprevenido.^Cuando lance un ataque, aparecerá una señal de <1>"Warning"<2>.^Ubica el lugar y pulsa el botón de dirección para defenderte del ataque.
+940	Cuando logres bloquear el ataque, ¡será el momento de contraatacar!
+941	El medidor de HP de la parte de arriba baja cuando recibes golpes del monstruo.^Pierdes cuando el medidor llega a 0, así que ten cuidado.^Si la batalla no termina dentro del tiempo límite,^gana quien tenga el medidor de HP más alto.
+942	<1><2><3> es piedra,|<4><5><3> es tijera|y <6><7><3> es papel.^La mano de abajo a la izquierda es la de [M], y la de abajo a la derecha es la tuya.
+943	Después del piedra, papel o tijera, el ganador lanza el primer ataque.^Si hay empate, pulsa ese botón muchas veces seguidas.^Si lo pulsas suficientes veces, te ganas el primer ataque.
+944	Cuando ataques, pulsa muchas veces seguidas el botón que se indica abajo en la pantalla.^Pero el botón no tendrá efecto hasta que aparezca la señal de golpes seguidos.
+945	Si empujas el icono del radar de abajo de la pantalla hasta el extremo izquierdo, ganas el juego.^Si te empujan hasta el extremo derecho, pierdes.
+946	¡Ganaste, [T]!^Estuviste muy cerca, [M].
+947	¡Ganaste, [M]!^Buen trabajo, [T].
+948	Este juego es un empate. Los dos lo hicieron muy bien.
+949	Bueno, regresemos a nuestro Rancho.

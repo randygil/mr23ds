@@ -1,0 +1,42 @@
+# Labels of the ranch's panels: English <TAB> Spanish, no longer than the English (see tools/mr2labels.py)
+Likes	Gusta
+Dislikes	Odia
+Result	Récord
+Win%	Gan%
+Purse	Bolsa
+Runaway	Huidas
+Hurt	Les.
+Sickness	Enferm.
+Resistance	Aguante
+Final Rank	Pos. final
+Jan.	Ene.
+Apr.	Abr.
+Aug.	Ago.
+Dec.	Dic.
+Damage	Daño
+Probability	Probab.
+Ftg.	Fat.
+Domino	Dominó
+Study	Estu.
+Run	Cor
+Shoot	Disp.
+Dodge	Esqu.
+Endure	Resis.
+Pull	Jal.
+Meditate	Meditar
+Leap	Sal.
+Swim	Nad.
+Style	Trato
+Form	Peso
+Nature	Moral
+Tec.	Téc.
+Basic Tec.	T. básica
+Hit Tec.	Precisa
+Heavy Tec.	T. pesada
+Withering	Debilita
+Sharp Tec.	T. crítica
+Special Tec.	T. especial
+Species	Especie
+   yr.   mo.	   a.    m.
+     W     L     KO	     G     P     KO
+Fame	Fama

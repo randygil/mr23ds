@@ -1,0 +1,42 @@
+# PC test build of the runtime (MSYS2 mingw64 gcc + SDL2).
+#   make -f Makefile.pc -j16 GEN=build/gen
+GEN     ?= build/gen
+OBJ     ?= build/pc
+CC      := /c/msys64/mingw64/bin/gcc
+TMP ?= build/tmp
+export TMP
+export TEMP := $(TMP)
+export TMPDIR := $(TMP)
+
+CFLAGS  := -O2 -g -std=gnu11 -Iruntime/include -I/c/msys64/mingw64/include -fno-strict-aliasing            -Wall -Wno-unused-label -Wno-unused-variable -Wno-unused-but-set-variable -Wno-unused-function $(EXTRA)
+LDFLAGS := -L/c/msys64/mingw64/lib -lmingw32 -lSDL2main -lSDL2 -Wl,--stack,268435456
+
+-include $(GEN)/sources.mk
+
+RT_SRC  := $(wildcard runtime/src/*.c)
+RT_OBJ  := $(patsubst runtime/src/%.c,$(OBJ)/rt_%.o,$(RT_SRC))
+GEN_OBJ := $(patsubst %.c,$(OBJ)/gen_%.o,$(GEN_SOURCES))
+
+all: $(OBJ)/game_pc.exe
+
+$(OBJ)/rt_%.o: runtime/src/%.c runtime/include/rt.h runtime/include/recomp.h runtime/src/gpu_fast.inc runtime/src/gpu_core.inc
+	@mkdir -p $(OBJ)
+	$(CC) $(CFLAGS) -c $< -o $@
+
+$(OBJ)/gen_%.o: $(GEN)/%.c runtime/include/recomp.h
+	@mkdir -p $(OBJ)
+	$(CC) $(CFLAGS) -O1 -g0 -c $< -o $@
+
+$(OBJ)/host_pc.o: runtime/host/host_pc.c runtime/include/rt.h
+	@mkdir -p $(OBJ)
+	$(CC) $(CFLAGS) -c $< -o $@
+
+$(OBJ)/game_pc.exe: $(RT_OBJ) $(GEN_OBJ) $(OBJ)/host_pc.o
+	$(CC) -o $@ $^ $(LDFLAGS)
+	cp /c/msys64/mingw64/bin/SDL2.dll $(OBJ)/
+
+clean:
+	rm -rf $(OBJ)
+
+# the disc list and the font are built into the panel
+$(OBJ)/rt_ui.o: assets/discs.txt assets/dxmon.txt runtime/src/ui_font.inc

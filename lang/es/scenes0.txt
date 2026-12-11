@@ -1,0 +1,75 @@
+0	<1>         FRESHMEN'S|               CUP|<2>|<3>            Libre|Participantes:    8|      Eliminatoria|<2>|Bolsa:          800G
+1	<1>         ELDERS' CUP|<2>|<2>|<3>            Libre|      Eliminatoria|Participantes:<4>|<2>|Premio<5>Durazn Plata|Bolsa:         8000G
+2	<1>         HEROES' CUP|<2>|<2>|<3>            Libre|     Todos c/todos|Participantes:    6|<2>|Premio: Placa Héroe|Bolsa:          500G
+3	<1>         HEELS' CUP|<2>|<2>|<3>             Libre|     Todos c/todos|Participantes:    6|<2>|Premio: Placa Villan|Bolsa:         1000G
+4	<1>        NEW YEAR CUP|<2>|<2>|<3>            Libre|      Eliminatoria|Participantes:     8|<2>|Bolsa:         4000G
+5	<1>         IMa OFFICIAL|               CUP (D)|<2>|<3>GRADO:           D|      Eliminatoria|Participantes:    8|<2>|Bolsa:          500G
+6	<1>         IMa OFFICIAL|             CUP (E)|<2>|<3>GRADO:           E|      Eliminatoria|Participantes:    4|<2>|Bolsa:          500G
+7	<1>         ELIMINATION|            GRADE(S)|<2>|<3>GRADO:           S|     Todos c/todos|Participantes:    4|<2>|Bolsa:         9000G
+8	<1>         LEGEND CUP|<2>|<2>|<3>GRADO:           S|           1 VS. 1|Participantes:    2|Premio: Cápsula ADN|<2>|Bolsa:        10000G
+9	<1>            M-1|         GRAND PRIX|<2>|<3>GRADO:           S|     Todos c/todos|Participantes:    4|<2>|Bolsa:         10000G
+10	<1>         WINNERS' CUP|<2>|<2>|<3>GRADO:           S|     Todos c/todos|Participantes:    4|<2>|Bolsa:         10000G
+11	<1>          WORLD|        MONSTERS CUP|<2>|<3>GRADO:           S|     Todos c/todos|Participantes:    4|<2>|Bolsa:         10000G
+12	<1>         GREATEST-4|<2>|<2>|<3>GRADO:           S|     Todos c/todos|Participantes:    4|<2>|Bolsa:         10000G
+13	<1><2><2><2><2><2><2><3><3><3>|<2>|<4>GRADO:           S|<5><2><2><2><2><3><3><3>|Participantes:<2><2><2><2><2><2><3>|Premio:<2><2><2><2><2><3><3><3>|Bolsa:<2><2><2><2><3><3><3><6>
+14	<1><2><2><2><2><2><2><3><3><3>|<2>|<4>GRADO:           A|<5><2><2><2><2><3><3><3>|Participantes:<2><2><2><2><2><2><3>|Premio:<2><2><2><2><2><3><3><3>|Bolsa:<2><2><2><2><3><3><3>
+15	<1>        PHOENIX CUP|<2>|<2>|<3>GRADO:           A|      Eliminatoria|Participantes:    4|<2>|Bolsa:         4000G
+16	<1>         TAURUS CUP|<2>|<2>|<3>GRADO:           A|     Todos c/todos|Participantes:    4|<2>|Premio: Cuerno Tauro|Bolsa:         5000G
+17	<1>         ELIMINATION|            GRADE(A)|<2>|<3>GRADO:           A|     Todos c/todos|Participantes:    4|<2>|Bolsa:         7000G
+18	<1>         IMa CHAIRMAN|          CUP(SPRING)|<2>|<3>GRADO:           A|      Eliminatoria|Participantes:    4|<2>|Premio: Cola de Dino|Bolsa:         3000G
+19	<1>         TELOMEANN|               CUP|<2>|<3>GRADO:           A|     Todos c/todos|Participantes:    4|<2>|Premio:  Telomeann|Bolsa:         4000G
+20	<1>         IMa CHAIRMAN|          CUP(AUTUMN)|<2>|<3>GRADO:           A|      Eliminatoria|Participantes:    4|<2>|Premio: Platino Puro|Bolsa:         3000G
+21	<1>         INVITATIONAL|<2>|<2>|<3>GRADO:           A|           1 VS. 1|Participantes:    2|<2>|Premio:  Doble Filo|Bolsa:   6000G
+22	<1><2><2><2><2><2><2><3><3><3>|<2>|<4>GRADO:           B|<5><2><2><2><2><3><3><3>|Participantes:<2><2><2><2><2><2><3>|Premio:<2><2><2><2><2><3><3><3>|Bolsa:<2><2><2><2><3><3><3><6>
+23	<1><2><2><2><2><2><2><3><3><3>|<2>|<4>GRADO:           C|<5><2><2><2><2><3><3><3>|Participantes:<2><2><2><2><2><2><3>|Premio:<2><2><2><2><2><3><3><3>|Bolsa:<2><2><2><2><3><3><3>
+24	<1>          SPRING |         CARNIVAL(B)|<2>|<3>GRADO:           B|      Eliminatoria|Participantes:    4|<2>|Premio: Trozos Disco|Bolsa:         3000G
+25	<1>         ELIMINATION|           - GRADE B|<2>|<3>GRADO:           B|     Todos c/todos|Participantes:    4|<2>|Bolsa:         5000G
+26	<1>         PAPAS' CUP|           (SUMMER)|<2>|<3>GRADO:           B|     Todos c/todos|Participantes:    4|<2>|Premio:    Oro Puro|Bolsa:         4000G
+27	<1>         INVITATIONAL|<2>|<2>|<3>GRADO:           B|           1 VS. 1|Participantes:    2|<2>|Premio: Colmillo Dr.|Bolsa:         3000G
+28	<1>          SUMMER |         CARNIVAL|<2>|<3>GRADO:           B|      Eliminatoria|Participantes:    4|<2>|Premio: Trozos Disco|Bolsa:         3000G
+29	<1>         MANSEITAN|               CUP|<2>|<3>GRADO:           B|     Todos c/todos|Participantes:    4|<2>|Premio:   Manseitan|Bolsa:         3000G
+30	<1>         PAPAS' CUP|           (AUTUMN)|<2>|<3>GRADO:           B|     Todos c/todos|Participantes:    4|<2>|Premio:  Plata Pura|Bolsa:         4000G
+31	<1>         TORBLE PORT|                 CUP|<2>|<3>GRADO:           B|     Todos c/todos|Participantes:    4|<2>|Premio: Trozos Disco|Bolsa:         5000G
+32	<1>         LAROX CUP|<2>|<2>|<3>GRADO:           B|     Todos c/todos|Participantes:    4|<2>|Premio:       Larox|Bolsa:         3000G
+33	<1>         SIRIUS CUP|<2>|<2>|<3>GRADO:           B|     Todos c/todos|Participantes:    4|<2>|Bolsa:         4000G
+34	<1>         POANNKA CUP|<2>|<2>|<3>GRADO:           B|     Todos c/todos|Participantes:    4|<2>|Premio: Trozos Disco|Bolsa:         5000G
+35	<1><2><2><2><2><2><2><2><3><3><3>|<2>|<4>GRADO:           D|<5><2><2><2><2><3><3><3>|Participantes:<2><2><2><2><2><2><3>|Premio:<2><2><2><2><2><3><3><3>|Bolsa:<2><2><2><2><3><3><3><6>
+36	<1><2><2><2><2><2><2><2><3><3><3>|<2>|<4>GRADO:           E|<5><2><2><2><2><3><3><3>|Participantes:<2><2><2><2><2><2><3>|Premio:<2><2><2><2><2><3><3><3>|Bolsa:<2><2><2><2><3><3><3><6>
+37	<1>         SPRING  |        CARNIVAL(C)|<2>|<3>GRADO:           C|      Eliminatoria|Participantes:    4|<2>|Premio: Trozos Disco|Bolsa:         2000G
+38	<1>         ELIMINATION|            GRADE(C)|<2>|<3>GRADO:           C|     Todos c/todos|Participantes:    4|<2>|Bolsa:         3000G
+39	<1>         CRAB CUP|<2>|<2>|<3>GRADO:           C|     Todos c/todos|Participantes:    4|<2>|Premio: Pinza Cangr.|Bolsa:         3000G
+40	<1>         TORBLE SEA|                CUP|<2>|<3>GRADO:           C|     Todos c/todos|Participantes:    4|<2>|Premio: Ciruela Estr|Bolsa:         3000G
+41	<1>         COLART CUP|<2>|<2>|<3>GRADO:           C|     Todos c/todos|Participantes:    4|<2>|Premio: Trozos Disco|Bolsa:         3000G
+42	<1>         KASSEITAN|               CUP|<2>|<3>GRADO:           C|     Todos c/todos|Participantes:    4|<2>|Premio:   Kasseitan|Bolsa:         2000G
+43	<1>         MANDY CUP|<2>|<2>|<3>GRADO:           C|     Todos c/todos|Participantes:    4|<2>|Premio: Trozos Disco|Bolsa:         3000G
+44	<1>        TORBLE UNIV.|                CUP|<2>|<3>GRADO:           C|     Todos c/todos|Participantes:    4|<2>|Bolsa:         3000G
+45	<1>          KAWREA CUP|<2>|<2>|<3>GRADO:           C|     Todos c/todos|Participantes:    4|<2>|Premio: Trozos Disco|Bolsa:         3000G
+46	<1>         TRORON CUP|<2>|<2>|<3>GRADO:           C|     Todos c/todos|Participantes:    4|<2>|Premio:      Troron|Bolsa:         2000G
+47	<1>         SPRING |        CARNIVAL(D)|<2>|<3>GRADO:           D|      Eliminatoria|Participantes:    4|<2>|Premio: Trozos Disco|Bolsa:         1000G
+48	<1>         ELIMINATION|            GRADE(D)|<2>|<3>GRADO:           D|     Todos c/todos|Participantes:    4|<2>|Bolsa:         1000G
+49	<1>        GEMINI CUP|<2>|<2>|<3>GRADO:           D|     Todos c/todos|Participantes:    4|<2>|Premio: Vasija Gémin|Bolsa:         2000G
+50	<1>         NAGEEL CUP|<2>|<2>|<3>GRADO:           D|     Todos c/todos|Participantes:    4|<2>|Premio:      Nageel|Bolsa:         2000G
+51	<1>         DESERT MOON|                 CUP|<2>|<3>GRADO:           D|      Eliminatoria|Participantes:    4|<2>|Premio: Trozos Disco|Bolsa:         1000G
+52	<1>          GALOE CUP |<2>|<2>|<3>GRADO:           D|     Todos c/todos|Participantes:    4|<2>|Premio: Trozos Disco|Bolsa:         2000G
+53	<1>          PAREPARE  |         CUP(WINTER)|<2>|<3>GRADO:           D|     Todos c/todos|Participantes:    4|<2>|Bolsa:         2000G
+54	<1>          TORLES|          TOURNEY|<2>|<3>GRADO:           D|      Eliminatoria|Participantes:    4|<2>|Premio: Trozos Disco|Bolsa:         1000G
+55	<1>          PAREPARE  |         CUP(SPRING)|<2>|<3>GRADO:           D|     Todos c/todos|Participantes:    4|<2>|Premio: Banana Mágic|Bolsa:         2000G
+56	<1>|<1>|<1>|<1>|<2><1><1><1><1><1>SIN TORNEO
+57	<1><2>       BLUE SKY CUP|<2>|<2>|<3>GRADO:           E|     Todos c/todos|Participantes:    4|<2>|Bolsa:         1000G
+58	<1>        MONSTER PUPS'|                 CUP|<2>|<3>GRADO:           E|     Todos c/todos|Participantes:    4|<2>|Premio: Trozos Disco|Bolsa:         1000G
+59	<1><2>       ARTEMIS CUP|<2>|<2>|<3>GRADO:           E|     Todos c/todos|Participantes:    4|<2>|Premio:   Escultura|Bolsa:         1000G
+60	<1>         ROOKIE CUP|<2>|<2>|<3>GRADO:           E|      Eliminatoria|Participantes:    4|<2>|Premio: Trozos Disco|Bolsa:          800G
+61	<1>         MAPLE CUP|<2><2><2><2>|<2>|<3>GRADO:           E|      Eliminatoria|Participantes:    4|<2>|Premio: Trozos Disco|Bolsa:          800G
+62	<1>         BLIZZARD CUP|<2>|<2>|<3>GRADO:           E|     Todos c/todos|Participantes:    4|<2>|Premio: Trozos Disco|Bolsa:         1000G
+63	<1>         IMa OFFICIAL|               CUP(S)|<2>|<3>GRADO:           S|     Todos c/todos|Participantes:    8|<2>|Bolsa:         5000G
+64	<1>         IMa OFFICIAL|               CUP(A)|<2>|<3>GRADO:           A|     Todos c/todos|Participantes:    8|<2>|Bolsa:         4000G
+65	<1>         IMa OFFICIAL|               CUP(B)|<2>|<3>GRADO:           B|     Todos c/todos|Participantes:    8|<2>|Bolsa:         3000G
+66	<1>         IMa OFFICIAL|               CUP(C)|<2>|<3>GRADO:           C|     Todos c/todos|Participantes:    8|<2>|Bolsa:         2000G
+67	<1>         IMa OFFICIAL|               CUP(D)|<2>|<3>GRADO:           D|     Todos c/todos|Participantes:    6|<2>|Bolsa:         1000G
+68	<1>         IMa OFFICIAL|               CUP(E)|<2>|<3>GRADO:           E|     Todos c/todos|Participantes:    6|<2>|Bolsa:          500G
+69	<1>         IMa - FIMBA|            MEET (S)|<2>|<3>GRADO:           S|           5 vs. 5|Bolsa:         2000G
+70	<1>         IMa - FIMBA|            MEET (A)|<2>|<3>GRADO:           A|        Por equipos|           5 vs. 5|Bolsa:         2000G
+71	<1>         IMa - FIMBA|            MEET (B)|<2>|<3>GRADO:           B|        Por equipos|           5 vs. 5|Bolsa:         2000G
+72	<1>         IMa - FIMBA|            MEET (C)|<2>|<3>GRADO:           C|        Por equipos|           5 vs. 5|Bolsa:         2000G
+73	<1>         IMa - FIMBA|            MEET (D)|<2>|<3>GRADO:           D|        Por equipos|           5 vs. 5|Bolsa:         2000G
+74	<1>         LEGEND CUP|<2>|<2>|<3>GRADO:           S|           1 VS. 1|Participantes:    2|<2>|Bolsa:        10000G

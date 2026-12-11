@@ -1,0 +1,281 @@
+15	¡Eres genial,|[M]!
+16	<1>|¿Quieres terminar la aventura<2>?
+17	<1>|<2>¿Quieres cancelar la aventura<3>?
+18	Los puntos de Energía se están acabando.
+19	¡¡Emergencia!! Quedan muy pocos puntos de Energía. Regresa rápido.
+20	La Energía se agotó por completo.^¡Regresa al Campamento Base de todos modos!
+21	¡Ay, no! Se acabó.
+22	¿¡Guau!? ¿Qué es eso?
+23	Bueno, ¿lo investigamos entonces<1>?
+24	¿Quieres seguir investigando<1>?
+25	Entonces vamos a los otros lugares.
+26	[M] ya regresó.
+27	¿¡Guau!? ¿Qué es este edificio?
+28	Además trajo un objeto.
+29	Aunque no trajo ningún objeto.
+30	¿Estás bien,|[M]?
+31	¿Oh? Parece que hay otra ruta.
+32	¡Aaah! ¿Qué rayos acaba de pasar?
+33	¿...?
+34	¿¡Y ahora qué es ese ruido!?
+35	Parece que aquí ya no se pueden encontrar más objetos.
+36	<1>La cantidad de objetos llegó al límite.^¿Quieres cambiarlo por uno de los objetos que ya tienes<2>?
+37	¿Seguro que quieres hacer el cambio<1>?
+38	Lástima que esta vez tengas que dejarlo pasar.
+39	Le faltan puntos de Energía.
+40	Energía:
+43	¿Eh? ¿Q--qué?
+44	Entonces, ¿investigamos adentro otra vez<1>?
+45	Esta vez no recogimos ningún objeto, ¿eh?
+46	El camino está bloqueado y no podemos avanzar más.^¿Quieres que [M] mueva el obstáculo<1>?
+47	¿Quieres que [M] mueva el obstáculo<1>?
+48	Quizá era demasiado pesado para que [M] lo moviera.
+49	¡Sí! ¡Salgamos a la aventura!
+50	¡Sí! ¡Hagamos eso!
+51	¡Muy bien!
+52	<1>¡Muchísima suerte!
+53	¡De verdad un gran trabajo!
+54	<1>¡Je, je, qué suerte!
+55	Así es.
+56	Estoy cansada.
+57	¡Ya puedo irme a casa! Después de todo, esta aventura fue...
+58	Digas lo que digas, esta aventura fue un gran fracaso.
+59	Me siento mareada y con náuseas. ¿Dónde estoy...?
+60	No podemos avanzar más.^¿Quieres que [M] lo mueva<1>?
+61	¿Quieres continuar<1>?
+62	¡Por fin llegamos al Volcán del Phoenix!
+63	...^¡Listo!^Empecemos. ¡Ejem! Pero antes de empezar, déjenme explicar un poco sobre la aventura.^Al inicio de la aventura,^se dan puntos de "Energía" según la fuerza vital de tu monstruo.
+64	Veamos los resultados de la aventura.
+65	Esto es|<1>.
+66	Vaya, vaya. ¡Esta aventura resultó ser un gran éxito!
+67	Vaya, vaya. ¡Aun así, [M] hizo un gran trabajo!
+68	Esta vez gané un poco.
+69	La aventura termina por ahora.
+70	Bueno, regresemos a mi hogar, dulce hogar.
+71	No podemos hacer nada más. Llegamos al límite. ¡Manden un SOS y pidan ayuda!^Mientras vivamos, podremos intentarlo otro día.
+72	Primero, montemos el Campamento Base.
+73	Déjenme darles una recompensa por su esfuerzo. Es solo una pequeña muestra de mi gratitud.^<1><2>|(Recompensa: 500G).
+74	¿Eh? Ah, no importa.^En fin, parece que este no es el lugar que busco.^Me pregunto dónde estará ese "Templo de los Dioses".
+75	¡Oh! ¿No es ese el monstruo legendario, "Phoenix", el dios guardián de la montaña?^No es un monstruo legendario. ¡Es real y está vivo!^Mejor le aviso lo antes posible.
+76	Déjenme darles una recompensa por su esfuerzo. Aunque no es mucho.^<1>|(Recompensa: 250G).
+77	Por cierto, me pregunto si [M] estará bien.
+78	¡Guau! Esta es la "Pluma de Fuego" que dejó el monstruo legendario.^¡Si la estudiamos, quizá podamos aclarar los aspectos desconocidos del Phoenix!
+79	¡Oh! ¡Aquí hay una entrada!
+80	Mmm... Algo me huele en esta cueva.
+81	¿¡Qué!? ¿A qué le huele?
+82	No hablo de ese tipo de olor. Siento algo relacionado con las piedras disco... ¿cómo decirlo?^Siento que aquí puede estar enterrado un libro de leyendas de monstruos.
+83	¿De veras? Suelen decir "intuición femenina",^pero supongo que esta vez habrá que llamarla "intuición de doctor".
+84	¿¡Qué!? ¿Energía...?
+85	Sí, "Energía". ¡Esta "Energía" será el medidor de vida de esta aventura!^La Energía baja con cada paso que da tu monstruo.^También baja si el monstruo revisa el interior de un edificio^o mueve una roca que esté en su camino.
+86	Así que siempre vigila el nivel de "Energía" de tu monstruo mientras avanzas en la aventura.^Debes volver al Campamento Base mientras a tu monstruo aún le queden puntos de "Energía".^Si no, la vida del monstruo se acortará.
+87	¿A quién? ¿A quién le va a avisar?
+222	¡Por fin llegamos a la selva de Parepare!
+223	...^¡Listo! Empecemos. No se impacienten, no tengan tanta prisa.^No hay garantía de sobrevivir a menos que regresemos^antes de agotar todos los puntos de Energía de tu monstruo.
+224	Vaya, vaya. ¡Esta aventura resultó ser un gran éxito!
+225	Vaya, vaya. ¡Aun así, [M] hizo un gran trabajo!^La aventura fue un gran éxito gracias a eso.
+226	Esta vez gané varias cosas.
+227	Bueno, regresemos a mi hogar, dulce hogar.
+228	No podemos hacer mucho más. Estamos cerca del límite. ¡Manden un SOS!^Mientras vivamos, podremos intentarlo otro día.
+229	Primero, montemos el Campamento Base.
+230	Déjenme darles una recompensa por su esfuerzo. Es solo una pequeña muestra de mi gratitud.^<1> |(Recompensa: 1000G)
+231	Esta vaina es muy vieja, pero está bien hecha.^¿Eh? ¿Qué? ¿¡Esto es...!?^¡Es la "Vaina Vieja" de la legendaria espada "Doble Filo"!^Dicen que el alma de algún monstruo quedó sellada dentro de la espada.^Esa espada debe de estar por ahí. Déjenme guardar la vaina por ahora.
+232	¡Guau! Este es un "Durazno de Oro".^Este árbol da este fruto solo una vez cada 10 años.^Dicen que si te lo comes, puedes vivir más tiempo.^También se supone que se le puede dar a un monstruo una sola vez en su vida.^Déjenme probar.
+233	Déjenme darles una recompensa por su esfuerzo. Aunque no es mucho.^<1> |(Recompensa: 500G)
+234	¡No! Este fruto lo trajo [M].^¡¡Debe dárselo a [M]!!
+235	Ah, disculpa.
+236	¿¡Qué!? ¿Te lo vas a llevar?
+237	A esto le llaman "un golpe de suerte inesperado".^Nunca se sabe qué puede resultar útil en este mundo.
+238	¿Mm? Tiene forma de un enorme colmillo de elefante. Llamémosla "Torre Colmillo".^¡Me emocionan los tesoros que pueda haber escondidos adentro!
+239	La gente antigua que vivía aquí cuando la cultura prosperaba^probablemente adoraba esta "Estatua del Mamut" como el dios guardián del bosque.
+240	Esto sí que es algo. Debe de haber sido un bello palacio en su tiempo.^Parece que guarda muchos tesoros.
+241	Este debe de ser el "Templo en Ruinas".^Igual que hoy, la gente antigua seguramente se reunía aquí como ovejas perdidas^y escuchaba a los predicadores.
+242	Esto es lo que queda de las casas donde vivía la gente antigua.
+243	Esta es la antigua arena de torneos. Me pregunto si aquí también había batallas de monstruos.
+244	¡Guau! Es una arena de torneos.^La batalla de monstruos ha sido un deporte popular en todas las épocas.
+245	Un templo antiguo. Cada pilar fue hecho con gran detalle.
+246	¿De veras? ¿¡La gente antigua construyó una estatua así de enorme!?
+247	Estoy muy emocionada.
+248	¡Guau! Está completamente destruido.
+249	De verdad, es un edificio muy hermoso.^Quisiera vivir en un lugar así.
+250	Guau. Es un edificio bastante colorido.
+251	¡Por fin llegamos a los montes Torles!
+252	...^¡Listo! Empecemos. Pero antes, una cosa.^Tengan algo presente: regresen antes de que se agote la energía de su monstruo.^Es mortal. ¡No lo olviden!
+253	Vaya, vaya. ¡Esta aventura resultó ser un gran éxito!
+254	Vaya, vaya. ¡Aun así, [M] hizo un gran trabajo!
+255	Reuní varias pistas en esta aventura.
+256	No puedo hacer nada más. Llegamos al límite. ¡Manden un SOS!^Mientras vivamos, podremos intentarlo otro día.
+257	Déjenme darles una recompensa por su esfuerzo. Es solo una pequeña muestra de mi gratitud.^<1> |(Recompensa: 2000G)
+258	¿Eh? ¡Qué huella tan enorme!
+259	¿Es la huella del monstruo desconocido del que hablabas?
+260	Déjenme darles una recompensa por su esfuerzo. Aunque no es mucho.^<1> |(Recompensa: 1000G)
+261	Probablemente.^Eso significa que el "monstruo desconocido" está en los montes Torles.^Voy a llevármela a casa para estudiarla.
+262	¿Qué es?
+263	¿Es... una barra de pegamento?
+264	Mm, la barra de pegamento tiene por fuera un dibujo del Muñeco Cuac.^Creo que es el mismo Muñeco Cuac que sale de premio en la Gelatina.
+265	¿Te refieres al contenido de una "Lata de Juguetes"?^Casi nunca sale el premio de la "Marca Diamante" en la Lata de Juguetes.^Perdón, no estamos hablando del premio, ¿verdad?
+266	Mmm, ¿pegar el Muñeco Cuac a un monstruo con este pegamento para revivir al monstruo?^Me pregunto si con este muñeco se generará un segundo monstruo.
+267	Esta ventisca horrible parece querer mostrarnos lo frágiles e indefensos que somos los humanos.^No somos gran amenaza para la madre naturaleza. Este edificio es...
+268	¡Oh! Esta debe de ser la estatua del "monstruo fantasma" que he estado buscando.^Pero ¿quién rayos hizo algo así?
+269	¡Qué cueva tan grande! Puedo imaginar fácilmente que ahí vive un monstruo o algo así.
+270	¡Aquí hay otra cueva! Debe de haber un monstruo adentro.
+271	¡Qué cueva tan pequeña! Me pregunto si ahí vive un mini monstruo.
+272	Parece que una ventisca dejó estos árboles cubiertos de escarcha plateada.^¿Habrá algo escondido aquí?
+273	Probablemente. Colt, por favor pruébalo cuando regreses al Rancho.
+274	¡Está bien, eso haré!
+275	¡Dios mío! ¡Aquí está escondida la medicina robada, "Paradoxine"!^Dicen que esta medicina fue robada durante su desarrollo.
+276	¿La medicina robada?
+277	Sí. Es uno de los productos más nuevos de la línea "Torokatin".^Es una de las medicinas más populares entre los entrenadores.^Creo que su código de desarrollo era "Torokatin XX" o algo así.
+278	¿Un segundo monstruo?
+279	¡Este es el bosque de escarcha!^Debe de haber un monstruo escondido tras las sombras de los árboles.^¿No ves nada?
+280	Los árboles expuestos a la ventisca hacen difícil que pasen los humanos.^¡Aquí debe de haber un monstruo!
+281	No, no veo nada.
+282	Por fin llegamos al volcán Kawrea.
+283	...^¡Listo! Empecemos.^Tengan algo presente:^regresen antes de que se agote la energía de su monstruo.
+284	Como siempre, montemos el Campamento Base.
+285	Déjenme darles una recompensa por su esfuerzo. Es solo una pequeña muestra de mi gratitud.^<1> |(Recompensa: 3000G)
+286	¡Guau! Qué máscara tan extraña.^Siento algo peligroso en ella.^Me pregunto si la usaban para algún tipo de ceremonia.
+287	¡[M] encontró algo!
+288	Déjenme darles una recompensa por su esfuerzo. Aunque no es mucho.^<1> |(Recompensa: 1500G)
+289	Mmmm. ¿¿Mmm?? ¡Oh, esto debe de ser!^¡Es la "Tabla de los Dioses", donde está escrita la historia del sellado!^De verdad me sorprende que siga existiendo hasta hoy^sin haberse quemado junto con casi todo lo demás.
+290	¿Oh? Parece que tiene escritos unos caracteres por todas partes.^¡Haré que [M] lo lea!^<1>"Las piedras disco de los monstruos castigados por Dios^<1>fueron selladas aquí, en el Templo de Lemnos".
+291	¡Por fin! ¡Lo sabía!^Dicen que cuando el mundo era un solo gran continente,^Dios selló a los monstruos en las piedras disco por alguna razón.^Luego las escondió en el Templo de Lemnos, o "Templo de los Dioses".^Yo no estaba muy seguro de dónde estaría el Templo de Lemnos.
+292	Como resultado de mis años de investigación,^determiné que este volcán Kawrea debía de ser el lugar donde estuvo el Templo de Lemnos...^¡y ahora mi teoría quedó demostrada!^¿Eh? ¿Por qué sellaron a los monstruos en las piedras disco?^Yo diría que eran demasiado traviesos. ¡Ja, ja, ja, ja!
+293	......
+294	Me pregunto si se la ponían y bailaban. Así...
+295	Me pregunto si esta torre se formó por la acumulación de magma^tras tantos años de actividad volcánica.
+296	¡Esta es la estatua del Phoenix!^La leyenda dice que el Phoenix es inmortal.^Me pregunto si la gente antigua creía en la leyenda y adoraba la estatua del Phoenix.
+297	Bueno, aquí está el altar quemado.^¡De verdad, este debe de ser algún tipo de lugar sagrado!
+298	Este edificio se usaba como bodega.
+299	Esta zona estaba dedicada a la adoración de algo.
+300	¿Qué es esto?^Este podría ser el Templo de los Dioses que he estado buscando.
+301	¡No!
+302	¿Qué?
+303	¡No juegues con cosas que no entiendes!
+304	S-- sí. Lo siento.
+305	Bueno, solo guárdala en un lugar seguro.
+306	Elige la ranura 1
+307	o la ranura 2.
+308	Revisando la ranura 1
+309	ahora...
+310	No hay Memory Card
+311	en la ranura 1.
+312	Pulsa el botón <1>.
+313	Revisando Memory Card
+314	Ocurrió un error.
+315	Esta Memory Card
+316	no tiene formato.
+317	Cargando archivo...
+318	No saques la Memory Card.
+319	Carga terminada.
+320	No se pudo cargar.
+321	¿Reintentar?
+322	Cargar este archivo.
+323	¿Está bien?
+324	No hay archivos del juego
+325	en esta Memory Card.
+326	Elige los datos a cargar.
+327	Aún no puedes
+328	revivir a este
+329	monstruo.
+330	La IMa no permite
+331	revivir a este
+332	monstruo.
+333	Elige el monstruo
+334	a revivir.
+335	¿Revivir a este
+336	monstruo?
+337	No hay monstruos
+338	congelados aquí.
+339	Revisando la ranura 2
+340	en la ranura 2.
+474	¡Damas y caballeros!^¡Ahora comenzaremos el torneo!
+475	Este es el torneo de eliminatoria.
+476	Este torneo es de todos contra todos. ¡Todos los participantes pelearán entre sí!
+477	Tenemos monstruos empatados en puntos,^¡así que haremos un combate de desempate para decidir al campeón!
+478	¡Por fin, el combate por el campeonato está por comenzar!
+479	¡Ahora haremos el combate de consolación para decidir el tercer lugar!
+480	¡<1><2><3> se retiró!^¡[M] gana por abandono!^Tu próximo rival se acobardó. Quizá pensó que su monstruo no podía vencer a [M].
+481	<1><2><3> se llevó la victoria por abandono.
+482	¡<1><2><3> es el ganador!
+483	¡<1><2><3> ganó el tercer lugar!
+484	Gracias por esperar.^¡Ahora haremos el combate soñado, el "encuentro IMa - FIMBA"! Este combate solo se hace una vez cada cuatro años.^Es un combate por equipos, así que quien gane tres peleas será el ganador.
+485	¡<1><2><3> tuvo una victoria espléndida!
+486	Lástima. ¡<1><2><3> perdió el combate!
+487	¡La IMa ganó el combate por equipos de este año!
+488	¡La FIMBA ganó el combate por equipos de este año!
+489	¿Quieres darle consejos a [M] durante la batalla?<1>
+490	¡Entonces, buena suerte, [T]!
+491	¡[M] sí que puede ganar una batalla sin ningún consejo!
+492	Información
+493	Rival
+494	Tu rival, <1><2><3>,|tiene poca lealtad,^así que suele hacer tonterías.^¡Sus tonterías son tu oportunidad de atacar!
+495	Ataque
+496	La distancia entre tu monstruo y su rival decide qué ataques puede lanzar tu monstruo.^Pulsa <1> para darle un consejo a tu monstruo.^Usa el botón <2>, R1 y L1 del control para cambiar el consejo de ataque.
+497	Movimiento
+498	Puedes ordenar a tu monstruo que avance o retroceda con los botones de izquierda y derecha.^Pero no le gustará ir hacia las paredes ni hacia su rival.^Si un rival se acerca demasiado a tu monstruo,^puedes ordenarle que lo empuje pulsando <1>.
+500	¿Quieres rendirte?<1>
+501	Lo siento, pero no nos queda de otra, ¿verdad?
+502	¡<1><2><3> ganó!
+503	¡<1><2><3> perdió!
+504	Este torneo es un combate especial.
+505	Aquí está el premio en dinero.
+506	Ya quiero ver cómo quedó la fama de [M].
+507	¡Sí! ¡Su fama subió!
+508	¡Ay, no! ¡Su fama bajó!
+509	Su fama no cambió.
+510	<1>~Otros resultados~
+511	Récord
+514	Pos.
+515	Bolsa
+516	Obj. ganado
+517	Fama ganada
+520	¡Ganamos este objeto!
+521	  rondas
+522	Pelearon una batalla intensísima y ninguno cedió ante el otro. Este combate terminó en empate.^¡Estuvimos muy cerca de ganar! ¡Qué lástima!
+523	¿Vas a abandonar todos los combates que quedan?<1>
+524	Este es el resultado de este torneo...
+525	Ay, ay, parece que [M] se lastimó.
+526	Ay, ay, parece que [M] se lastimó.^¡Dios mío! ¡Hay que darle primeros auxilios a [M]!
+527	 Perdedor
+528	 Campeón
+529	 Finalista
+530	Lo siento. ¡Vuelve a intentarlo!
+531	Ah, sí, gracias.
+532	Perdimos la batalla, ¿eh, [T]?
+533	¡Ahora anunciaremos el programa de batallas del encuentro IMa - FIMBA!
+534	Ahora se harán los 5 combates mencionados.^¡Buena suerte a todos, y den lo mejor para honrar a su asociación!
+535	¡Ahora comenzaremos el encuentro IMa - FIMBA!
+536	¡El ganador de la última batalla fue <1>!
+537	¡¡Muy bien!!
+538	Perdimos la batalla...
+539	¡Llegó la hora!^¿Quieres darle consejos a [M] durante la batalla<1>?
+540	Vamos a pelear contra Holly...
+541	No sean duros con nosotros, Colt y [T].
+542	Vamos a ganar, ¿verdad, [T]?
+543	Ah, nosotros también pensamos ganar.^¡Nos vemos en la batalla!
+544	Oye, [T], ¿quieres darle consejos a [M] durante la batalla?<1>
+545	¡Ganamos!^¡Gran trabajo, [M]!
+546	Oooh... perdimos.^Bueno, ¡trabajemos más duro y ganemos la próxima!
+547	Es un gran torneo, porque no solo ganamos nosotros, también ganó la IMa.^¡Trabajemos duro para hacerlo mejor en el próximo torneo!
+548	Aunque perdimos el combate, me alegra que la IMa ganara el torneo.^Pero la próxima vez quiero pelear con más estilo y ganar.^Tenemos que esforzarnos en criar bien a [M].
+549	Qué lástima que nuestro equipo perdiera el torneo, aunque nosotros sí ganamos la batalla.^Bueno, dicen que "la fortuna decide la batalla". Trabajemos duro y ganemos la próxima.
+550	Lamento el resultado de este torneo.^¡Ganemos la próxima, pase lo que pase!
+551	Esta vez nos derrotaron por completo.
+552	Holly...
+553	La próxima vez no será así.^Espero con ganas pelear contigo otra vez.
+554	Bien. ¡Nosotros también pensamos ganar la próxima!
+555	Lo siento, chicos. Esta vez ganamos nosotros.
+556	Está bien, esta vez perdimos.^Pero ganaremos la próxima, ¿verdad, [T]?
+557	¡Nos vemos la próxima!
+558	Lamento que esta vez no nos tocara pelear contra ustedes.
+559	Espero que nos toque pelear la próxima vez.
+560	¡Sí, nos vemos en el próximo encuentro!
+625	Nuestro rival, <1>,|se ve bastante malo...^Cuidado con sus técnicas sucias.
+626	Nuestro rival, <1>,|tiene mucha "Lif.".^Así que pégale con ataques fuertes.
+627	Nuestro rival, <1>,|tiene gran "Pow.".^Cuidado con sus ataques repentinos.
+628	Nuestro rival, <1>,|tiene mucha "Def.".^Así que pégale con ataques fuertes.
+629	Nuestro rival, <1>,|tiene mucha "Ski.".^Trata de noquearlo antes de que alcance a nuestro monstruo.
+630	Nuestro rival, <1>,|tiene mucha "Spd.".^Así que usa técnicas con alta precisión.
+631	Nuestro rival, <1>,|tiene mucha "Int.".^Así que vigila en todo momento la distancia entre nuestro monstruo y él.
+633	Bono
+634	Total

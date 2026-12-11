@@ -1,0 +1,13 @@
+This package includes:
+
+- makerom, from Project_CTR (https://github.com/3DSGuy/Project_CTR), MIT License,
+  Copyright (c) 3DSGuy and contributors.
+- Python (https://www.python.org), PSF License, and Tcl/Tk (BSD-style license).
+- python-zstandard (https://github.com/indygreg/python-zstandard), BSD 3-Clause License,
+  with Zstandard (https://github.com/facebook/zstd), BSD License.
+
+On first use it downloads, from devkitPro's package server (https://devkitpro.org),
+devkitARM (GCC and binutils, GPL; newlib), libctru and citro3d (zlib License).
+They are not part of this package.
+
+The disc list (assets/discs.txt) comes from MusicBrainz (https://musicbrainz.org), CC0.

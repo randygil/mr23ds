@@ -1,0 +1,237 @@
+700	Llueve a cántaros aquí en la arena de Torble.
+701	Es un gran día soleado de otoño aquí en la arena de Torble.
+702	La temporada de nadar en el mar está por terminar aquí en la arena de Torble.
+703	La lluvia de otoño empapa la arena de Torble.
+704	Se siente un frío lluvioso en el aire aquí en la arena de Torble.
+705	Entramos en la temporada fresca aquí en la región de Torble.
+706	Ya es invierno aquí en la región de Torble.
+707	Cae una llovizna fría aquí en la arena de Torble.
+708	Por desgracia, llueve.^Esta lluvia de invierno refresca el calor en la arena de Torble.
+709	Hoy nieva. Es un clima muy raro para la arena de Torble.
+710	Todavía hace frío de invierno aquí en la arena de Papas.
+711	El viento todavía sopla frío en la arena de Papas.
+712	El aire está frío, pero el sol nos dice que la primavera llegará pronto a la arena de Papas.
+713	Tenemos lluvia, además del aire frío, aquí en la arena de Papas.
+714	Cae una lluvia fría de primavera aquí en la arena de Papas.
+715	La lluvia reemplazó a la nieve de siempre, señal segura de que la primavera está cerca.
+716	Nieva. La primavera todavía está lejos en la arena de Papas.
+717	Nieva. Cuesta creer que es primavera aquí en la arena de Papas.
+718	Todavía hay nieve aquí en la arena de Papas.
+719	El verano es corto, pero hay un sol espléndido en este país del norte.
+720	El cielo azul y despejado es típico del verano. Hay una brisa fresca aquí en la arena de Papas.
+721	La lluvia helada enfría hasta el aire del verano aquí en la arena de Papas.
+722	Por fin llueve tras una larga sequía aquí en la arena de Papas.
+723	El corto verano terminó y entramos al otoño ventoso aquí en la arena de Papas.
+724	En la arena de Papas, el aire helado del otoño cala muy hondo.
+725	Cae una lluvia fría aquí en la arena de Papas.
+726	Cae una lluvia helada aquí en la arena de Papas.
+727	Tenemos una nevada temprana aquí en la región de Papas.
+728	Ya parece invierno aquí en la región de Papas.
+729	Tenemos un clima helado aquí en este país del norte.
+730	Es un día de invierno helado.
+731	La nieve se acumula alrededor de la arena de Papas.
+732	Nieva. Vivimos un invierno fuerte aquí en la arena de Papas.
+733	Tenemos un clima ideal para esquiar aquí en la arena de Papas: ¡nieve perfecta!
+734	Tenemos un sol suave de primavera con un viento algo frío en la arena de Colart.
+735	Sopla una gran brisa de primavera aquí en la arena de Colart.
+736	Tenemos una lluvia tranquila de primavera en la arena de Colart.
+737	Empezó a llover aquí en la arena de Colart.
+738	Como si hubiéramos vuelto de golpe al invierno, nieva aquí en la arena de Colart.
+739	Nieva, algo muy raro por aquí en esta época.
+740	Tenemos un clima soleado y brillante.
+741	Tenemos un hermoso cielo azul despejado.
+742	La lluvia de verano empapa la arena de Colart.
+743	Llueve a cántaros aquí en la arena de Colart.
+744	Tenemos un hermoso cielo de otoño.
+745	A veces sopla un viento frío aquí, señal de que el invierno viene en camino a Colart.
+746	Cuando llueve, el frío cala hasta los huesos aquí en la arena de Colart.
+747	Cae una larga lluvia de otoño aquí en la arena de Colart.
+748	Un gran cielo despejado de invierno cubre Colart.
+749	Una brisa fría de invierno sopla por la pradera de Colart.
+750	Cae una lluvia fría de invierno en la arena.
+751	Se puso muy frío aquí en la arena de Colart.
+752	Aquí cae una nevada tranquila y constante.
+753	Parece un invierno típico aquí en la arena de Colart.
+754	La temporada de lluvias está terminando aquí en Mandy.
+755	Ya es primavera, y el sol ya pega fuerte y deja la tierra como ladrillo.
+756	Se acerca la temporada seca, pero cae un aguacero sorpresa aquí en la arena de Mandy.
+757	Esta puede ser la última lluvia de la temporada aquí.
+758	Un sol ardiente abrasa la arena de Mandy.
+759	El clima aquí es como de desierto en la arena de Mandy.
+760	El aire está muy seco aquí en Mandy.
+761	Se ve un espejismo a lo lejos aquí en la arena de Mandy.
+762	Es otoño, pero todavía hace calor aquí en la arena de Mandy.
+763	Es otoño y sigue la ola de calor aquí en esta región desértica.
+764	Falta poco para las lluvias y todo está reseco aquí en la arena de Mandy.
+765	Es otoño, pero todavía hace un calor de verano en la región de Mandy.
+766	Entramos a la temporada de lluvias y el aire está algo húmedo aquí en la arena de Mandy.
+767	Es temporada de lluvias, pero a menudo hay días buenos en esta región desértica.
+768	Por fin llueve aquí en Mandy. Todos lo esperaban después de una temporada seca tan larga.
+769	Por fin entramos a la temporada de lluvias.
+770	¡En estas condiciones,|<1>|está comenzando!
+771	¡En estas condiciones,|<1>|está por empezar!
+772	¡<1>|está comenzando!
+773	¡<1>|está por empezar!
+774	[T],|¡vamos con todo!
+775	¡Hoy es el día de la Eliminatoria!^Quien resulte ganador será representante de la IMa^¡y participará en el encuentro de los dos continentes!
+776	¡En estas condiciones damos inicio a la Eliminatoria!^El ganador será representante de la IMa^¡y entrará al encuentro de los dos continentes!
+777	¡Estoy muy nerviosa!^Tenemos que lograr que [M] sea representante.^
+778	Aquí estamos otra vez. ¡La Eliminatoria!^Está por comenzar la reñida batalla que decidirá quién será representante de la IMa.
+779	Demos lo mejor
+780	Aquí estamos otra vez. ¡La Eliminatoria anual de Grado S! ¡El grado más alto!^¿Quién será el capitán de la IMa?^Está por comenzar la reñida batalla que lo decidirá.
+781	Podemos ser el capitán...^
+782	¡Es la primera vez que vamos a ser representantes!^¡Nuestro nombre quedará en la historia!^[T],|
+783	¡Guau! ¡Es la primera vez que somos representantes!^
+784	¡Guau! ¡Podemos llegar al encuentro otra vez!^¡Hay que asegurarnos de criar bien a [M]!^
+785	¡Aquí estamos, el primer encuentro de los dos continentes!^¡Los mejores monstruos de los dos continentes están reunidos y a punto de pelear!
+786	¡Aquí estamos en otro encuentro de los dos continentes!^¡Los representantes de la IMa y la FIMBA tendrán una pelea muy reñida!
+787	¡Genial, [M]!^¡Eres increíble!
+788	¡Regresemos a reportar esto!
+789	¡¡Muy bien, [M]!!
+790	Es fácil ganarles a esos tipos.
+791	Se veía fuerte, pero qué bueno que ganaste.
+792	Regresemos.
+793	Regresemos pronto.
+794	Tenemos que reportarle esto a Rovest.^Vámonos a casa, [M].
+795	Oh, se escapó...^¿Estás bien, [M]?
+796	Qué le vamos a hacer, se veía muy fuerte.
+797	Pero la próxima vez tenemos que ganarle.
+798	Regresemos.^[T] nos está esperando...
+799	No sabía que el Dragon existía en nuestro continente.
+800	¡Sí, ganamos!
+801	¿Qué... traes ahí, [M]?
+802	¿Qué es?^Llevémoslo de regreso y preguntémosle al maestro Pabs.
+803	¡Buen trabajo, [M]!
+804	Mejor voy a tirar esto.^...
+805	Nunca había visto un monstruo así...^¿Será el monstruo nuevo que Rovest anda buscando?
+806	¿Qué traes ahí, [M]?
+807	Unas botas grandes...^¿Servirán como ingrediente secreto?^Llevémoslas de regreso y preguntémosle a Dadge.
+808	Ganemos la próxima vez y avisémosle a Rovest.
+810	Disculpe...
+811	¿Es la primera vez que visitan el Templo?^¿Cómo se llaman?
+812	Me llamo Colt. Él es [T], entrenador.
+813	Soy Chaille, sacerdotisa de este templo.^Revivimos monstruos usando piedras disco (<1>CD<2>) y tablillas (<1>datos guardados de "Monster Rancher"<2>).
+814	Hola, Chaille.
+815	Ya vienes con tu monstruo.^Regresa cuando vengas sin él.
+816	Pero [T],
+817	Por favor, cuídalo mucho.
+818	Se ve genial.
+819	¡Qué lindo!
+820	Sí, es un monstruo muy lindo.
+821	Hermoso...
+822	Sí, lo es.
+823	Muy enérgico.
+824	Un monstruo que se ve fuerte.
+825	Se ve confiable.
+826	Un monstruo de aspecto curioso.
+827	......
+828	Da un poco de miedo, ¿no?
+829	Grande...
+830	Un monstruo grande.
+831	Este es un monstruo único, [T].
+832	¡¡E-este es el alienígena que vi antes!!
+833	...¿Tendrá que ver con aquel pilar de luz?...
+834	¿Hablará?^Eh... ¿cómo te llamas...?
+835	Creo que no habla...^Ni modo, lo reportaré a la IMa como monstruo nuevo.
+836	...Q-qué monstruo tan lindo.
+837	......Nunca había visto esto...
+838	Yo tampoco...^Bueno, de todos modos es obvio que es un monstruo nuevo. Lo registraré en la IMa.
+839	Sí...
+840	Ya me enteré.^Les permitiré revivir cuatro monstruos. Cuando encuentren una piedra disco, tráiganla aquí.
+841	Eh... Chaille.^Te traje esto.
+842	¡¡!!|¿¡De dónde sacaste esto!?
+843	M-me lo dio un alienígena...
+844	¿Un alienígena?... El del vehículo brillante...^entonces la leyenda es cierta.
+845	En este templo había una piedra con forma de pilar que, según dicen, entregó la gente del cielo en la antigüedad.
+846	Pero no sabíamos cómo usarla. Así que la dejamos ahí.
+847	Luego la destrozó un rayo, según oí.
+848	Solo queda esta imagen.
+849	Tienes razón. Es idéntica...
+850	¿Cómo se usará?...
+851	Oí que tiene que ver con la reproducción...^Eso dijo el alienígena...
+852	Entonces llevémosla al altar.
+853	Aquí está el altar...^¡Oh!
+854	¡Desapareció, [T]!
+855	¿Qué pasó?...^No veo nada distinto. Si pasa algo, les aviso.
+856	Muy bien, entonces.
+857	Eh... disculpe...
+858	Supe que ampliaron su establo.
+859	Sí, así es.
+860	Qué bien. Entonces pueden revivir monstruos grandes.
+861	¿¡De verdad!?
+862	Claro. Tráiganme la piedra disco.
+863	Eh, ya ampliaron su establo.
+864	Entonces ya hay monstruos grandes disponibles.
+865	Supe que agrandaron el establo.
+866	Entonces traigan aquí las piedras disco de monstruos grandes cuando las encuentren.
+868	¡Bienvenidos!^Debe de ser la primera vez que vienen aquí.
+869	Sí. Me llamo Colt.^Y...|él es|[T], entrenador.
+870	Yo me llamo Wyola. Mucho gusto.
+871	Mucho gusto, igualmente.
+872	Permítanme explicarles.^Aquí regalamos monstruos a los entrenadores.^Regalamos 3 monstruos: Mocchi, Zuum y un monstruo de temporada.
+873	Es...
+874	Y también les compramos monstruos.^El precio depende de su fuerza. Cuanto más fuerte el monstruo, más alto el precio.^Creo que eso es todo. ¿Quedó claro?
+875	Sí, gracias.
+876	¿Qué les gustaría hacer?
+877	Oh, [T].^Bienvenido.
+878	Bien.
+880	...debe de ser su primera visita.
+881	S-sí.
+882	Me llamo Dadge... Soy el encargado.^Si quieren combinar o congelar, este es el lugar.
+883	S-sí, señor...
+884	¿Y bien, qué van a querer?
+885	Eh...
+886	...¿sí? ¿En qué les ayudo?
+887	......esto no sirve.
+888	......|esto sirve como ingrediente secreto...
+889	Nada mal.
+890	¡Se ve lindo!
+891	Sí, es muy lindo.
+892	Sí, es muy hermoso.
+893	Se ve fuerte...
+894	Qué bueno que nació sin problemas.
+895	...da miedo.
+896	Enorme...
+897	Va a crecer más.
+898	Es un monstruo único.
+899	?
+900	Centaur... También es la primera vez que lo veo.
+901	Zilla, rey del océano... Antes era imposible criarlo, pero con las técnicas de hoy quizá ya no.
+902	El Bajarl de Binto.
+903	Sí, Binto me dio una vasija.
+904	Ya veo...
+905	Phoenix... Es un monstruo único.
+906	...¿Es el monstruo que apareció en Torles?
+907	Eso parece...^Genial, hay que decírselo a Rovest.
+908	Esto... se ve peligroso.
+909	Lo sé.^La máscara que usé la otra vez se pega a la cara.
+910	Una máscara maldita... Creo que debo investigar más sobre esto.
+911	Es una Undine.
+912	¿Undine?
+913	También la llaman diosa del agua.^Venía escrito en una tablilla que usamos.^Según la tablilla,^también se pueden criar otros monstruos relacionados con el agua.
+914	¿Usaste ese pegamento fuerte?
+915	Sí. Lo encontré en mi aventura...
+916	Interesante... Lo voy a estudiar.
+917	...bueno, cuídalo mucho.
+918	Es el monstruo que atacó nuestro Rancho.
+919	El que vimos en el volcán.
+920	Colt, ¿¡supiste lo del encuentro!?
+921	Maestro Pabs... ¿Por qué está tan emocionado?^No le hace bien a su salud.
+922	¡¡N-no digas tonterías!!^¡Por fin va a comenzar una batalla entre la IMa y la FIMBA!^¿¡Cómo no me voy a emocionar!?
+923	¿¡De verdad!?^La FIMBA es la asociación de monstruos del continente vecino, ¿no?
+924	Sí. Por fin está confirmado.^Cada cuatro años elegiremos representantes de cinco grados distintos. Es una batalla de cinco contra cinco.
+925	Representante... Representante......^...supongo que no podemos ser nosotros.
+926	No. Si ganan el torneo Eliminatorio de fin de este mes, pueden serlo.^Colt y [T], ¿por qué no entran al torneo?
+927	Sí, me encantaría.^¿No estás de acuerdo, [T]?
+928	Bien. Espero verlos ahí.^El combate será a fin de este mes. Buena suerte<1>
+929	Es genial ser representante.^¡Tenemos que serlo!
+930	[T], la próxima semana es la Eliminatoria de Grado <1>.^¡Podemos ser representantes para pelear contra la FIMBA!^¡Entremos!
+931	¡Llegó el momento! ¡Por fin estamos aquí!^El primer encuentro de dos continentes del mundo está por comenzar.^¡IMa contra FIMBA! ¡Aquí se reúnen monstruos elegidos con cuidado!
+932	¡Aquí estamos otra vez! ¡Un gran torneo! ¡IMa contra FIMBA!^¡Estos monstruos tremendos empezarán una pelea muy reñida!
+933	[T], este es el primer encuentro.^Por favor, da una buena pelea por el honor de la IMa.
+934	Cuento contigo.
+935	...Ay, estoy nerviosa.^
+936	¡Estoy muuuy nerviosa!^
+937	¿Qué clase de monstruo irán a inscribir?^
+938	¡Espera, [T]!^Ella es...
+939	¿Usted es la señorita Holly...?

@@ -1,0 +1,119 @@
+1390	¿Eh? ¿Oyes algo?
+1391	¡¡¡!!!
+1392	¿Q-qué rayos es esto?
+1393	¡Oh! Esto debe de ser...
+1394	Maestro Pabs, ¿y esto qué es?
+1395	¡¡<1>Wracky<2>!!^Es el monstruo que usaban los humanos antes de que se fundara la IMa...^Antes de que hubiera reglas para las batallas de monstruos.
+1396	¿Por qué desapareció?
+1397	Solo sé que era un monstruo muy peligroso.^También dicen que traía mala suerte. Pero es solo un rumor.
+1398	Mmm. Este monstruo no me da buena espina.^[T], ¿por qué no le pedimos a la IMa que se lo quede?
+1399	Un momento.^Hay un dicho: "Cuanto más cuesta criarlo, más cuesta olvidarlo".^A quien sabe criar bien a un monstruo problemático se le llama entrenador hecho y derecho.^¿No crees, [T]?
+1400	Mmm.
+1401	¿Por qué no tratas de criarlo, [T]?^¿Sí, Colt?^Yo ya me voy.
+1402	Ah, espere...
+1403	Supongo que no hay remedio.^Vamos a criar a este tipo.
+1404	A ver, tu nombre será...^¿Qué tal|<1>Charles<2>?
+1405	Silencio. ¡Ese va a ser tu nombre!^¡Vamos a enseñarle mucha disciplina, [T]!
+1406	¿Eh? Algo viene hacia nosotros desde el establo.
+1408	¡Ah! Se encerró en un capullo.
+1409	[M] va a renacer pronto.^¿En qué clase de monstruo se estará transformando? Estoy muy emocionada.
+1410	¡Empezó a moverse!^Ya casi va a salir.
+1411	Ya casi. ¡Aguanta, [M]!
+1412	¡Ya está saliendo!
+1413	Uf......
+1414	En fin, renació con éxito.^Ahora tenemos que criarlo bien.
+1415	¿Q-qué es esto?^¡Nunca había visto este tipo de monstruo!
+1416	¡¡Voy por el maestro Pabs ahora mismo!!
+1417	Maestro, ¿sabe cómo se llama este monstruo?
+1419	¡Ah, es un Beaclon!
+1420	Conseguir un Beaclon es como ganarse un premio.^Hagamos lo posible por criarlo, [T].
+1421	¡¡Estamos en la Legend Cup!!^Aquí, los monstruos legendarios de la IMa y de la FIMBA^¡van a pelear contra el monstruo campeón de los 4 Grandes!
+1422	¡¡Estamos otra vez en la Legend Cup!!^¡¡El monstruo más fuerte de este año va a retar a los monstruos legendarios!!
+1423	A nuestros viejos ojos, a estos nuevos maestros entrenadores parece faltarles disciplina y ética de trabajo.
+1424	Además, hay un viejo dicho: "La forma en que se cría a un monstruo refleja el talento del entrenador".
+1425	Otra vez... Cuando el maestro Pabs empieza a hablar, no acaba nunca.
+1426	Quiero que esos maestros entrenadores ganen los 4 Grandes y este torneo.^Y luego, espero que entren al Salón de la Fama...
+1427	Quiero que su meta sea criar monstruos así de fuertes.^Por eso empezamos este torneo.^Este año cada uno peleará contra mi monstruo. Les deseo buena suerte a todos.
+1428	Qué discurso tan largo.^En fin, peleemos con todo.
+1429	Desde que empezamos este torneo con la cooperación de la FIMBA,^siento que cada entrenador le pone más corazón a su trabajo^para entrar al Salón de la Fama.
+1430	Por favor, maestro. Todos se están cansando de su discurso.
+1431	Dicen que "ninguna cima se alcanza sin dar el primer paso".^Me alegra mucho que hayamos empezado este torneo.^Les deseo a todos que sigan prosperando.
+1432	Olvídate del discurso del maestro.
+1433	Bueno, hola a todos.^Soy Holly, entrenadora de la FIMBA.
+1434	¡Ah, es Holly!
+1435	Mi mentora, Tesca, y el maestro Pabs^están de acuerdo sobre la falta de disciplina de los maestros entrenadores.^Por eso también decidimos mandar a nuestro monstruo a este torneo.
+1436	Vengo en representación de Tesca, y hoy traje a nuestro monstruo, "Poritoka".
+1437	A todos los participantes:^por favor, llénense de ánimo y den lo mejor para entrar al Salón de la Fama.^Eso es todo.
+1438	Poritoka. Ese monstruo me molesta porque es muy fuerte.^
+1439	Bien hecho, [T] y Colt.
+1440	Maestro.
+1441	[M] sí que es un monstruo fuerte.^De verdad hicieron un gran trabajo.
+1442	Me halaga.
+1443	No olviden mantener el espíritu y seguir trabajando bien.
+1444	¡Lo logramos, [T]!^Visitemos luego el Salón de la Fama.
+1445	¡Excelente trabajo, Colt y [T]!
+1446	Gracias, Holly.
+1447	Tengo que tratar de hacerlo tan bien como ustedes.
+1449	Sí. ¿Quién es?
+1450	Hola, Colt. Gracias por lo del otro día. A ti también, [T].^Gracias por su trabajo en el encuentro.
+1451	De nada. ¿Qué lo trae hoy por aquí?
+1452	Bueno, el otro día tuvimos una reunión con la FIMBA^y aceptaron dejarnos aprender las técnicas para criar cuatro de sus monstruos.
+1453	¿De verdad?
+1454	Aunque solo pueden aprenderlas los entrenadores que participaron en el encuentro.^Oye, [T], voy a arreglarlo para que puedas criar esos cuatro monstruos.
+1455	Worm.
+1456	Henger.
+1457	Gali.
+1458	Mew.
+1459	Cuando encuentren esos monstruos, hagan lo posible por criarlos.^Ya me voy.
+1460	Bueno, [T]. ¿Cómo se verán esos monstruos?^Tengo muchas ganas de averiguarlo.^Vamos al Templo a buscarlos.
+1461	Hola, Colt. ¿Cómo estás?
+1462	Bastante bien, gracias.
+1463	Oye, [T], te traje algo.
+1464	¿Eh? ¿Torneo por Invitación?^¿Qué es esto?
+1465	En mi última reunión con la FIMBA,^por fin aceptaron dejarnos aprender las técnicas para criar uno de sus monstruos.
+1466	Ya veo. ¿Cómo se llama el monstruo del que podemos aprender?
+1467	Solo le dirán al ganador del torneo qué monstruo se liberará.^Por como suena, supongo que debe de ser un monstruo muy valioso.
+1468	¿Qué clase de monstruo será? Tengo mucha curiosidad.
+1469	Bueno, si quieren participar, vayan al lugar de reunión en la fecha indicada.^De ahora en adelante, con esta invitación pueden participar en el torneo cuando quieran.^Bueno, ya me voy.
+1470	...¿Qué clase de monstruo liberarán? Tengo curiosidad.^Piensa si vas a participar o no en el Torneo por Invitación.
+1471	Hola, Colt y [T].^¿Cómo les va?
+1472	Estamos bien. Gracias.
+1473	Voy a ir directo al grano. Además, esto es para ustedes.
+1474	¿Eh? ¿Torneo por Invitación?^¿Qué es?
+1475	Quizá oyeron el rumor de que atrapamos a los ladrones que saquearon las ruinas históricas.^Les confiscamos muchas espadas antiguas.
+1476	Ajá.
+1477	Entonces decidimos hacer un torneo y dar esas espadas como premio.^Solo vamos a invitar a entrenadores excelentes.
+1478	Quiere decir que nosotros...
+1479	Así es. Ustedes son dos de ellos.^Con esta invitación pueden participar en este torneo cuando quieran.^El premio es muy valioso.^Bueno, ya me voy.
+1480	Nos llamó entrenadores excelentes. Me halaga.^Participemos cuando [M] esté en su mejor forma.
+1482	Hola, ¿en qué les ayudo? Es su primera visita, ¿verdad?
+1483	Siempre nos faltan trabajadores y contratamos gente todo el tiempo.^Así que pueden venir cuando necesiten trabajo.
+1484	Hola, ¿en qué les ayudo?
+1486	[T], Colt, ¿están listos?
+1487	Un momento, maestro.
+1488	¿Ya estás listo, [T]?
+1489	Al entrenador [T]. La IMa lo honra por su gran logro de ganar los 4 Grandes,^y le otorga el rango de entrenador "Maestro".
+1490	Felicidades, [T] y Coltia.^Han trabajado muy duro desde que llegaron aquí.
+1491	Gran trabajo, [T].^Tú también, Colt.
+1492	Maestro Pabs...... Gracias por todo.
+1493	No hay de qué. Se ganaron este rango de "Maestro" con su esfuerzo.^Pero recuerden, la profesión de entrenador es muy profunda,^pues dicen que "llegar a Maestro es apenas el amanecer de la profesión de entrenador".
+1494	Sigan trabajando así.
+1495	Ha pasado un tiempo que se siente largo y también corto desde que nos conocimos aquí.^Lo hemos hecho bien, ¿verdad?^Muchas gracias por todo el tiempo que hemos pasado juntos, [T].^Trabajamos bien juntos, así que sigamos siendo un equipo.
+1496	¡¡Regresemos a nuestro Rancho!!
+1498	Sobre esta lanza que [M] recogió en algún lado,^estoy pensando en enseñársela al Dr. Talico.^Llegará en cualquier momento.
+1499	Mmm... Siento que alguien nos está observando.^Quizá solo es mi imaginación.
+1500	¿Qué les pasa, Joy, [M]?
+1501	¿Qué pasa?
+1502	¿Qué rayos es eso?
+1503	¿Qué pasa? Te ves muy enojado.
+1504	Ah, Dr. Talico. Venga a escuchar nuestra historia.
+1505	Cabeza como de ave y dos brazos... y la parte de abajo como de caballo...^...Me cuesta creerlo, pero suena al monstruo Centaur.
+1506	¿Centaur?^Creo que leí sobre él en un viejo libro de texto de la escuela.
+1507	Hace mucho, mucho tiempo, este grupo de monstruos se criaba en este continente.^Un día todos escaparon al mismo tiempo y no se les ha vuelto a ver.
+1508	¡Oh, los monstruos de la Gran Fuga!^Son los Centaur...
+1509	Dicen que los monstruos Centaur siempre llevaban una lanza.^Quizá ese monstruo Centaur vino a recuperar esta lanza.
+1510	Oiga, maestro,^¿tendrá esta lanza algo que ver con la reproducción del Centaur?
+1511	No estoy seguro, pero no es imposible.^¿Por qué no van a ver a Dadge?^Al menos él puede decirles si esta lanza sirve o no al combinar monstruos.
+1512	Bien, entonces eso haremos.
+1513	Vaya, no sabía que el monstruo Centaur existía en el desierto de Mandy.^¡Voy a regresar y empezar a investigarlo!
+1514	[T], quizá podamos conseguir el monstruo que apareció hace un rato.^Tenemos que ir al Lab. en unos días.

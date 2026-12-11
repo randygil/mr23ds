@@ -1,0 +1,237 @@
+230	Vine a entregar esto.
+231	Estimado [M] y entrenador...
+232	[T], ¡ya llegó!
+233	¡Tenemos que ganarle a [M] un lugar en el Salón de la Fama!
+234	Por suerte ganamos en el torneo de rango más alto. Por eso podemos empezar desde el segundo rango.^Pero para ser maestro todavía nos faltan 8 rangos...^¡Vamos a lograrlo!
+235	Entonces voy a tirar esto...
+236	Tenemos que renunciar...
+237	Une este objeto con el pegamento fuerte para hacer un ingrediente secreto,^o solo pégalo normal y dáselo a [M].^¿Quieres usar el pegamento fuerte para hacer un ingrediente secreto<1>?
+238	Bien.^Entonces hagamos un ingrediente secreto.
+239	Bien.^Entonces hagamos un objeto para [M].
+240	[T], ¿qué quieres hacer esta vez?
+241	Oh, es una 'Lata de Juguetes'.
+242	...[T],^de ahora en adelante viene una etapa crítica para [M].^Vamos a cuidarlo con mucha atención.
+243	...[T],^de ahora en adelante la fuerza de [M] dependerá de cómo lo criemos.^¡Aquí es donde hay que usar nuestra habilidad de entrenamiento!
+244	Mmm...^[M] no se ve muy bien estos días.^Quizá deberíamos pensar en retirarlo...
+245	...[M] se ve muy agotado.^Quizá deberíamos pensar en retirarlo...
+246	[T], [M] ya hizo suficiente.^Deberíamos dejar que se retire.
+247	[M] ya no puede más.^Más vale retirarlo pronto o nos meteremos en un problema serio.^Más vale tarde que nunca.
+248	[M] está muy estresado.^Tenemos que cuidarlo...
+249	[M] depende demasiado de nosotros. Creo que lo malcriamos.
+250	Quizá fuimos un poco estrictos de más con [M] últimamente...
+251	¡[M] está enfermo!
+252	Bienvenidos...|¡Hola, Colt!
+253	Hola.
+254	Cuánto tiempo sin verte...^Por cierto, supe que pasaste el examen de asistente de entrenador. Felicidades.
+255	Sí. ¿Quién te lo dijo?
+256	El maestro Pabs. Estaba muy emocionado.^¿Y dónde estás trabajando?
+257	En el rancho de [T].
+258	Ah, ya veo...^¿[T] es... alguien nuevo en esto?^Nunca había oído ese nombre.
+259	S-sí.^Pero Pabs me dijo que es mejor para mí trabajar con alguien nuevo.^Lo consultó con la asociación.
+260	Ya veo... Eso dijo Pabs...^Bueno, [T], cuida bien a Colt.^Es muy buena chica y muy trabajadora.^Y...
+261	...y visita mi tienda. Eso querías decir, ¿verdad, tía?
+262	Así es.^Pasen cuando quieran.
+263	¡Oye, parece que te va bien!
+264	Ja, ja, ja.
+265	Y aun así no te has aparecido por mi tienda.^Pensé que me habías olvidado.
+266	Perdón.^Ah, tía. Te presento a mi superior, [T].
+267	Hola, [T]. Ya me hablaron de ti.^Por favor, cuida bien a Colt.
+268	Y también tu tienda, ¿verdad?
+269	Claro.^Vengan a visitar mi tienda.
+270	¡Oye!^¡Te volviste famosa!
+271	¿Supongo que es [T]?
+272	Sí. [T], ella es la tía Verde.^Me cuidó mucho durante mi entrenamiento.
+273	Ay, por Dios.^Pero Colt, querida. Pensé que me habías olvidado.^Me alegra que vinieras.
+274	Cómo te voy a olvidar.^Vendré más seguido.
+275	Por supuesto.^Tienes que hacerte más famosa y volverte clienta fija.^[T], acuérdate de mi tienda.
+276	Bienvenidos.
+277	Bueno.
+278	¿Qué van a hacer?
+279	Felicidades. Ya supe la noticia.
+280	[T] alcanzó el primer rango.
+281	Sí.
+282	Hay que celebrar.^Les haré una rebaja... lleven lo que quieran.
+283	Supe que [T] alcanzó el segundo rango.
+284	Ja, ja.
+285	Ustedes dos trabajan duro juntos... ¡Sigan así!
+286	Supe que [T] subió al tercer rango.
+287	Supe que [T] alcanzó el cuarto rango.
+288	Supe que alcanzaron el quinto rango.^Ya tengo que hablarles de usted.
+289	Ya basta, tía.
+290	Bueno, ¡sigan así los dos!
+291	Supe que alcanzaron el sexto rango.^Parece que trabajan muy duro.^Muy bien, entonces hoy les haré un gran descuento.
+292	¿¡De verdad, tía!?
+293	¿Ya están en el séptimo rango?^Sigan así los dos.
+294	Lo difícil apenas empieza. Aguanten, muchachos.
+295	Colt y [T]. Ya son todos unos profesionales.^Me da mucho gusto.
+296	Sigan juntos y adelante.
+297	Ya están en el noveno rango. Solo un paso más para ser maestros.^Pero no se les suba a la cabeza.^Por cierto, les haré una rebaja por adelantado.
+298	Esta semana les haré un descuento.
+299	Tía, ¿tienes rebajas?
+300	Sí, Colt. Les haré un gran descuento. Así que lleven lo que quieran.
+301	Ah, ya me acordé.
+302	Bien, entonces.
+303	Tenemos rebajas. Lleven todo lo que necesiten.
+304	Ah, por cierto. Empezamos a vender este objeto.^Miren.
+305	¿Qué les parece?^Si les gusta, lleven algunos.
+306	Colt y [T].^Lo han hecho muy bien.
+307	Tía...^Muchas gracias por tu apoyo.
+308	Ay, ya basta, Colt. Me hace muy feliz que seas maestra.^Imagínate... dos de mis mejores clientes son maestros.^Sigan así y sean excelentes entrenadores.
+309	¡Sí!
+310	De verdad.
+311	Sí.
+312	Hola.
+314	Colt,^mira esto.
+315	¿Qué es esto?^¿Qué clase de semilla es?
+316	No sé.^Un mayorista suele traer objetos nuevos. Dijo que la consiguió en la región de Parepare.^¿De qué será la semilla?
+317	Nunca había visto esto.^Ni siquiera viene en el libro de texto...
+318	...Te la regalo.^Porque [T] y Colt son mis clientes fieles.
+319	Gracias, tía.
+320	Oye, supe que al maestro Pabs se le quedó pegada una máscara en la cara.
+321	Ah, sí.^¡Es un caso perdido!
+322	De verdad...^Siempre se mete en problemas.^Mejor me callo. No quiero hacerlo enojar.
+323	Entonces voy a tirar esto...
+324	Bueno... supongo que tenemos que renunciar...
+325	¿Supieron lo del robo?
+326	¿Qué cosa?
+327	Supe que un tipo encontró unas espadas en la región de Parepare.^Trató de venderlas a la FIMBA y lo atraparon.
+328	Espadas en Parepare...^Ah, deben de ser las espadas de la vaina.
+329	...la espada se vendía^en 15,000,000G.
+330	¡¡¡15,000,000G!!!...
+331	Bueno, eran varias espadas...^Pero... debería cerrar esta tienda y ponerme a vender espadas...
+332	No digas eso, tía...
+333	...Ya sé...
+335	[T],^¡hoy es el cumpleaños de [M]!
+336	¿Canto algo?^Mi, mi, miii. ¡Lista!
+337	¡Voy a cantar esa canción otra vez!
+338	Oye, [T], este año tienes que cantar conmigo.^¡Aquí vamos!
+339	¿Listos? Vamos a cantar juntos otra vez. ¡Aquí vamos!
+340	¿Qué tal mi canción? Nada mal, ¿eh?^Seguro que a [M] también le gustó.
+341	Uf. ¿Te gustó, [M]?
+342	No estuvo mal.^Seguro que a [M] le gustó.
+343	¿Ya está contento [M]?
+344	Qué bien. [M] parece contento.
+345	[M] se ve contento.
+346	¡Ay, vamos!
+347	¿Por qué no eres más tierno?...
+348	Vamos, [M]. Anímate un poco.
+349	Ahora... ¿Te doy un regalo?
+350	Ni modo.^Supongo que te pondrás contento cuando te dé un regalo.
+351	Toma, llévale esto a nuestro monstruo, Joy.
+352	Sigue así, [M].
+353	Ahora sí estás contento. Qué monstruo eres, [M].^Bueno, sigue así.
+354	Ya tienes 6 años...
+355	Te ves muy bien para ser un monstruo de siete años, [M].
+356	Todavía andas saltando, [M].
+357	Me hace muy feliz que hayas vivido tanto, [M].
+358	Es raro que un monstruo viva tanto.^Que vivas mucho, [M].
+359	No se ve bien estos días...^Supongo que hay que pensar en su retiro...
+360	Ya está viejo...^Hay que pensar en su retiro...
+362	[T].
+363	Es sobre nuestra casa...
+364	Es sobre el establo de [M]...
+365	Ya sabes que dicen: "El poder de la casa es el poder del entrenador".^Nuestra casa ya nos queda chica.^Tenemos dinero.
+366	¿Sabes que dicen: "La casa es la cara del entrenador"?^Necesitamos una casa bonita para sentirnos mejor.
+367	¿Sabes que dicen: "La casa es un pilar de la crianza"?^Lo aprendí hace mucho.^Quiere decir que la casa es importante para formar a quienes viven en ella. Tiene sentido, ¿no?
+368	"Un buen monstruo vive en una buena casa".^Oí que la casa refleja lo que el entrenador siente por su monstruo.
+369	Mi instructor me enseñó: "Antes el establo que el pan".^Si el establo está limpio, [M] puede vivir cómodo.^Además, no podemos entrenar un monstruo grande con el establo pequeño que tenemos.
+370	"El hombre hace la casa y el establo hace al monstruo".^El establo que tenemos no está mal. Pero sería mejor renovarlo.^Así podremos entrenar también otros tipos de monstruos.^Costará mucho, pero vale la pena.
+371	Entonces...
+372	Renovar la casa cuesta 5,000G. ¿Qué quieres hacer<1>?
+373	Renovar la casa cuesta 8,000G. ¿Llamo al carpintero<1>?
+374	Reconstruir la casa cuesta 12,000G. ¿Qué quieres hacer<1>?
+375	Reconstruir la casa cuesta 20,000G. ¿Qué opinas<1>?
+376	Reconstruir el establo cuesta 15,000G. ¿Quieres hacerlo<1>?
+377	Reconstruir el establo cuesta 30,000G.^Sé que andamos justos, pero ¿qué opinas<1>?
+378	¡Entonces le aviso al carpintero!
+379	¡Entonces voy con Binto!
+380	¡Bien, [T]! ¡Eres un gran entrenador!^Yo me encargo de arreglar todo.
+381	¡Sí, si reconstruyes el establo, [M] se pondrá feliz!^¡Le diré a Binto que se encargue!
+382	¡Genial! Voy a llamar a Binto.^¡Le pediré que construya el establo más imponente del mundo!
+383	Buenooo...^Sí, cuesta mucho. ¿Será para la próxima?
+384	Ya te lo había dicho...^Si pensamos en todos los objetos que conseguimos, es mejor reconstruir ahora.
+385	Si el establo nuevo le quita estrés y cansancio a [M],^entonces vale la pena gastar tanto dinero.
+386	[T], él es Binto, el carpintero.^Es el carpintero número uno de por aquí.
+387	Ya, Colt.^Aunque nuestro lema es "rápido, barato y bien hecho".^No los voy a decepcionar.
+388	Tengo muchas ganas de ver su trabajo, señor Binto.
+389	Ah, pero no podemos concentrarnos si hay extraños en la obra.^Tengo que pedirles que se vayan a otro lado mientras trabajamos.^Cuando terminemos, yo voy por ustedes.
+390	Entendido.^Ya pedí quedarnos en casa de Pabs.^Así que no se preocupe.
+391	Claro, déjenmelo a mí.
+392	Reconstruir la casa. Se ve que les va bien.
+393	No tanto.^En fin, lo dejo en sus manos.
+394	Ya entendí lo que quieren, déjenoslo a nosotros.
+395	Claro. Lo dejo en sus manos.^[T], vamos a casa de Pabs.
+396	Les va bastante bien. Pronto van a ser gente importante, ¿no?
+397	Sí, ya veremos.^Por cierto, tengo una pregunta, señor Binto.
+398	¡Uy, de eso no hablemos!^Solo déjennos solos.
+399	Está bien.^Vámonos, [T].
+400	Es un pedido algo complicado.^Pero no hay nada que Carpintería Binto no pueda hacer.^¡Déjenoslo a nosotros!
+401	Sí. Lo dejamos en sus manos.^Pero, por favor, ¿no podemos ver un poquito de su trabajo?
+402	Se los sigo diciendo. No se puede.^No puedo dejar que vean mi lugar de trabajo.
+403	Pero tengo mucha curiosidad.^Por favor. ¿Solo un vistazo?
+404	......|¡No, no, no! Ya, váyanse. ¡Fuera, fuera!
+405	Ay, qué aburrido.
+406	Esto es genial. Tengo que hacer un muy buen trabajo.^Ahorraste mucho para esto, ¿verdad, Colt?
+407	Más o menos...^Bueno, ¡nos vemos!
+408	O-oye. Nos vemos...^¿Eso es todo?
+409	¿Qué tal?^Quedó muy bien, ¿eh?
+410	¡¡Qué!! ¿¡Ya terminó!?
+411	Se los dije, nuestro lema es "rápido, barato y bien hecho".^Me llevo el dinero. Llámennos cuando quieran.
+412	...^No sé qué decir... Es una buena casa. Supongo que con eso queda todo, ¿eh?...
+413	¿Qué tal?
+414	¡Perfecto!^Pero... ¿Cómo puede terminar el trabajo tan rápido?
+415	Es un secreto de la empresa. No importa.^Ahora me llevo mi pago.
+416	...^¿Qué hará para ser tan rápido?
+417	Miren esto. Grande, ¿no?^Con una casa tan buena, seguro van a entrenar monstruos de calidad.
+418	Mmm... Usted debe de ser algo especial... ¡para terminar el trabajo tan rápido!
+419	Vamos. Te preocupas demasiado por pequeñeces.^Vas a envejecer antes de tiempo si sigues así.^Bueno, gracias por el trabajo.
+420	Pero sí me intriga su trabajo...^[T], ¡la próxima vez voy a descubrir qué pasa!
+421	...^Silencio, [T].
+422	¡Qué...!^¿¡Qué clase de monstruo es ese!?
+423	¡Miren eso! ¡Es la casa hecha a mano por el señor Binto!^¡Le gana a la casa de cualquier entrenador famoso!
+424	¡Tiene razón, Binto!^¡Es genial!
+425	Sí, la diferencia es la habilidad, Colt. ¡Todo es cuestión de mi habilidad!
+426	Habilidad... ¿y la vasija, supongo?
+427	¿Eh?...^¿Q-qué quieres decir con vasija?
+428	Joy, ¡tráeme esa vasija!
+429	¡Ay, no!
+430	Lo vi trabajando.^El monstruo de esta vasija lo estaba ayudando.^Así que este es el 'secreto de la empresa de Binto'.
+431	...Ay, no. Lo vieron. Bueno, sí.^Así es. Mi papá consiguió esta vasija en algún lado. Y se volvió el tesoro de la familia.^Señorita Colt, por favor, que esto quede entre nosotros. Se lo ruego.
+432	Ya sé, Binto.^Solo tenía curiosidad...
+433	Gracias...^Entonces, ¿aceptan esto?
+434	¿De verdad, Binto?
+435	Claro.^Enséñale esto a Dadge en el Lab. No digas nada. Solo enséñaselo.^Él lo usará para combinar.
+436	La vasija es para combinar.^Ya veo, gracias.
+437	Y no olviden nuestro secreto.
+438	Claro.
+439	Es un secreto. No hagan caso.^Miren este establo nuevo.^Con un espacio tan grande pueden criar un monstruo bien grande.
+440	Ah, sí...
+441	Aquí está, échenle un vistazo.^Me llevo mi pago.
+442	[T], tuvimos suerte.^No olvidemos ir al Lab. la próxima vez.
+443	Mejor voy a tirar esto.
+444	No puedo renunciar a esto.
+445	Perfecto. Lo hizo otra vez, Binto.
+446	Gracias.^Bueno, en calidad, estoy seguro de que nadie nos gana.^Ahora me llevo el pago.
+447	[T],^la próxima vez que veamos a Binto, tenemos que descubrir su secreto.^Así que hoy no le preguntes por el secreto.^Le haremos creer que ya nos rendimos.
+448	...[T],^¡la próxima vez descubriremos su secreto!
+449	Eh... Queremos mandar a nuestro monstruo a una expedición...
+450	...Ah, tienen que llenar ese papel para la expedición.^Escriban el nombre... y el nombre del entrenador.
+451	S-sí... Eh... Es la primera vez que venimos...^y no conozco nada de esto...
+452	¿No saben nada de esto?^Qué les enseñan hoy en día.
+453	...^no es muy amable, ¿verdad?
+454	A ver... eh... [T] y Colt...^La expedición dura un mes. En ese tiempo no pueden tener contacto con el monstruo.^Eligen un lugar entre cinco sitios distintos. Cuesta <1>2,000G<2>.
+455	Ah, pero algunos lugares no son para monstruos de rango bajo.^Además, por aquí aparece de vez en cuando un monstruo salvaje.
+456	¿Un monstruo salvaje?
+457	Sí. Es un monstruo que ataca a los monstruos durante la expedición.^Si su monstruo gana, reciben el premio en dinero.^Claro que también puede pasar que maten a su monstruo.^¿Quedó claro?
+458	Sí. Ya entendí.
+459	Hola...
+460	Sí... ¡Oh, [T] y la señorita Colt!^¡Bienvenidos!^Siempre veo las batallas de su [M].
+461	G-gracias.^Quiero mandar a [M] a una expedición.
+462	Ah, ¿nunca habían venido?^Permítanme explicarles.
+463	Primero eligen el lugar entre cinco sitios distintos.^Luego se le deja libre en ese lugar durante un mes.^Normalmente cobramos <1>2,000G<2>.
+464	Casi olvido decirles que algunos lugares están restringidos a monstruos de cierto rango.^Y de vez en cuando aparece un monstruo salvaje y...
+465	¿¡Un monstruo salvaje!?
+466	Sí. A veces aparece y lastima a un monstruo durante la expedición.^Ah, pero no creo que lastime al suyo.^Si su monstruo lo ahuyenta, les pagamos el premio en dinero.^Así funciona este lugar. Espero que lo entiendan.
+467	S-sí. Gracias por la explicación tan detallada...
+468	Cuando quieran, para [T] y la señorita Colt, siempre.
+469	Ah, sí. Este mes tenemos descuento. La cuota total es de <1>1,000G<2>.^¿Por qué no se apuntan al programa?

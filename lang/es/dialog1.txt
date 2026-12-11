@@ -1,0 +1,213 @@
+0	<1>Vamos al Pueblo, ¿verdad<2>?
+1	<1>[T],|<2>esta semana es el torneo oficial<3>.^<2>¿Por qué no <4>lo intentas<5>?
+2	<1>¿Qué comida quieres darle este mes<2>?
+3	<1>No tienes suficiente dinero<2>.
+4	<1>¿Quieres darle esto<2><3>?
+5	<1>[M] está muy bien<2>.
+6	<1>[M] está bien<2>.
+7	<1>[M] parece estar bien<2>.
+8	<1>[M] parece cansado<2>.
+9	<1>[M] parece bastante cansado<2>.^<1>Dale un descanso<2>.
+10	<1>Oh<2>......^<1>[M] parece muy cansado<2>.
+11	<1>Le exiges demasiado<2>...^<1>[M] se va a desmayar<2>.
+12	<1>[M] parece tener un poco de estrés<2>.
+13	<1>[M] parece tener algo de estrés<2>.
+14	<1>[M] parece tener mucho estrés<2>.
+15	<1>[M] no aprendió ninguna técnica, <2>pero su expedición fue todo un éxito<3>.^<4>¿Lo felicitas<5>?<6>
+16	<1>[M] venció <2>a un monstruo salvaje<3>.^<2>¡Es maravilloso<3>! <4>No aprendió ninguna técnica, <5>pero su expedición fue todo un éxito<6>.^<2>¿Lo felicitas<3>?<7>
+17	<1>[M] fue vencido por un monstruo salvaje<2>...^<3>No aprendió ninguna técnica<4>, <5>pero su expedición fue todo un éxito<6>.^<5>¿Lo felicitas<6>?<7>
+18	<1>Estás a punto de quedarte sin dinero<2>.^<3>Compite para ganar algo<4>.
+19	<1>¡Ay, no! Te quedaste sin dinero<2>.|<3>(¡Fin del juego!)
+20	<1>¿Quieres que [M] entre al Salón de la Fama<2>?<3>
+21	<1>(Registrando al monstruo en el Salón de la Fama.)
+22	<1>(El Salón de la Fama está lleno.)^<1>(¿Quieres borrar monstruos ya registrados?)<2>
+23	<1>(¿Seguro que quieres borrar este monstruo?)<2>
+24	<1>[T],|acaban de llamar de la IMa y dijeron que<2>...^<3>¡[M] fue aceptado oficialmente en el Salón de la Fama<4>!
+25	<1>¿Seguro que renuncias a que [M] entre al Salón de la Fama<2>?<3>
+26	<1>|(Cambiando...)
+27	<1>|(Cambio completado.)
+28	<1>Oh<2><2><2> no<3>...^<1>[M] está<3>.<2>.<2>.<2>.<2>.<2>.^<1>[M] está m<2>u<2>e<2><3>.<2>.<2>.^<4>m<2>u<2>e<2>r<2>t<2>o<5><2>.<2>.<2>.<2>.<2>.
+29	<1>Parece que <2>no esperaba <3>tus elogios<4>.
+30	<1>[M] se está<2>|<3><1>rebelando contra nosotros<2>.
+31	<1>[M] parece<2>|<3><1>enojado con nosotros<2>.
+32	<1>[M] parece<2> <3><4>triste<5>.
+33	<1>[M] está<2>|<3><1>llorando<2>.
+34	<1>[M] se está<2>|<3><4>riendo<5>.
+35	"Lif." aumentó <1><2><3>.
+36	"Lif." disminuyó <1><2><3>.
+37	"Pow." aumentó <1><2><3>.
+38	"Pow." disminuyó <1><2><3>.
+39	"Def." aumentó <1><2><3>.
+40	"Def." disminuyó <1><2><3>.
+41	"Ski." aumentó <1><2><3>.
+42	"Ski." disminuyó <1><2><3>.
+43	"Spd." aumentó <1><2><3>.
+44	"Spd." disminuyó <1><2><3>.
+45	"Int." aumentó <1><2><3>.
+46	"Int." disminuyó <1><2><3>.
+47	"Pow." aumentó <1><2><3>.|"Lif." aumentó <1><4><3>.|"Spd." disminuyó <5><6><3>.
+48	"Int." aumentó <1><2><3>.|"Ski." aumentó <1><4><3>.|"Def." disminuyó <5><6><3>.
+49	"Spd." aumentó <1><2><3>.|"Int." aumentó <1><4><3>.|"Pow." disminuyó <5><6><3>.
+50	"Def." aumentó <1><2><3>.|"Lif." aumentó <1><4><3>.|"Int." disminuyó <5><6><3>.
+51	El nivel de "Lif."|subió.
+52	El nivel de "Lif."|bajó.
+53	El nivel de "Pow."|subió.
+54	El nivel de "Pow."|bajó.
+55	El nivel de "Def."|subió.
+56	El nivel de "Def."|bajó.
+57	El nivel de "Ski."|subió.
+58	El nivel de "Ski."|bajó.
+59	El nivel de "Spd."|subió.
+60	El nivel de "Spd."|bajó.
+61	El nivel de "Int."|subió.
+62	El nivel de "Int."|bajó.
+63	El grado de tu monstruo|subió.
+64	Tu rango de entrenador|subió.
+65	<1>[M] parece <2>cansado<3>.^<1>¿Quieres darle un descanso<4>?<5>
+66	<1>Entonces, empecemos este ejercicio, ¿sí<2>?<3>
+67	<1>[M] no terminó su ejercicio<2>.^<3>¿Lo<4> <5>regañas<6>?<7>
+68	<1>¡[M] se escapó del ejercicio<2>!^<3>¿Lo<4> <5>regañas<6>?<7>
+69	<1>Ah<2>, <1>eso<2> es...
+70	<1>[M] aprendió <2>una técnica nueva<3>.^<4>Parece bastante útil<5>.^<2>¿Lo felicitas<3>?<6>
+71	<1>¡[M] venció <2>a un monstruo salvaje<3>!^<2>¡Es maravilloso<3>! <4>Y <2>además aprendió una técnica nueva<3>.^<5>Parece bastante útil<6>.^<2>¿Lo felicitas<3>?<7>
+72	<1>[M] fue vencido <2>por un <1>monstruo salvaje<2>...^<3>Pero aprendió una técnica nueva<4>.^<5>Parece bastante útil<6>.^<3>¿Lo felicitas<4>?<7>
+73	<1>[M]<2> no <1>aprendió ninguna técnica<2>.|<1>¿Lo regañas<2>?<3>
+74	<1>Apúrate y elige en el mapa un lugar para la expedición<2>.
+75	<1>¿Quieres mandar a tu monstruo a esta expedición<2>?<3>
+76	<1>Cuesta 2000G. ¿Puedes pagar tanto dinero<2>?<3>
+77	<1>¡Oye, no te alcanza el dinero<2>!
+78	<1>La expedición termina en cuatro semanas. Y no hagas ninguna tontería<2>.
+79	<1>Tu monstruo ya dominó este lugar. ¿Aun así quieres elegirlo<2>?<3>
+80	<1>Por favor, elige en el mapa un lugar para la expedición<2>.
+81	<1>¿Seguro que quieres mandar a tu monstruo a esta expedición<2>?<3>
+82	<1>Parece que va a costar 2000G. ¿Está bien<2>?<3>
+83	<1>Lo siento, pero parece que no te alcanza el dinero<2>.
+84	<1>Esta expedición termina dentro de cuatro semanas. Cuídense mucho<2>.
+85	<1>Tu monstruo ya dominó este lugar. ¿Aun así te gustaría elegirlo<2>?<3>
+86	<1>Si lo mandas, se perderá el próximo torneo oficial. ¿Está bien<2>?<3>
+87	<1>[M] aprendió una técnica nueva<2>.|<3>Parece bastante sucia<4>.^<5>¿Lo felicitas<6>?<7>
+88	<1>¡[M] venció a un monstruo salvaje<2>!^<3>¡Es maravilloso<4>! <5>Y además aprendió una técnica nueva<6>.|<7>Parece bastante sucia<8>.^<1>¿Lo felicitas<2>?<9>
+89	<1>[M] fue vencido por un monstruo salvaje<2>...^<3>Pero aprendió una técnica nueva<4>.|<3>Parece bastante sucia<4>.^<5>¿Lo felicitas<6>?<7>
+90	...
+91	<1>¿Quieres dejar que [M] descanse <2>esta semana<3>?<4>
+92	<1>¿Quieres dejar que [M] juegue esta semana<2>?<3>
+93	<1>Parece que [M] va a descansar un poco<2>.
+94	<1>Creo que [M] quería jugar<2>.
+95	<1>[M] no cumple los requisitos para entrar a este torneo<2>.
+96	<1>El grado de [M] no es suficiente para pelear en ese torneo<2>.
+97	<1>Este torneo no <2>se celebra esta semana<3>.
+98	<1>¿Quieres participar en este torneo<2>?<3>
+99	<1>[M] te tiene poca lealtad y podría hacer tonterías<2>.^<1>¿Aun así quieres participar en este torneo<2>?<3>
+100	<1>Este torneo es de un grado más alto<2>.^<3>¿Te atreves a participar<4>|<5>en él<6>?<7>
+101	<1>Como este torneo es de un grado más bajo, la fama de tu monstruo va a bajar<2>.^<3>¿Aun así <4>quieres participar en este torneo<5>?<6>
+102	<1>Fíjate en el nivel de Guts de tu monstruo durante la batalla<2>.^<3>Si el Guts está bajo, no puede atacar<4>.^<5>Que no lo dejen <6>KO<7> o tu monstruo podría lastimarse<8>.^<9>Así que ríndete <10>cuando esté en problemas<11>.
+103	<1>Este torneo es para monstruos de menos de 6 meses<2>.|<3>Pero esta semana no se celebra<4>.
+104	<1>Este torneo es para monstruos buenos<2>.|<3>Pero esta semana no se celebra<4>.
+105	<1>Este torneo es para monstruos malos<2>.|<3>Pero esta semana no se celebra<4>.
+106	<1>Este torneo es para <2>monstruos viejos<3>.|<4>[M] ya llegó a esa edad, ¿eh<5>?^<6>Pero esta semana no se celebra<7>.
+107	<1>Ahí no se celebra ningún torneo<2>.
+108	<1>Este torneo es<2>.<3>.<3>.<3>^<4>¡un duelo por equipos entre <1>la IMa y<5> la FIMBA<6>!^<7>...<8>Pero [M] no puede participar en este torneo^<10>porque todavía no lo han elegido como representante<9><7>.
+109	<1>Demos lo mejor y<2>|<3><3><4>tratemos de ganar<5>!
+110	<1>Por desgracia, [M] no<2> puede <3>participar en este torneo<4>.
+111	<1>¡Felicidades <2>por tu victoria<3>!^<4>Creo que [M] <1>hizo un gran trabajo<3>...^<1>¿Lo felicitas<5>?<6>
+112	<1>Qué lástima<2>...^<3>Pero creo que [M] lo hizo bien<4>.^<5>¿Lo animas<6>?<7>
+113	<1>[M] no pudo ser campeón<2>,^<3>pero creo que lo hizo bien<4>.^<5>¿Lo felicitas<6><7>?
+114	<1>[T]<2>,^<1>creo que [M] aprendió una lección en este torneo<2>.^<3>Mira<4>.
+115	<1>[M] todavía no ha ganado los 4 Grandes, <2>así que no podemos participar en este torneo<3>.
+116	<1>[M] todavía no ha ganado el torneo oficial de grado S, así que no podemos participar<2>.
+117	<1>[M] aprendió una técnica nueva<2>.^<3>Parece bastante fuerte<4>.^<5>¿Lo felicitas<6>?<7>
+118	<1>¡[M] venció a un monstruo salvaje<2>!^<1>¡Es maravilloso<2>! <3>Y además aprendió una técnica nueva<2>.^<4>Parece bastante fuerte<5>.^<1>¿Lo felicitas<2>?<6>
+119	<1>[M] fue vencido <2>por un monstruo <3>salvaje...<4>^<5>Pero aprendió una técnica nueva<6>.^<7>Parece bastante fuerte<8>.^<5>¿Lo felicitas<6>?<9>
+120	<1>No tenemos objetos<2>.
+121	<1>¡No podemos usar este objeto<2>!
+122	<1>No podemos darle más duraznos a nuestro monstruo<2>.
+123	<1>Parece que el monstruo no necesita más objetos<2>.
+124	<1>[M] quiere más<2>.<3>.<3>.|<4>¿Le damos más<5>?<6>
+125	<1>Vamos al Pueblo, ¿verdad<2>?<3>
+126	<1>También podemos ver los datos en el Pueblo<2>.
+127	<1>Puedes elegir "ejercicio" o "expedición" para entrenar a tu monstruo<2>.^<1>Un "ejercicio" toma 1 semana y una "expedición", 4 semanas<2>.^<3>Un monstruo promedio<1> vive de 3 a 4 años<2>.^<1>Tenlo presente mientras crías a tu monstruo<4>.
+128	<1>Que mejorar cierta habilidad de un monstruo <2>sea fácil o difícil<3><4><5> depende del tipo de monstruo<6>.^<7>Tenlo presente mientras crías a tu monstruo<8>.
+129	<1>Cuanto más sube el "Pow." del monstruo, más daño hacen sus técnicas de tipo Pow.<2>
+130	<1>Cuanto más sube el "Ski." del monstruo, más aciertan sus ataques<2>.
+131	<1>Cuanto más sube el "Int." del monstruo, más daño hacen sus técnicas de tipo Int.<2>
+132	<1>Cuanto más sube el "Spd." del monstruo, más fácil le resulta esquivar los ataques enemigos<2>.
+133	<1>Cuanto más sube el "Def." del monstruo, el daño que recibe de sus enemigos <2>disminuye<3>.
+134	<1>Cuanto más sube el "Lif." del monstruo, menos veces lo dejarán KO sus enemigos<2>.
+135	<1>Este tipo de ejercicio hará a tu monstruo <2>más fuerte y más difícil de dejar KO<3>.
+136	<1>Si quieres que tu monstruo esquive los ataques y use sus técnicas de tipo Int.<2>,<3><3>^<4>este tipo de ejercicio le ayudará<5>.
+137	<1>Si quieres que tu monstruo acierte a sus enemigos<2>,^<1>con técnicas de tipo Int. y con mucha precisión<2>, <1>entonces conviene hacer este tipo de ejercicio<2>.
+138	<1>En fin, si subes <2>el "Def." y el "Lif." de tu monstruo, <1>casi nunca lo dejarán KO<3>.
+139	<1>En una expedición tu monstruo puede aprender técnicas nuevas y<2>^<3>mejorar sus habilidades más que con los ejercicios<4>.^<5>Pero, a diferencia del ejercicio, la expedición dura 4 semanas y<6>...^<7>tendrás que pagar una cuota para mandar a tu monstruo<8>.
+140	<1>A veces <2>hasta un monstruo necesita descansar<3>.^<4>Si el cansancio del monstruo se acumula demasiado<5>,^<6>se lastimará con más facilidad o se nos escapará. <7>Así que déjalo descansar de vez en cuando<8>.
+141	<1>Los torneos se dividen en 6 niveles: S, A, B, C, D y E, igual que los grados de los monstruos<2>.^<1>En general, tu monstruo puede participar en un torneo que esté<2>...^<1>un nivel arriba de su grado, en su mismo grado, o por debajo de su grado<2>.
+142	<1>Hay toda clase de objetos<2>,^<3>como los que fortalecen al monstruo<4> <5>o le ayudan a recuperarse del cansancio<6>.^<7>Pero muchos también tienen efectos secundarios. <8>Ten cuidado al usarlos<9>.
+143	<1>Puedes ir al Pueblo cuando quieras<2>.^<1>Si quieres retirar<3> a tu monstruo, puedes pedir al Mercado que lo compre<4>,^<5>o ponerlo a hibernar en el Lab.<6>.
+144	<1>Aquí puedes ver los datos del monstruo que estás criando<2>.^<3>Pero no podrás ver nada <4>si no tienes un monstruo<5>.
+145	<1>¡Este es el historial que [T] y yo llevamos hasta ahora<2>!
+146	<1>Aquí puedes guardar la partida o volver a jugar desde cierto punto<2>.
+147	<1>Si eliges cargar, continuarás desde donde guardaste la última vez<2>.^<3>Pero la partida que estás jugando se borrará si no la guardas antes de elegir esto<4>.
+148	<1>[T], si quieres dejar el juego por ahora<2>,^<3>no olvides <4>guardar tu partida aquí<5>.^<3>También puedes guardarla en el Pueblo<6>.
+149	<1>La Carta de Monstruo es una carta que [T] puede conseguir<2>^<3>si el monstruo que cría es uno que nunca antes había criado<4>.^<3>Cría toda clase de monstruos y junta muchas cartas<4>.
+150	<1>Puedes vender o comprar objetos en la Tienda<2>.^<1>Además, hay un límite de objetos que puedes guardar<2>.^<3>Así que vende aquí los que no necesites<4>.
+151	<1>Aunque casi todos los objetos se pueden usar cuando quieras<2>,^<3>algunos solo sirven al combinar monstruos.<4> Tenlos presentes<5>.
+152	"Ski." aumentó <1><2><3>.|"Lif." aumentó <1><4><3>.
+153	"Pow." aumentó <1><2><3>.|"Lif." aumentó <1><4><3>.
+154	"Spd." aumentó <1><2><3>.|"Lif." aumentó <1><4><3>.
+155	"Int." aumentó <1><2><3>.|"Lif." aumentó <1><4><3>.
+156	"Def." aumentó <1><2><3>.|"Lif." aumentó <1><4><3>.
+157	<1>[M] dice<2>:^<3><4>"Quiero participar en un torneo y pelear la próxima semana<5>."<6>
+158	<1>[M] dice<2>:^<3><4>"Quiero descansar la próxima semana<5>."<6>
+159	<1>[M] dice:<2>^<3><4>"Quiero jugar contigo la próxima semana<5>."<6>
+160	<1>[M] dice<2>:^<3><4>"Quiero <5><6>."<7>
+161	<1>¿Quieres dárselo<2>?<3>
+162	<1>¿Le concedes<2>|<1>lo que pide<2>?<3>
+163	<1>Ya veo<2>.^<3>¡[M]<4>,|<5>puedes pelear la próxima semana<6>!
+164	<1>Ya veo<2>.^<3>¡[M]<4>,|<5>puedes descansar la próxima semana<6>!
+165	<1>Ya veo<2>.^<3>¡[M]<4>,|<5>puedes jugar la próxima semana<6>!
+166	<1>Ya veo<2>.^<1>Entonces<2>......|<1>¡[M], toma<2>!
+167	<1>Oh<2>, <1>ya veo<2>.^<3>[M]<4>,|<5>no seas caprichoso<6>.
+168	Sin torneo
+169	<1>Pero no tienes suficiente dinero<2>.
+170	<1>Parece que ahí hay posibilidad de aprender una técnica nueva<2>.^<1>Pero debe de ser bastante difícil<2>.
+171	<1>Creo que ahí hay posibilidad de aprender una técnica nueva<2>.^<3>Pero quizá no sea tan fácil aprenderla en este momento<4>.
+172	<1>¡Escucha! Parece que tu monstruo no aprenderá ninguna técnica ahí<2>.
+173	<1>Creo que tu monstruo no aprenderá ninguna técnica ahí<2>.
+174	<1>Parece que ahí hay posibilidad de aprender una técnica nueva<2>.
+175	<1>Creo que ahí hay posibilidad de aprender una técnica nueva<2>.
+176	<1>Oye, no tienes suficiente dinero<2>.
+177	<1>Lo siento, pero parece que te falta un poco de dinero<2>.
+178	<1>Muy bien, la expedición termina dentro de cuatro semanas. Buena suerte<2>.
+179	<1>[M] dice<2>:^<3><4>"Quiero jugar contigo la próxima semana<5>."<6>
+180	<1>[M] parece cansado<2>...|<1>¿Le das un descanso<2>?<3>
+181	<1>¡[M] hizo trampa en su ejercicio<2>!^<1>¿Lo regañas<2>?<3>
+182	<1>Dejamos este ejercicio<2>, ¿sí<3>?<4>
+183	<1>Parece que no tiene ganas<2>...|<3>¿Lo dejamos por ahora<4>?<5>
+184	<1>¡Parece que [M] dio lo mejor de sí<2>!^<1>¿Lo felicitas<2>?<3>
+185	<1>[M] parece apenado por su resultado<2>...^<1>¿Lo animas<2>?<3>
+186	<1>¡Parece <2>contento<1>!
+187	<1>Parece <2>aliviado<3>.
+188	<1>...<2>Parece decepcionado<3>.
+189	<1>...<2>Parece que no tiene nada de ganas<3>...
+190	<1>¡Parece <2>motivado<3>!
+191	<1>¡Parece estar <2>encantado<3>!
+192	<1>...<2>Parece apenado<3>.
+193	<1>¡Parece muy<2>|<3>encantado<4>!
+194	<1>[M] parece muy impresionado<2>...
+195	<1>Entonces, empecemos el ejercicio, ¿sí<2>?<3>
+196	<1>¡Parece <2>lleno de energía<3>!
+197	<1>...<2>Parece enojado<3>.
+198	<1>...<2>Parece desanimado<3>.
+199	<1>No solo ganó <2>[M], también ganó la IMa. No podría ser mejor<3>.^<2>Vamos a felicitar a [M], ¿sí<4><5>?
+200	<1>Qué lástima que la IMa perdió el torneo<2>.^<3>Al menos [M] ganó<4>.<5>|<6>¿Qué tal si lo felicitamos<7>?<8>
+201	<1>Me alegra que la IMa sea campeona<2>.^<3>Pero <4><4>[M]<5>|está <3>decepcionado porque perdió<5>.|<4><4><3>¡Vamos a animarlo<5>!<6>
+202	<1>Qué pena<2>...|<1>perdieron la IMa y también [M]<2>.^<3>Pero [M] lo hizo bien<4>.|<3>¡Vamos a animarlo<4>!<5>
+203	<1>Hola<2>.^<3>Sí<4>...^<3>¡Ah, hola<4>!^<3>¿En qué te puedo ayudar hoy<4>?
+204	<1>¿Cuál<2>?
+205	<1>Ya llegaste al máximo de objetos permitidos<2>.
+206	<1>Parece que no tienes ningún objeto<2>.
+207	<1>¿Seguro<2>?<3>
+208	<1>Bueno, ¿qué hacemos<2>?
+209	<1>¡Tenemos demasiados objetos<2>! <3>¿Quieres cambiar uno de los tuyos por este<4>?<5>
+210	<1>No hay remedio. Mejor renunciamos a llevarnos este<2>.
+211	<1>¿Oh?<2>|Parece que no te alcanza el dinero<3>.
+212	<1>¡No podemos deshacernos de esto<2>!

@@ -1,0 +1,10 @@
+# Monster Rancher 2 (SLUS-00917): loops that only wait
+idle main 0x80046158            # libetc VSync wait: spins until the vblank counter moves
+poll ovl_010a 0x800CE354 s0 40   # movie player: polls StGetNext up to 4000 times
+
+# libsnd's SsSeqCalledTbyT, called at every vertical blank: it advances the
+# music and sends the notes. In fast-forward it runs at the pace of real time,
+# so the music keeps its tempo while the game runs ahead.
+gate main 0x8005AF98 music
+# the dialogue's string look-up: lets a language patch point at its own text (rt_gate_text)
+gate main 0x800B6BA8 text

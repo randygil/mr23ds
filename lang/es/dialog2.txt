@@ -1,0 +1,272 @@
+213	Papa
+214	<1>Alimento animal|<2>A casi ningún monstruo le gusta este tipo de alimento, pero a unos pocos sí.
+215	Pescado
+216	<1>Alimento básico común|<2>Es la principal fuente de alimento de los monstruos.
+217	Carne
+218	<1>Comida de lujo|<2>Mejor como premio ocasional: los monstruos suelen comer de más.
+219	Leche
+220	<1>Bebida nutritiva|<2>Es nutritiva pero no llena, está pensada para monstruos bebés.
+221	Gelatina
+222	<1>Bocadillo común|<2>Esta comida gelatinosa es para monstruos ocupados.
+223	Tableta
+224	<1>Nutriente balanceado|<2>Sabe mal, pero tiene muchas proteínas, nutrientes y calorías.
+225	Escultura
+226	<1>Escultura de Artemisa|<2>La bella sonrisa de esta diosa deja encantado al monstruo.
+227	Vasija Gémin
+228	<1>Vasija hermosa|<2>Dicen que un monstruo se siente de maravilla si bebe de ella.
+229	Bloque Hielo
+230	<1>Bloque de hielo|<2>Ayuda al monstruo a recuperar energía, pero solo en verano.
+231	Piedra Fuego
+232	<1>Piedra singular|<2>En invierno su superficie se calienta y te da algo de calor.
+233	Oro Puro
+234	<1>Lingote de oro puro|<2>Es un recurso natural muy valioso.
+235	Plata Pura
+236	<1>Lingote de plata pura|<2>Más accesible que el oro, pero igual muy valiosa.
+237	Platino Puro
+238	<1>Lingote de platino puro|<2>Vale más que el oro, pocos pueden pagarlo.
+239	Mango
+240	<1>Fruta importada|<2>A los monstruos les encanta esta fruta sabrosa.
+241	Dulce
+242	<1>Dulce importado|<2>Los monstruos engordan si comen muchos dulces como este.
+243	Víbora Ahum.
+244	<1>Comida de olor fuerte|<2>No les gusta mucho, pero es necesaria para la disciplina.
+245	Pastel Manz.
+246	<1>Postre ligeramente dulce|<2>Les gusta muchísimo. Úsalo para premiar a tu monstruo.
+247	Hoja Menta
+248	<1>Hierba refrescante|<2>Su aroma y sabor relajan a tu monstruo y le quitan el estrés.
+249	Polvo
+250	<1>Polvo para la gordura|<2>Quema la grasa dañina. Dáselo a los monstruos con sobrepeso.
+251	Gelat. Dulce
+252	<1>Golosina dulce|<2>Dar demasiadas golosinas suele malcriar a tu monstruo.
+253	Gelat. Agria
+254	<1>Golosina agria|<2>Su sabor agrio pone alerta a tu monstruo.
+255	Pinza Cangr.
+256	<1>Pinza de cangrejo|<2>Sirve como ingrediente secreto al combinar monstruos.
+257	Aceite Nuez
+258	<1>Extracto de nueces|<2>Este aceite exprimido de nueces ayuda a quitar la fatiga.
+259	Ciruela Estr
+260	<1>Fruta sabrosa y popular|<2>Se rumora que el monstruo que la come se vuelve popular.
+261	Durazno Oro
+262	<1>Fruta de brillo dorado|<2>Alarga la vida de tu monstruo, pero solo una vez.
+263	Durazn Plata
+264	<1>Fruta de brillo plateado|<2>Alarga la vida de tu monstruo, pero solo una vez.
+265	Banana Mágic
+266	<1>Banana misteriosa|<2>Su efecto cambia cada vez que se la das a tu monstruo.
+267	Mordisqueada
+268	<1>Nueces mordisqueadas|<2>Prueban que algún monstruo anduvo por ahí.
+269	Irritadora
+270	<1>Flor singular|<2>Dicen que su aroma tiene veneno, pero no se sabe la verdad.
+271	Afligidora
+272	Teromeann
+273	<1>Estimulante|<2>Estimula por un tiempo las habilidades del monstruo.
+274	Manseitan
+275	<1>Medicina del Lejano Oriente|<2>Suben "Lif." y "Ski.". Pero baja "Spd.".
+276	Larox
+277	<1>Medicina importada|<2>Suben "Pow." y "Def.". Pero baja "Lif.".
+278	Kasseitan
+279	<1>Medicina del Lejano Oriente|<2>Estimula por un tiempo las habilidades del monstruo.
+280	Troron
+281	<1>Medicina importada|<2>Estimula al monstruo y ayuda a hacerlo más disciplinado.
+282	Nageel
+283	Paradoxine
+284	<1>Medicina misteriosa|<2>Dicen que es más fuerte que Troron, pero no se sabe.
+285	Trozos Disco
+286	<1>Trozos de disco de Tiger|<2>Estos trozos sirven como ingrediente secreto al combinar.
+287	<1>Trozos de disco de Hopper|<2>Estos trozos sirven como ingrediente secreto al combinar.
+288	<1>Trozos de disco de Hare|<2>Estos trozos sirven como ingrediente secreto al combinar.
+289	<1>Trozos de disco de Kato|<2>Estos trozos sirven como ingrediente secreto al combinar.
+290	<1>Trozos de disco de Suezo|<2>Estos trozos sirven como ingrediente secreto al combinar.
+291	<1>Trozos de disco de Naga|<2>Estos trozos sirven como ingrediente secreto al combinar.
+292	<1>Trozos de disco de Gaboo|<2>Estos trozos sirven como ingrediente secreto al combinar.
+293	<1>Trozos de disco de Jell|<2>Estos trozos sirven como ingrediente secreto al combinar.
+294	<1>Trozos de disco de Niton|<2>Estos trozos sirven como ingrediente secreto al combinar.
+295	<1>Trozos de disco de Plant|<2>Estos trozos sirven como ingrediente secreto al combinar.
+296	<1>Trozos de disco de Mew|<2>Estos trozos sirven como ingrediente secreto al combinar.
+297	<1>Trozos de disco de Mocchi|<2>Estos trozos sirven como ingrediente secreto al combinar.
+298	<1>Trozos de disco de Zuum|<2>Estos trozos sirven como ingrediente secreto al combinar.
+299	<1>Trozos disco de Arrow Head|<2>Estos trozos sirven como ingrediente secreto al combinar.
+300	<1>Trozos de disco de Ape|<2>Estos trozos sirven como ingrediente secreto al combinar.
+301	<1>Trozos de disco de Monol|<2>Estos trozos sirven como ingrediente secreto al combinar.
+302	Camarón
+303	<1>Camarón pequeño|<2>Sirve como carnada para pescar.
+304	Incienso
+305	<1>Vara de incienso|<2>El aroma de este objeto tiene un efecto desconocido.
+306	Zapatos
+307	<1>Artículo de cuero|<2>Estos zapatos resistentes son un buen juguete para morder.
+308	Galleta Arr.
+309	<1>Galleta de arroz de Galoe|<2>Esta famosa galleta de la aldea de Galoe es muy dura.
+310	Aceite Oliva
+311	<1>Botella de aceite de oliva|<2>Es bueno para la salud y a Kato le encanta beberlo.
+312	Caleidoscop.
+313	<1>Un juguete|<2>Si miras por su pequeño agujero verás un dibujo hermoso.
+314	Agua Torles
+315	<1>Agua mineral|<2>Esta agua de los montes Torles es buena para la salud.
+316	Perfume
+317	<1>Frasco de perfume|<2>Su aroma suave deja encantados a los monstruos.
+318	Vara
+319	<1>Vara|<2>Su grosor y su peso son perfectos para Ghost.
+320	Hueso
+321	<1>Restos de un banquete|<2>Estas sobras les saben muy ricas a algunos monstruos.
+322	Aceite Perf.
+323	<1>Aceite perfumado de Torble|<2>Este famoso aceite de oliva de Torble huele muy bien.
+324	Bola de Lana
+325	<1>Juguete para monstruos|<2>Esta bola de estambre de colores es muy popular entre ellos.
+326	Tronco Cedro
+327	<1>Tronco de cedro de Papas|<2>Este tronco es muy apreciado para construir casas.
+328	Mucha Carne
+329	<1>Comida de lujo|<2>Tantas rebanadas de carne solo se comen en un cumpleaños.
+330	Tierra
+331	<1>Tierra de Parepare|<2>La zona de Parepare es famosa por su fertilidad.
+332	Dulce Roca
+333	<1>Dulce hecho en Mandy|<2>Este dulce grande y duro se vende para monstruos en Mandy.
+334	Muñeco
+335	<1>Muñeco de entrenamiento|<2>Se usa como blanco durante el entrenamiento de un monstruo.
+336	Hielo Papas
+337	<1>Bloque de hielo|<2>Este hielo, recogido en la zona de Papas, es de gran pureza.
+338	Grasa
+339	<1>Grasa|<2>Se usa como aceite de lámpara o para reducir la fricción.
+340	Cápsula ADN
+341	<1>Cápsula de genes|<2>Dicen que contiene los datos genéticos de un monstruo.
+342	Tabla Dioses
+343	<1>Tablilla con inscripciones|<2>Dicen que guarda los secretos de los monstruos.
+344	Placa Héroe
+345	<1>Insignia|<2>Es una insignia muy valiosa que muestra el rango del monstruo.
+346	Placa Villan
+347	Muñeco Cuac
+348	<1>Muñeco de ave de madera|<2>Este muñeco con forma de ave se tiene que armar a mano.
+349	Colmillo Dr.
+350	<1>Colmillo legendario|<2>Dicen que sirve cuando se quiere conseguir un Dragon.
+351	Vaina Vieja
+352	<1>Arma antigua|<2>Esta vaina está cubierta de óxido. No sirve sin su espada.
+353	Doble Filo
+354	<1>Arma antigua|<2>Ten cuidado al manejar esta espada de doble filo.
+355	Vasija Mágic
+356	<1>Vasija|<2>Si frotas esta vasija maltratada quizá salga un espíritu.
+357	Máscara
+358	<1>Máscara misteriosa|<2>Esta máscara tiene un aire peligroso.
+359	Gran Huella
+360	<1>Huellas de alguien|<2>Si caminas descalzo en invierno se te congelan los pies.
+361	Botas Grand.
+362	<1>Botas largas|<2>¿Quién rayos usa unas botas tan enormes?
+363	Pluma Fuego
+364	<1>Pluma en llamas|<2>Esta pluma ardiente quema demasiado para escribir con ella.
+365	Cuerno Tauro
+366	<1>Cuerno legendario|<2>Este monstruo legendario sale en los mitos y quizá exista.
+367	Cola de Dino
+368	<1>Cola de monstruo|<2>Hay quien la lleva solo como amuleto de la buena suerte.
+369	Barba Zilla
+370	<1>Barba de monstruo|<2>Dicen que sirve cuando se quiere conseguir un Zilla.
+371	Lata Juguet.
+372	<1>Lata de juguetes|<2>Se cambia por cinco sellos con la marca del diamante.
+373	Pegam Fuerte
+374	<1>Pegamento fuerte|<2>Este pegamento fuerte une bien cualquier cosa.
+375	Semilla Míst
+376	<1>Semilla de planta|<2>Prueba a plantarla, quizá te traiga buena suerte.
+377	Té Parepare
+378	<1>Bebida suave|<2>Esta bebida algo amarga es buena para la salud del monstruo.
+379	Cerillo
+380	<1>Para hacer fuego|<2>Esta herramienta parecida a un cerillo sirve para hacer fuego.
+381	Palillo
+382	<1>Palillo de dientes|<2>Hay palillos para monstruos de todos los tamaños.
+383	Compañero
+384	<1>Juguete para monstruos|<2>A los monstruos les gusta jugar con esta cola de zorro.
+385	Piedra Afil.
+386	<1>Piedra de afilar|<2>Algunos monstruos la usan para afilarse garras y dientes.
+387	Pulidor
+388	<1>Polvo para pulir|<2>Este polvo deja brillante cualquier cosa.
+389	Tela de Seda
+390	<1>Seda|<2>Esta seda para pulir tiene una textura muy fina.
+391	Plato Disco
+392	<1>Banquete del mar|<2>Mariscos en abundancia servidos con colorido sobre la piedra disco.
+393	Gramófono
+394	<1>Gramófono|<2>Suena música cuando mueves el interruptor.
+395	Piedra Brill
+396	<1>Piedra singular|<2>Las mujeres suelen usar esta piedra brillante como adorno.
+397	Meteorito
+398	<1>Piedra singular|<2>Este tipo de piedra cae del cielo muy de vez en cuando.
+399	Pan al Vapor
+400	<1>Pan al vapor de Colart|<2>Este pan al vapor de Colart es popular en todo el continente.
+401	Navaja
+402	<1>Hoja de afeitar|<2>En realidad es una simple hoja de afeitar desechable.
+403	Paleta Hielo
+404	<1>Bocadillo|<2>Es la paleta helada más popular entre los monstruos.
+405	Espina
+406	<1>Sobras de pescado|<2>Algunos monstruos se mueren por estas sobras de pescado.
+407	Lámpara Sol
+408	<1>Lámpara|<2>Un trozo de piedra brillante da una luz cálida y suave.
+409	Sombrero
+410	<1>Sombrero de copa|<2>Este sombrero negro de seda es el favorito de Ghost.
+411	Medio Pastel
+412	<1>Medio pastel de manzana|<2>Quizá sea solo media porción de pastel de manzana.
+413	Raspado
+414	<1>Bocadillo|<2>A este antojo se le suele llamar "Blue Hawaii".
+415	Camote
+416	<1>Camote asado|<2>Este camote asado y caliente es muy rico en invierno.
+417	Medalla
+418	<1>Premio|<2>Esta medalla se entrega por un trabajo sobresaliente.
+419	Medalla Oro
+420	<1>Premio|<2>Esta medalla de oro se entrega por un trabajo sobresaliente.
+421	Medall Plata
+422	<1>Premio|<2>Esta medalla de plata se entrega por un trabajo sobresaliente.
+423	Caja Música
+424	<1>Premio|<2>Es un objeto raro de gran valor entre los coleccionistas.
+425	Medallón
+426	<1>Premio|<2>Este objeto rarísimo es un hallazgo de mucha suerte.
+427	Sin deseo
+428	Torneo
+429	Descanso
+430	Jugar
+431	Espejo
+432	<1>Espejo|<2>Los monstruos son descuidados y casi siempre lo rompen.
+433	Té Colart
+434	<1>Bebida suave|<2>Este té fino de Colart es muy caro.
+435	Nuez Galoe
+436	<1>Nuez de árbol|<2>Esta nuez viene del árbol Galoe, que crece en la aldea de Galoe.
+437	Palito Hielo
+438	<1>Restos de paleta helada|<2>A algunos monstruos les encanta lamer estos palitos de madera.
+439	Piedra Mar
+440	<1>Piedra singular|<2>Esta piedra azul, fina y rarísima, viene del mar.
+441	Alga
+442	<1>Alga comestible|<2>Esta alga les va muy bien a los monstruos a dieta.
+443	Muñeco Barro
+444	<1>Muñeco de barro|<2>No sirve para hacer nacer un Gaboo.
+445	Nuez Mock
+446	<1>Nuez de árbol|<2>Cuesta comerla por su cáscara, pero sabe bien.
+447	Pastel Colt
+448	<1>Bocadillo casero|<2>Este pastel es tan dulce que sorprende hasta a un monstruo.
+449	Flor
+450	<1>Flor hermosa|<2>Esta flor tan hermosa tiene propiedades desconocidas.
+451	<1>Trozos de disco de Pixie|<2>Estos trozos sirven como ingrediente secreto al combinar.
+452	<1>Trozos de disco de Dragon|<2>Estos trozos sirven como ingrediente secreto al combinar.
+453	<1>Trozos de disco de Centaur|<2>Estos trozos sirven como ingrediente secreto al combinar.
+454	<1>Trozos disco de Color Pandora|<2>Estos trozos sirven como ingrediente secreto al combinar.
+455	<1>Trozos de disco de Beaclon|<2>Estos trozos sirven como ingrediente secreto al combinar.
+456	<1>Trozos de disco de Henger|<2>Estos trozos sirven como ingrediente secreto al combinar.
+457	<1>Trozos de disco de Wracky|<2>Estos trozos sirven como ingrediente secreto al combinar.
+458	<1>Trozos de disco de Golem|<2>Estos trozos sirven como ingrediente secreto al combinar.
+459	<1>Trozos de disco de Durahan|<2>Estos trozos sirven como ingrediente secreto al combinar.
+460	<1>Trozos de disco de Baku|<2>Estos trozos sirven como ingrediente secreto al combinar.
+461	<1>Trozos de disco de Gali|<2>Estos trozos sirven como ingrediente secreto al combinar.
+462	<1>Trozos de disco de Zilla|<2>Estos trozos sirven como ingrediente secreto al combinar.
+463	<1>Trozos de disco de Bajarl|<2>Estos trozos sirven como ingrediente secreto al combinar.
+464	<1>Trozos de disco de Phoenix|<2>Estos trozos sirven como ingrediente secreto al combinar.
+465	<1>Trozos de disco de Ghost|<2>Estos trozos sirven como ingrediente secreto al combinar.
+466	<1>Trozos de disco de Metalner|<2>Estos trozos sirven como ingrediente secreto al combinar.
+467	<1>Trozos de disco de Jill|<2>Estos trozos sirven como ingrediente secreto al combinar.
+468	<1>Trozos de disco de Joker|<2>Estos trozos sirven como ingrediente secreto al combinar.
+469	<1>Trozos de disco de Undine|<2>Estos trozos sirven como ingrediente secreto al combinar.
+470	<1>Trozos de disco de Mock|<2>Estos trozos sirven como ingrediente secreto al combinar.
+471	<1>Trozos de disco de Ducken|<2>Estos trozos sirven como ingrediente secreto al combinar.
+472	<1>Trozos de disco de Worm|<2>Estos trozos sirven como ingrediente secreto al combinar.
+473	Máscara Gali
+474	<1>Máscara de monstruo|<2>Su diseño se parece al sol y es muy elegante.
+475	Cristal
+476	<1>Cristal|<2>El poder de esta piedra sigue envuelto en misterio.
+477	Tabla Undine
+478	<1>Tablilla con inscripciones|<2>Esta tablilla se descubrió en unas aguas termales.
+479	Premio
+480	<1>Premio|<2>Es para un monstruo, como premio por su esfuerzo.
+481	Lanza
+482	<1>Lanza|<2>Es un objeto perdido de un monstruo.
+483	Muñec Wracky
+484	<1>Muñeco misterioso|<2>Hay quien cree que este muñeco cobra vida de noche.

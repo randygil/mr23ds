@@ -1,0 +1,103 @@
+# Text that stays in place: the translation must fit in the room of the English
+# (see mr2patch.py, inplace). Menu labels of the executable have 13 cells.
+@exe
+Training	Entrenar
+Rest	Descansar
+Battle	Batalla
+Item	Objeto
+File	Archivo
+Town	Pueblo
+Drill	Ejercicio
+Errantry	Expedición
+Yes	Sí
+Market	Mercado
+Shrine	Templo
+Lab	Lab.
+Hall	Salón
+Ranch	Rancho
+Domino	Dominó
+Study	Estudiar
+Run	Correr
+Pull	Jalar
+Meditate	Meditar
+Shoot	Disparar
+Dodge	Esquivar
+Endure	Resistir
+Leap	Saltar
+Swim	Nadar
+Get	Obtener
+Sell	Vender
+Sell 	Vender
+Information	Información
+Withdraw	Retirarse
+Drop out	Abandonar
+Opponent	Rival
+Hit Method	Modo ataque
+Move Method	Modo movim.
+Monster	Monstruo
+Trainer	Entrenador
+Card	Carta
+Use	Usar
+Shop	Tienda
+Buy	Comprar
+Save	Guardar
+Load	Cargar
+Disc Stone	Piedra Disco
+Slate	Tablilla
+Start	Iniciar
+Entry	Entrar
+Exit	Salir
+Take Up	Aceptar
+Report	Reportar
+Trainer Asst.	Asistente
+Tournament	Torneo
+The Major 4	4 Grandes
+No More	Nada más
+Combine	Combinar
+Freeze	Congelar
+Revive	Revivir
+Delete	Borrar
+Analyze	Analizar
+Spartan	Férreo
+Harsh	Duro
+Strict	Firme
+Even	Medio
+Soft	Suave
+Fond	Tierno
+Doting	Mimoso
+You have too many items.|Choose and throw one away.	Tienes demasiados objetos.|Elige uno y tíralo.
+You can't throw|that item away.	No puedes tirar|ese objeto.
+Paused	Pausa
+Continue	Seguir
+Quit	Fin
+
+# The monster data pages. A third column is the size of the field (see mr2patch.py, inplace).
+@entry 344
+Pow. Type	Tipo Pow.
+Int. Type	Tipo Int.
+Basic Tec.	Téc. básica	13
+Hit Tec.	Téc. precisa	13
+Heavy Tec.	Téc. pesada	13
+Withering	Debilita
+Sharp Tec.	Téc. crítica	13
+Special Tec.	T. especial
+Force	Fuerza	8
+Recovery	Recupera
+Probability	Probab.
+Guts Cost	Uso Guts
+Sharpness	Crítico
+Worst	Pésima	8
+Bad	Mala	8
+Good	Buena	8
+Best	Mejor	8
+Skinny	Flaco
+Slim	Fino
+Fat	Gordo	7
+Plump	Lleno
+Battle	Batalla	8
+Play	Jugar	8
+Rest	Reposo	8
+@entry 360
+Runaway	Huidas
+Sickness	Enferm.
+Resistance	Aguante

@@ -1,0 +1,154 @@
+75	Oye, ¿sabes qué?^Ya pasaron 10 años desde que [T] y yo empezamos a trabajar juntos.^Ha sido genial...^¡ojalá vengan otros 10!
+76	...Oye, ¿puedes creerlo?^¡Ya pasó más de un siglo desde que [T] y yo empezamos a trabajar juntos!^Ha sido genial...^pero supongo que ahora toca despedirse...
+77	¡Mentiraaa! ¡Sigamos trabajando juntos!
+78	[T], ¡el primer torneo oficial es a fin de este mes!^Tienes que preparar ya a tu [M].
+79	[T], ¿sabías que el torneo oficial es a fin de este mes?^¡Tienes que preparar a tu [M] para pelear!
+80	Oye, esta semana es el torneo oficial.^[M] parece estar en buena forma. ¡Adelante!
+81	¡Oye! Esta semana es el torneo oficial.^[M] no parece estar en buena forma.^Que no lo dejen KO en el combate.
+82	[T], ¡es la semana del torneo oficial!^Seguro que vas a inscribir a [M], ¿verdad<1>?
+83	¿No?^Mmm...^Bueno, supongo que no hay prisa...^pero deberías pensarlo otra vez.
+84	¡Así se habla! ¡Tienes que inscribirlo!
+85	Pero no creo que [M] esté en buena forma.^Ten cuidado de que no lo dejen KO.
+86	[M] parece estar en buena forma.^¡Seguro que vas a arrasar con los puntos!
+87	Eh, [T], te quedaste sin dinero.^Más vale que inscribas a [M] en un torneo para ganar algo.
+88	Cuac, cuac.
+89	¿Qué pasa, Joy?
+90	Oye, eso es...
+91	¡Es|<1>!^¿¡Lo encontraste!? Gracias, [M].
+92	[T], tú también lo vas a felicitar, ¿verdad<1>?
+93	¿Verdad que estuvo bien, [M]?
+94	Ay, [M], te esforzaste tanto para traer esto...
+95	¡Es|<1>!^¿¡Cómo conseguiste esto!?
+96	Gracias, [M].^[T], ¿no lo vas a felicitar<1>?
+97	Qué flor tan bonita.^¿Dónde la conseguiste?
+98	Oh, ¿es para mí?
+99	Gracias, [M].
+100	????|¿Qué es esto?...
+101	G-gracias, [M].
+102	¿Lo felicitas, [T]<1>?
+103	¿De dónde sacó esto?
+104	¡Oye, [T]!^¡No encuentro a [M] por ningún lado!^Sabía que andaba raro últimamente, pero nunca pensé que...^Tenemos que encontrarlo. Voy a avisar a la IMa lo antes posible.
+105	¡Oye, [T]!^¡[M] se escapó!^¿Qué hacemos?... Tenemos que encontrarlo.^Voy a avisar a la IMa lo antes posible.
+106	[T],^creo que [M] está lastimado.
+107	No es grave, pero lo voy a internar en el hospital para que se recupere rápido.
+108	No es una herida leve. Lo voy a internar en el hospital.
+109	Es una herida grave. Lo voy a internar en el hospital de inmediato.
+110	[T]...^[M] está enfermo.
+111	Estoy un poco preocupada... Mejor lo interno en el hospital.
+112	Parece que está sufriendo. Lo voy a internar en el hospital.
+113	[T], ¡[M] regresó!^¡Estábamos tan preocupados por ti!^¡No te vuelvas a escapar!
+114	[T], ¡[M] salió del hospital!^Qué gusto que ya estés mejor, [M].
+115	[M] todavía no regresa...^Ojalá vuelva pronto...
+116	[M] sigue en el hospital...^Ojalá vuelva pronto...
+117	[T], ¿no le prometiste a [M] que lo ibas a inscribir en el torneo?^Espero que lo tomes en serio.
+118	[T], ¿no le prometiste a [M] que lo ibas a dejar descansar?^Espero que lo tomes en serio.
+119	[T], ¿no le prometiste a [M] que ibas a jugar con él?^Bueno, ¿vas a jugar con [M]<1>?
+120	Bien. [M] se va a poner feliz.^¡Vamos a jugar!
+121	¡No puede ser! ¿Vas a romper la promesa?^[M] se va a enojar.
+122	¡Llegó el día del encuentro, [T]!^Tu nombre puede quedar en la historia.^¡No vayamos a hacer el ridículo!
+123	¡Por fin es el encuentro, [T]!^Es tu primera vez como representante. No vayamos a hacer el ridículo.^¡Vamos, [M]!
+124	Ya llegó otro encuentro, [T].^Todavía nos pone nerviosos, ¿no?^¡Vamos!
+125	...[T],^tenemos que avisar a la IMa si vamos a entrar al encuentro de los dos continentes...^[M] está...^Entiendo cómo te sientes, pero tenemos que renunciar...
+126	Esta semana hay un torneo por invitación.^Podríamos conseguir un monstruo nuevo.^¿Por qué no lo intentamos?
+127	Esta semana hay un torneo por invitación.^Podríamos conseguir un Dragon.^¿Por qué no lo intentamos?
+128	Es una semilla de la tía Verde.^Vamos a enterrarla en un rincón del Rancho.
+129	¿Qué clase de planta será?^Esperemos con paciencia a ver.
+130	Oye, mira. La semilla que vimos ya germinó.
+131	Ojalá crezca grande...
+132	¿Te acuerdas de la semilla que plantamos hace tiempo?^Hoy fui a ver el lugar y encontré un arbolito creciendo.
+133	¿Te acuerdas del arbolito que plantamos?^Hoy fui a ver el lugar y ya creció bastante.
+134	Crece muy rápido.^¿Qué clase de árbol llegará a ser? Volveré a ir para ver cómo queda.
+135	El árbol que plantamos en el Rancho ya creció bastante.
+136	¿Será que da flores?^Bueno, supongo que está bien mientras el árbol esté sano.
+137	¿Te acuerdas del árbol que plantamos?^Ya mide 5 metros.
+138	¿Será que crece todavía más?^¡Vamos a verlo!
+139	¿Por qué no vamos a ver ese árbol que plantamos en el Rancho?
+140	Oh, está igual de alto que el año pasado.^¿Será que hasta aquí llega este tipo de árbol?^Parece que dejó de crecer, pero se ve muy sano.
+141	¡Mira eso!^¡Está floreciendo!
+142	Qué sorpresa...^Es tan hermoso...
+143	Oh...
+144	¡El árbol se está muriendo!^...Sé que las flores no duran mucho, ¡pero nunca esperé que todo el árbol se fuera con ellas!
+145	...¿Será que regarlo ayuda?^¿Tú qué crees, [T]<1>?
+146	Sí, hagámoslo.
+147	Bueno... igual le voy a echar un poco.^Quizá sirva de algo.
+148	¿Tú también notaste que el Rancho se ve distinto?
+149	O quizá solo soy yo...
+150	¿Había un árbol aquí antes?
+151	Claro, los árboles no se mueven solos. Supongo que es mi imaginación.
+152	Voy a tirar esto...
+153	Tenemos que renunciar...^O sea, obvio no podemos tirarlo enfrente de [M], pero...
+154	Esta semana hay un torneo por invitación.^Podríamos conseguir un monstruo nuevo.^¡Entremos!
+155	Esta semana hay un torneo por invitación.^Podríamos conseguir la 'Doble Filo'.^¡Entremos!
+156	¡Es <1>!
+157	¡Uf! ¡Estoy muerta!
+158	Bueno, la aventura fue todo un éxito.^Si siempre es así, quiero ir otra vez.
+159	Descubrimos un objeto raro.^...hicimos un buen trabajo.
+160	Al menos descubrimos un objeto.^Supongo que podemos decir que fue una buena aventura.
+161	No conseguimos nada.^Ni modo.
+162	Esta vez la aventura fue un fracaso...^La próxima vez preparémonos mejor...
+163	Si ganamos el torneo de esta semana, podemos entrar al Salón de la Fama.^Es raro tener una oportunidad así. ¡Entremos!
+165	¿Sí? ¿Quién es?
+166	¿Es la casa de [T]?^Por favor, firme aquí.
+167	Bien,|......^Gracias.
+168	......listo.^Que tenga buen día.
+169	¿Qué será?... Es de la IMa...^¡Ah, ya me acordé!
+170	¡Es el aviso del Ranking de Entrenadores!^Eh... ¿Sabes de qué estoy hablando<1>?
+171	Creo que no te lo había dicho...^¡Vamos a tratar de llegar a maestro!
+172	No te lo había dicho...^Bien, ahora te lo cuento.^El Ranking de Entrenadores es el registro oficial de todos los entrenadores por rango,^desde principiante hasta maestro.^El sueño de todo entrenador es llegar al rango de maestro.^Estamos en el primer nivel, así que nos faltan 9 rangos...^¡Vamos a lograrlo!
+173	Hola. Es un correo urgente de la IMa.
+174	¡De la IMa!^[T], ¡llegó!
+175	Eh... Necesito su firma aquí...
+176	Ay, perdón.^......|aquí tiene.
+177	......|¡Aquí vamos!
+178	...Supongo que primero tengo que firmar.^......|aquí tiene.
+179	......[T],|¡lo logramos!
+180	Todavía nos falta mucho para el rango de maestro. ¡Sigamos adelante!
+181	Dicen que al llegar al tercer rango ya te consideran profesional.^¡Llegamos a la primera meta!
+182	Así que estamos en el cuarto rango... Seguro que ya somos bastante famosos.
+183	Faltan cinco rangos... ¡vamos a la mitad!
+184	Ahora entramos a los rangos más altos de entrenadores. Pocos llegan tan lejos.
+185	De aquí en adelante va a ser más difícil. ¡Pero no nos rindamos!
+186	Dicen que "en el octavo rango muchos entrenadores se topan con pared"... Pero no somos entrenadores cualquiera.
+187	Solo falta un rango más... Ya casi no queda nadie... ¡A pelear!
+188	Tiene correo.
+189	Gracias.
+190	......¿De quién es?
+191	Mira esto.
+192	Es de la tía Verde.^Tiene rebajas en su tienda.^¿Qué opinas? ¿Vamos?
+193	La expedición suele ser cara.^¿Mandamos a [M]?
+194	No te lo había dicho...^Bien, ahora te lo cuento.^El Ranking de Entrenadores es el registro oficial de todos los entrenadores por rango,^desde principiante hasta maestro.^El sueño de todo entrenador es llegar al rango de maestro.
+195	Una entrega para usted.
+196	¿Qué será?...^¡ah, es una 'Lata de Juguetes'!
+197	Qué bueno que la pedí.^¿¡Qué traerá adentro!?^¡Es mi primera Lata de Juguetes!
+198	¡Listo!
+199	Aquí está.^Qué muñeco tan lindo, ¿eh?
+200	¿Qué pasa, [M]?^Quieres este muñeco, ¿verdad?^¿Qué opinas, [T]? ¿Se lo damos<1>?
+201	Tienes razón.^Toma, [M].^Joy, dáselo.
+202	No te lo voy a dar.
+203	Sería genial conseguir otra Lata de Juguetes.
+204	¿Qué será?...
+205	Voy a armar esto de una vez...
+206	¡Oooh, una 'Lata de Juguetes'!^¡Por fin!
+207	...este pegamento fuerte.
+208	Podemos usar esto al combinar monstruos.^Mejor me acuerdo de llevarlo al Lab. la próxima vez.
+209	Este muñeco sirve al combinar monstruos, se vende caro o es un buen regalo para un monstruo.^Es una ganga.
+210	Bien, me lo llevo.
+211	¿Qué es esto?...|¡oh!
+212	Una invitación a los 4 Grandes...|¡por fin!
+213	M-1 Grand Prix... parece que vamos a enfrentar rivales fuertes.^Tenemos que preparar a [M].
+214	Winners' Cup... Es el torneo donde participan los entrenadores famosos...^Tenemos que causarles buena impresión.
+215	World Monsters Cup... En el torneo aparecen monstruos de varias regiones.^[T], ¡vamos por la victoria!
+216	Greatest-4... Es el torneo donde participan los monstruos más fuertes del año.^¡No dejes que esos monstruos te ganen, [M]!
+217	Es una invitación al M-1 Grand Prix.^¡Vamos con todo, [T]!
+218	¡Es una invitación a la Winners' Cup!^¡Vamos a ganarles, [T]!
+219	¡Es una invitación a la World Monsters Cup!^Como siempre, parece difícil llevarse la victoria.^¡Ganemos también este año!
+220	¡Es una invitación al Greatest-4!^¿No nos ponemos siempre nerviosos antes de los 4 Grandes?^¡Tratemos de ganar, [T]!
+221	¡Es una invitación al M-1 Grand Prix!
+222	¡Es una invitación a la Winners' Cup!
+223	¡Es una invitación a la World Monsters Cup!
+224	¡Es una invitación al Greatest-4!
+225	Tiene algunas gangas...^Vamos a visitarla.
+226	Es de la IMa...
+227	¡Es una invitación al encuentro de los dos continentes!^Tenemos que tener a [M] en su mejor forma para fin de mes...^Hay que tener mucho cuidado de que no se lastime.
+228	¿Es este [M]?
+229	Sí, ¿en qué le puedo ayudar?

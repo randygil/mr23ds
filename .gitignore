@@ -1,0 +1,23 @@
+# the game and what is made from it: never in the repository
+disc/
+build/
+dist/
+test/
+saves/
+run/
+run_*/
+lang/en/
+lang/test/
+*.sav
+*.pat
+*.cia
+*.3dsx
+*.elf
+Monster_Rancher_2_*
+
+# other people's programs (see builder/package.py)
+tools/bin/
+
+__pycache__/
+run_*.res
+*.part
